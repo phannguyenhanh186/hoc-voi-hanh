@@ -1960,6 +1960,7 @@
         if (vi && !vi.classList.contains('is-hidden')) { vi.classList.add('is-hidden'); return true; }
         return false;
       };
+      wrap.__more = function () { return !!(vi && vi.classList.contains('is-hidden')); };   // còn bước chưa hiện?
       return wrap;
     }
 
@@ -2057,7 +2058,7 @@
       const fn = RENDERERS[ex.type];
       const node = fn ? fn(ex, n) : emptyNote('Dạng bài “' + ex.type + '” chưa được hỗ trợ.');
       box.appendChild(node);
-      if (node && node.__adv) { box.__adv = node.__adv; box.__back = node.__back; }   // trang dạy từng bước (teach)
+      if (node && node.__adv) { box.__adv = node.__adv; box.__back = node.__back; box.__more = node.__more; }   // trang dạy từng bước (teach)
       if (ex.noteVi) {
         const note = el('div', 'grammar-callout');
         if (ex.noteTitleVi) { const t = el('div', '', ex.noteTitleVi); t.style.fontWeight = '700'; note.appendChild(t); }
@@ -2111,18 +2112,24 @@
         teachRevealAll = false;
         count.textContent = (idx + 1) + ' / ' + exercises.length;
         prev.disabled = idx === 0 && !(flow && opts.goPrev);
-        next.disabled = idx === last && !(flow && opts.goNext);
+        updateNext();
+      }
+      // Nút Next chỉ khóa ở trang cuối khi trang đó đã hiện hết các bước (teach còn bước ẩn thì vẫn bấm được).
+      function updateNext() {
+        const cur = stage.firstChild;
+        const more = !!(cur && cur.__more && cur.__more());
+        next.disabled = idx === last && !(flow && opts.goNext) && !more;
       }
       // Next: hiện bước tiếp theo của trang hiện tại; hết bước thì sang trang sau; hết trang thì sang mục sau (flow).
       function forward() {
         const cur = stage.firstChild;
-        if (cur && cur.__adv && cur.__adv()) return;
+        if (cur && cur.__adv && cur.__adv()) { updateNext(); return; }
         if (idx < last) show(idx + 1);
         else if (flow && opts.goNext) opts.goNext();
       }
       function backward() {
         const cur = stage.firstChild;
-        if (cur && cur.__back && cur.__back()) return;
+        if (cur && cur.__back && cur.__back()) { updateNext(); return; }
         if (idx > 0) show(idx - 1, true);
         else if (flow && opts.goPrev) opts.goPrev();
       }
