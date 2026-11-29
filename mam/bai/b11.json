@@ -722,7 +722,7 @@
                       "en": "ago"
                     },
                     {
-                      "vi": "Đúng rồi",
+                      "vi": "đúng rồi",
                       "en": "That's right"
                     }
                   ]
@@ -752,7 +752,7 @@
                       "play": false
                     },
                     {
-                      "vi": "{{Đúng rồi::blue}}. / {{Không::blue}}.",
+                      "vi": "{{đúng rồi::blue}}. / {{Không::blue}}.",
                       "en": "Confirm or deny the answer. “That's right.” / “No.”",
                       "play": false
                     }
@@ -788,7 +788,7 @@
                 {
                   "kind": "tip",
                   "label": "Mẹo · Tip",
-                  "text": "Put {{đúng không}} or {{phải không}} at the end of a statement to check it. Answer {{Đúng rồi}} if it is right, or {{Không}} and then give the correct information."
+                  "text": "Put {{đúng không}} or {{phải không}} at the end of a statement to check it. Answer {{đúng rồi}} if it is right, or {{Không}} and then give the correct information."
                 }
               ],
               "pdf": "pdf/b11-tong-hop.pdf"
