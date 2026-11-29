@@ -348,8 +348,20 @@
                   "en": "“{{Bao lâu::pink}}” is used to ask about the amount of time needed to complete an action or how long an event or activity lasts. Questions with “{{bao lâu::pink}}” usually ask about the duration of an activity or event."
                 },
                 {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
                   "type": "structure",
                   "vi": "Subject + Verb + ... + {{bao lâu::pink}} + {{rồi::lav}}?"
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cách dùng “rồi”",
+                  "en": "Using “rồi”",
+                  "tone": "purple"
                 },
                 {
                   "type": "paragraph",
