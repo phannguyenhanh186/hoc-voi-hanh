@@ -1,634 +1,413 @@
 {
- "id": "b12",
- "num": 12,
- "title": "Bạn biết Nghĩa bao lâu rồi?",
- "_guide": {
-  "doc": "App bo qua key bat dau bang '_'.",
-  "todo_audio": "audio/b12/nam: xem danh sach 'audio' trong muc phat-am (pron_<tu>.mp3, tu nhieu am tiet noi bang '_', ten Telex) - chua thu am. Bai 2: audio/b12/nam/listen_ex2_01..06.mp3 (doc ca cau, co dap an). Muc n-l: audio/b12/nam/pron_nawngs.mp3, pron_nooif_cowm.mp3, pron_naaus_cowm.mp3, pron_nawm_thangs.mp3, pron_lichj.mp3, pron_lanhj_lungf.mp3, pron_lo_lawngs.mp3, pron_caauf_loong.mp3.",
-  "todo_hinh": "Hinh tu vung: images/b12/hoat-dong/act_NN_<ten>.jpg (NN=01..09 theo thu tu bai 5; xem danh sach trong b12.json). Doi duoi .jpg neu file that khac duoi."
- },
- "sections": [
-  {
-   "id": "phat-am",
-   "titleVi": "Phát âm",
-   "titleEn": "Pronunciation",
-   "subtopics": [
+  "id": "b12",
+  "num": 12,
+  "title": "Bạn biết Nghĩa bao lâu rồi?",
+  "_guide": {
+    "doc": "App bo qua key bat dau bang '_'.",
+    "todo_audio": "Bai 12 lam lai theo kieu flow (teach), cac trang teach khong dung audio. Audio cu pron_*, listen_ex2_* khong con dung."
+  },
+  "flow": true,
+  "flat": true,
+  "sections": [
     {
-     "id": "ia-ie",
-     "label": "Âm bắt đầu bằng \"i\"",
-     "exercises": [
-      {
-       "type": "wordList",
-       "num": 1,
-       "instructionVi": "Nghe và lặp lại các từ sau.",
-       "instructionEn": "Listen and repeat the following words.",
-       "groups": [
+      "id": "biet",
+      "titleVi": "Biết",
+      "titleEn": "To know",
+      "subtopics": [
         {
-         "sound": "ia",
-         "tone": "lime",
-         "items": [
-          {
-           "text": "ly bia",
-           "hl": "ia",
-           "gloss": "beer glass",
-           "audio": "audio/b12/{voice}/pron_ly_bia.mp3"
-          },
-          {
-           "text": "phía sau",
-           "hl": "ía",
-           "gloss": "behind",
-           "audio": "audio/b12/{voice}/pron_phias_sau.mp3"
-          },
-          {
-           "text": "chìa khoá",
-           "hl": "ìa",
-           "gloss": "key",
-           "audio": "audio/b12/{voice}/pron_chiaf_khoas.mp3"
-          },
-          {
-           "text": "dĩa cơm",
-           "hl": "ĩa",
-           "gloss": "plate of rice",
-           "audio": "audio/b12/{voice}/pron_diax_cowm.mp3"
-          },
-          {
-           "text": "địa chỉ",
-           "hl": "ịa",
-           "gloss": "address",
-           "audio": "audio/b12/{voice}/pron_ddiaj_chir.mp3"
-          }
-         ]
-        },
-        {
-         "sound": "iê",
-         "tone": "lime",
-         "items": [
-          {
-           "text": "quen biết",
-           "hl": "iế",
-           "gloss": "acquainted",
-           "audio": "audio/b12/{voice}/pron_quen_bieets.mp3"
-          },
-          {
-           "text": "tiền",
-           "hl": "iề",
-           "gloss": "money",
-           "audio": "audio/b12/{voice}/pron_tieenf.mp3"
-          },
-          {
-           "text": "biển",
-           "hl": "iể",
-           "gloss": "sea",
-           "audio": "audio/b12/{voice}/pron_bieenr.mp3"
-          },
-          {
-           "text": "nhiều",
-           "hl": "iề",
-           "gloss": "many; much",
-           "audio": "audio/b12/{voice}/pron_nhieeuf.mp3"
-          },
-          {
-           "text": "công việc",
-           "hl": "iệ",
-           "gloss": "work",
-           "audio": "audio/b12/{voice}/pron_coong_vieecj.mp3"
-          },
-          {
-           "text": "cửa tiệm",
-           "hl": "iệ",
-           "gloss": "shop",
-           "audio": "audio/b12/{voice}/pron_cuwar_tieemj.mp3"
-          }
-         ]
+          "id": "biet",
+          "label": "Biết",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "biết",
+                  "en": "To know",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Biết + [Verb]",
+                "tone": "pink",
+                "text": "To know how to do a certain activity or perform a specific skill."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Know how to cook.",
+              "vi": "{{Biết::pink}} nấu cơm / {{Biết::pink}} nấu ăn"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "tiếng + [Country name]",
+                "tone": "lav",
+                "text": "Use it to talk about a language."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Vietnamese language",
+              "vi": "{{tiếng::lav}} Việt / {{tiếng::lav}} Việt Nam"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "English language",
+              "vi": "{{tiếng::lav}} Anh"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "nói",
+                  "en": "To say, to speak",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I know how to speak Chinese.",
+              "vi": "Mình {{biết::pink}} {{nói::blue}} {{tiếng::lav}} Trung Quốc."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "My father knows how to speak French.",
+              "vi": "Ba của mình {{biết::pink}} {{nói::blue}} {{tiếng::lav}} Pháp."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "bơi",
+                  "en": "To swim",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Sister Chi knows how to swim.",
+              "vi": "Chị Chi {{biết::pink}} {{bơi::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "chơi",
+                  "en": "To play",
+                  "tone": "green"
+                },
+                {
+                  "vi": "bóng đá",
+                  "en": "Football",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Brother Nam knows how to play football.",
+              "vi": "Anh Nam {{biết::pink}} {{chơi::green}} {{bóng đá::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "cầu lông",
+                  "en": "Badminton",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "My younger sister doesn't know how to play badminton.",
+              "vi": "Em gái của mình {{không::blue}} {{biết::pink}} {{chơi::green}} {{cầu lông::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Biết + [Noun]",
+                "tone": "pink",
+                "text": "To know a person, place, or piece of information."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I know Linh's mother.",
+              "vi": "Mình {{biết::pink}} mẹ của Linh."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I know this food stall.",
+              "vi": "Mình {{biết::pink}} quán ăn này."
+            }
+          ]
         }
-       ]
-      },
-      {
-       "type": "bankSentences",
-       "num": 2,
-       "instructionVi": "Nghe và điền từ cho sẵn vào chỗ trống.",
-       "instructionEn": "Listen and fill out the blank with the given words.",
-       "words": [
-        "biết",
-        "biển",
-        "phía",
-        "bia",
-        "địa",
-        "nhiều"
-       ],
-       "items": [
-        {
-         "template": "Đi về {0} trước.",
-         "answers": [
-          [
-           "phía"
-          ]
-         ],
-         "audio": "audio/b12/{voice}/listen_ex2_01.mp3"
-        },
-        {
-         "template": "Cám ơn em {0}.",
-         "answers": [
-          [
-           "nhiều"
-          ]
-         ],
-         "audio": "audio/b12/{voice}/listen_ex2_02.mp3"
-        },
-        {
-         "template": "Chị Loan rất thích tắm {0}.",
-         "answers": [
-          [
-           "biển"
-          ]
-         ],
-         "audio": "audio/b12/{voice}/listen_ex2_03.mp3"
-        },
-        {
-         "template": "Cho em một ly {0}.",
-         "answers": [
-          [
-           "bia"
-          ]
-         ],
-         "audio": "audio/b12/{voice}/listen_ex2_04.mp3"
-        },
-        {
-         "template": "Mình {0} Trang hơn mười năm rồi.",
-         "answers": [
-          [
-           "biết"
-          ]
-         ],
-         "audio": "audio/b12/{voice}/listen_ex2_05.mp3"
-        },
-        {
-         "template": "{0} chỉ nhà bạn là gì?",
-         "answers": [
-          [
-           "địa"
-          ]
-         ],
-         "audio": "audio/b12/{voice}/listen_ex2_06.mp3"
-        }
-       ]
-      }
-     ]
+      ]
     },
     {
-     "id": "n-l",
-     "label": "Phụ âm đầu \"n\" và \"l\"",
-     "exercises": [
-      {
-       "type": "wordList",
-       "num": 3,
-       "instructionVi": "Nghe và lặp lại các từ sau.",
-       "instructionEn": "Listen and repeat the following words.",
-       "groups": [
+      "id": "co-biet",
+      "titleVi": "Có biết...không?",
+      "titleEn": "Do you know...?",
+      "subtopics": [
         {
-         "sound": "n",
-         "tone": "lime",
-         "items": [
-          {
-           "text": "nắng",
-           "hl": "n",
-           "gloss": "sunny",
-           "audio": "audio/b12/{voice}/pron_nawngs.mp3"
-          },
-          {
-           "text": "nồi cơm",
-           "hl": "n",
-           "gloss": "rice cooker",
-           "audio": "audio/b12/{voice}/pron_nooif_cowm.mp3"
-          },
-          {
-           "text": "nấu cơm",
-           "hl": "n",
-           "gloss": "to cook rice",
-           "audio": "audio/b12/{voice}/pron_naaus_cowm.mp3"
-          },
-          {
-           "text": "năm tháng",
-           "hl": "n",
-           "gloss": "years",
-           "audio": "audio/b12/{voice}/pron_nawm_thangs.mp3"
-          }
-         ]
-        },
-        {
-         "sound": "l",
-         "tone": "lime",
-         "items": [
-          {
-           "text": "lịch",
-           "hl": "l",
-           "gloss": "calendar",
-           "audio": "audio/b12/{voice}/pron_lichj.mp3"
-          },
-          {
-           "text": "lạnh lùng",
-           "hl": [
-            "l",
-            "l"
-           ],
-           "gloss": "cold; aloof",
-           "audio": "audio/b12/{voice}/pron_lanhj_lungf.mp3"
-          },
-          {
-           "text": "lo lắng",
-           "hl": [
-            "l",
-            "l"
-           ],
-           "gloss": "worried",
-           "audio": "audio/b12/{voice}/pron_lo_lawngs.mp3"
-          },
-          {
-           "text": "cầu lông",
-           "hl": "l",
-           "gloss": "badminton",
-           "audio": "audio/b12/{voice}/pron_caauf_loong.mp3"
-          }
-         ]
+          "id": "co-biet",
+          "label": "Có biết...không?",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "... có biết + [verb/noun] + không?",
+                "tone": "lav",
+                "text": "To ask someone if they know how to do something or about something, simply use the Có...không? question."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Do you know how to speak Japanese?",
+              "vi": "Bạn {{có::lav}} {{biết::pink}} nói tiếng Nhật Bản {{không::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Do you know singer Lệ Quyên?",
+              "vi": "Bạn {{có::lav}} {{biết::pink}} ca sĩ Lệ Quyên {{không::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Yes, I know. Lệ Quyên is very famous in Vietnam.",
+              "vi": "{{Có::lav}}, mình {{biết::pink}}. Lệ Quyên rất nổi tiếng ở Việt Nam."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "đàn pi-a-nô",
+                  "en": "Piano",
+                  "tone": "pink"
+                },
+                {
+                  "vi": "chơi đàn pi-a-nô",
+                  "en": "To play piano",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Do you know how to play piano?",
+              "vi": "Bạn {{có::lav}} {{biết::pink}} chơi đàn pi-a-nô {{không::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "đàn ghi-ta",
+                  "en": "Guitar",
+                  "tone": "pink"
+                },
+                {
+                  "vi": "chơi đàn ghi-ta",
+                  "en": "To play guitar",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Does sister Mai know how to play guitar",
+              "vi": "Chị Mai {{có::lav}} {{biết::pink}} chơi đàn ghi-ta {{không::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "No. Sister Mai doesn't know how to play guitar, but she knows how to play piano",
+              "vi": "{{Không::blue}}. Chị Mai {{không::blue}} {{biết::pink}} chơi đàn ghi-ta, nhưng chị ấy {{biết::pink}} chơi đàn pi-a-nô."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "đường",
+                  "en": "Street / Way",
+                  "tone": "pink"
+                },
+                {
+                  "vi": "ở đây",
+                  "en": "Here",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I don't know the way here.",
+              "vi": "Mình {{không::blue}} {{biết::pink}} {{đường::pink}} {{ở đây::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Do you know the way to the airport?",
+              "vi": "Bạn {{có::lav}} {{biết::pink}} {{đường::pink}} tới sân bay {{không::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "quận",
+                  "en": "District",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Do you know the way to district One",
+              "vi": "Bạn {{có::lav}} {{biết::pink}} {{đường::pink}} tới {{quận::pink}} Một {{không::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Do you know where the Khánh Hội street is?",
+              "vi": "Bạn {{có::lav}} {{biết::pink}} {{đường::pink}} Khánh Hội ở đâu {{không::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Khánh Hội street is in district Five, right?",
+              "vi": "Đường Khánh Hội ở quận Năm đúng không?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "No. Khánh Hội street is in District Four.",
+              "vi": "{{Không::blue}}. Đường Khánh Hội ở quận Tư."
+            }
+          ]
         }
-       ]
-      },
-      {
-       "type": "bankSentences",
-       "num": 4,
-       "instructionVi": "Điền chữ n hoặc l.",
-       "instructionEn": "Fill in the blanks with n or l.",
-       "blankWidth": "2ch",
-       "items": [
-        {
-         "template": "Anh {0}inh thích chơi cầu {1}ông.",
-         "answers": [
-          [
-           "l"
-          ],
-          [
-           "l"
-          ]
-         ]
-        },
-        {
-         "template": "Hôm {0}ay trời {1}ắng cả ngày.",
-         "answers": [
-          [
-           "n"
-          ],
-          [
-           "n"
-          ]
-         ]
-        },
-        {
-         "template": "Cô {0}ương ở Đà {1}ạt hơn mười {2}ăm rồi.",
-         "answers": [
-          [
-           "l"
-          ],
-          [
-           "l"
-          ],
-          [
-           "n"
-          ]
-         ]
-        },
-        {
-         "template": "Mình không thường {0}ấu cơm vào cuối tuần.",
-         "answers": [
-          [
-           "n"
-          ]
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tu-vung",
-   "titleVi": "Từ vựng",
-   "titleEn": "Vocabulary",
-   "subtopics": [
+      ]
+    },
     {
-     "id": "hoat-dong",
-     "label": "Hoạt động",
-     "exercises": [
-      {
-       "type": "photoVocab",
-       "num": 5,
-       "columns": 3,
-       "instructionVi": "Nhìn vào hình và nghe từ vựng.",
-       "instructionEn": "Look at the photos and listen to the words.",
-       "items": [
+      "id": "bao-lau",
+      "titleVi": "Bao lâu rồi?",
+      "titleEn": "Asking about duration",
+      "enOnly": true,
+      "subtopics": [
         {
-         "caption": "chơi bóng đá",
-         "img": "images/b12/hoat-dong/act_01_choi-bong-da.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_01.mp3"
-        },
-        {
-         "caption": "chơi cầu lông",
-         "img": "images/b12/hoat-dong/act_02_choi-cau-long.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_02.mp3"
-        },
-        {
-         "caption": "chơi bóng rổ",
-         "img": "images/b12/hoat-dong/act_03_choi-bong-ro.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_03.mp3"
-        },
-        {
-         "caption": "bơi",
-         "img": "images/b12/hoat-dong/act_04_boi.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_04.mp3"
-        },
-        {
-         "caption": "chạy bộ",
-         "img": "images/b12/hoat-dong/act_05_chay-bo.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_05.mp3"
-        },
-        {
-         "caption": "vẽ",
-         "img": "images/b12/hoat-dong/act_06_ve.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_06.mp3"
-        },
-        {
-         "caption": "hát",
-         "img": "images/b12/hoat-dong/act_07_hat.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_07.mp3"
-        },
-        {
-         "caption": "đánh đàn",
-         "img": "images/b12/hoat-dong/act_08_danh-dan.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_08.mp3"
-        },
-        {
-         "caption": "chơi cờ vua",
-         "img": "images/b12/hoat-dong/act_09_choi-co-vua.jpg",
-         "big": "Hình",
-         "audio": "audio/b12/{voice}/vocab_hoat_dong_09.mp3"
+          "id": "bao-lau",
+          "label": "Bao lâu rồi?",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "explain": true,
+              "title": "ASKING ABOUT DURATION",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "“{{Bao lâu::pink}}” is used to ask about the amount of time needed to complete an action or how long an event or activity lasts. Questions with “{{bao lâu::pink}}” usually ask about the duration of an activity or event.",
+                  "en": "“{{Bao lâu::pink}}” is used to ask about the amount of time needed to complete an action or how long an event or activity lasts. Questions with “{{bao lâu::pink}}” usually ask about the duration of an activity or event."
+                },
+                {
+                  "type": "structure",
+                  "vi": "Subject + Verb + ... + {{bao lâu::pink}} + {{rồi::lav}}?"
+                },
+                {
+                  "type": "paragraph",
+                  "vi": "“{{Rồi::lav}}” is used at the end of a sentence to indicate that an action or state started in the past and continues up to the present. When used with a duration, “{{rồi::lav}}” emphasizes how long the action or state has continued until now.",
+                  "en": "“{{Rồi::lav}}” is used at the end of a sentence to indicate that an action or state started in the past and continues up to the present. When used with a duration, “{{rồi::lav}}” emphasizes how long the action or state has continued until now."
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How long have you been in Vietnam?",
+              "vi": "Bạn ở Việt Nam {{bao lâu::pink}} {{rồi::lav}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I've been in Vietnam for six months already.",
+              "vi": "Mình ở Việt Nam sáu tháng {{rồi::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How long has your younger brother been studying English?",
+              "vi": "Em trai của bạn học tiếng Anh {{bao lâu::pink}} {{rồi::lav}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "hơn",
+                  "en": "Over, more than",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "My younger brother has been studying English for more than five years already.",
+              "vi": "Em trai của mình học tiếng Anh {{hơn::pink}} năm năm {{rồi::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How long have you known Giang?",
+              "vi": "Bạn {{biết::pink}} Giang {{bao lâu::pink}} {{rồi::lav}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I've known Giang for more than fifteen years already.",
+              "vi": "Mình {{biết::pink}} Giang {{hơn::pink}} mười lăm năm {{rồi::lav}}."
+            }
+          ]
         }
-       ]
-      },
-      {
-       "type": "photoFill",
-       "num": 6,
-       "columns": 3,
-       "instructionVi": "Nhìn vào hình và điền từ thích hợp.",
-       "instructionEn": "Look at the pictures and fill in the appropriate words.",
-       "words": [
-        "chơi bóng đá",
-        "chơi cầu lông",
-        "chơi bóng rổ",
-        "bơi",
-        "chạy bộ",
-        "vẽ",
-        "hát",
-        "đánh đàn",
-        "chơi cờ vua"
-       ],
-       "items": [
-        {
-         "img": "images/b12/hoat-dong/act_04_boi.jpg",
-         "name": "Hình 1",
-         "template": "{0}",
-         "answers": [
-          [
-           "bơi"
-          ]
-         ],
-         "example": true
-        },
-        {
-         "img": "images/b12/hoat-dong/act_03_choi-bong-ro.jpg",
-         "name": "Hình 2",
-         "template": "{0}",
-         "answers": [
-          [
-           "chơi bóng rổ"
-          ]
-         ]
-        },
-        {
-         "img": "images/b12/hoat-dong/act_07_hat.jpg",
-         "name": "Hình 3",
-         "template": "{0}",
-         "answers": [
-          [
-           "hát"
-          ]
-         ]
-        },
-        {
-         "img": "images/b12/hoat-dong/act_05_chay-bo.jpg",
-         "name": "Hình 4",
-         "template": "{0}",
-         "answers": [
-          [
-           "chạy bộ"
-          ]
-         ]
-        },
-        {
-         "img": "images/b12/hoat-dong/act_09_choi-co-vua.jpg",
-         "name": "Hình 5",
-         "template": "{0}",
-         "answers": [
-          [
-           "chơi cờ vua"
-          ]
-         ]
-        },
-        {
-         "img": "images/b12/hoat-dong/act_01_choi-bong-da.jpg",
-         "name": "Hình 6",
-         "template": "{0}",
-         "answers": [
-          [
-           "chơi bóng đá"
-          ]
-         ]
-        },
-        {
-         "img": "images/b12/hoat-dong/act_08_danh-dan.jpg",
-         "name": "Hình 7",
-         "template": "{0}",
-         "answers": [
-          [
-           "đánh đàn"
-          ]
-         ]
-        },
-        {
-         "img": "images/b12/hoat-dong/act_06_ve.jpg",
-         "name": "Hình 8",
-         "template": "{0}",
-         "answers": [
-          [
-           "vẽ"
-          ]
-         ]
-        },
-        {
-         "img": "images/b12/hoat-dong/act_02_choi-cau-long.jpg",
-         "name": "Hình 9",
-         "template": "{0}",
-         "answers": [
-          [
-           "chơi cầu lông"
-          ]
-         ]
-        }
-       ]
-      }
-     ]
+      ]
     }
-   ]
-  },
-  {
-   "id": "ngu-phap",
-   "titleVi": "Ngữ pháp",
-   "titleEn": "Grammar",
-   "subtopics": [
-    {
-     "id": "bao-lau",
-     "label": "Bao lâu",
-     "exercises": [
-      {
-       "type": "grammarNote",
-       "noNum": true,
-       "instructionVi": "",
-       "title": "BAO LÂU – ASKING ABOUT DURATION",
-       "blocks": [
-        {
-         "type": "paragraph",
-         "vi": "“Bao lâu” được dùng để hỏi về khoảng thời gian cần thiết để thực hiện một hành động, hoặc khoảng thời gian một sự việc diễn ra. Câu hỏi với “bao lâu” thường muốn biết một hoạt động kéo dài trong bao nhiêu thời gian.",
-         "en": "“{{Bao lâu::pink}}” is used to ask about the amount of time needed to complete an action or how long an event or activity lasts. Questions with “{{bao lâu::pink}}” usually ask about the duration of an activity or event."
-        },
-        {
-         "type": "structure",
-         "vi": "Chủ ngữ + Động từ + ... + {{bao lâu::pink}} + {{rồi::pink}}?",
-         "en": "Subject + Verb + ... + {{bao lâu::pink}} + {{rồi::pink}}?"
-        },
-        {
-         "type": "paragraph",
-         "vi": "“Rồi” được dùng ở cuối câu để diễn tả một hành động hoặc trạng thái đã bắt đầu trong quá khứ và vẫn tiếp tục đến hiện tại. Khi kết hợp với khoảng thời gian, “rồi” nhấn mạnh rằng sự việc đã diễn ra được một khoảng thời gian tính đến thời điểm nói.",
-         "en": "“{{Rồi::pink}}” is used at the end of a sentence to indicate that an action or state started in the past and continues up to the present. When used with a duration, “{{rồi::pink}}” emphasizes how long the action or state has continued until now."
-        },
-        {
-         "type": "examples",
-         "items": [
-          {
-           "vi": "Bạn học tiếng Việt {{bao lâu::pink}}?",
-           "en": "How long have you studied Vietnamese?"
-          },
-          {
-           "vi": "Anh Minh ở Sài Gòn {{bao lâu::pink}} {{rồi::pink}}?",
-           "en": "How long has Minh been living in Saigon?"
-          }
-         ]
-        },
-        {
-         "type": "heading",
-         "vi": "Cách trả lời",
-         "en": "How to answer",
-         "tone": "purple"
-        },
-        {
-         "type": "paragraph",
-         "vi": "Khi trả lời câu hỏi với “bao lâu”, chúng ta thường sử dụng các đơn vị thời gian như: phút, giờ, ngày, tuần, tháng, năm.",
-         "en": "When answering questions with “{{bao lâu::pink}}”, we usually use units of time such as minutes, hours, days, weeks, months, and years."
-        },
-        {
-         "type": "structure",
-         "vi": "Chủ ngữ + Động từ + {{[Khoảng thời gian]::blue}} + {{rồi::pink}}.",
-         "en": "Subject + Verb + {{[Duration]::blue}} + {{rồi::pink}}."
-        },
-        {
-         "type": "heading",
-         "vi": "Một số đơn vị thời gian",
-         "en": "Common units of time",
-         "tone": "purple"
-        },
-        {
-         "type": "table",
-         "columns": [
-          "Tiếng Việt",
-          "English"
-         ],
-         "rows": [
-          [
-           "5 phút",
-           "5 minutes"
-          ],
-          [
-           "2 tiếng / 2 giờ",
-           "2 hours"
-          ],
-          [
-           "3 ngày",
-           "3 days"
-          ],
-          [
-           "2 tuần",
-           "2 weeks"
-          ],
-          [
-           "6 tháng",
-           "6 months"
-          ],
-          [
-           "1 năm",
-           "1 year"
-          ]
-         ]
-        },
-        {
-         "type": "examples",
-         "items": [
-          {
-           "vi": "A: Chị chơi bóng rổ {{bao lâu::pink}} {{rồi::pink}}?",
-           "en": "A: How long have you been playing basketball?"
-          },
-          {
-           "vi": "B: Chị chơi bóng rổ {{6 tháng::blue}} {{rồi::pink}}.",
-           "en": "B: I have been playing basketball for six months."
-          },
-          {
-           "vi": "A: Cô Ánh làm việc ở bệnh viện {{bao lâu::pink}} {{rồi::pink}}?",
-           "en": "A: How long has Ms. Ánh been working in the hospital?"
-          },
-          {
-           "vi": "B: Cô làm việc ở bệnh viện {{hơn 12 năm::blue}} {{rồi::pink}}.",
-           "en": "B: I've been working in the hospital for over 12 years now."
-          },
-          {
-           "vi": "A: Em học bài {{bao lâu::pink}} {{rồi::pink}}?",
-           "en": "A: How long have you been learning?"
-          },
-          {
-           "vi": "B: Em học {{khoảng 3 tiếng::blue}} {{rồi::pink}}.",
-           "en": "B: I have been learning for about 3 hours now."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
