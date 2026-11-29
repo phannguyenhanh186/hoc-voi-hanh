@@ -5,7 +5,7 @@
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
     "removed": "Bai 11 doi sang kieu bai 9/10 (flow + flat sidebar). Bo Phat am, Nghe, Doc, Noi, bai tap sau Ngu phap; noi dung cu luu o _archive.",
-    "todo_audio": "audio/b11/nam: Tong hop = sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_anh, sum_phap, sum_duc, sum_my, sum_tay_ban_nha, sum_uc, sum_thai_lan, sum_trung_quoc, sum_han_quoc, sum_nhat_ban, sum_lao, sum_viet_nam, sum_toi_tu, sum_ca_si, sum_dien_vien, sum_noi_tieng, sum_truoc, sum_dung_roi, sum_minh_la_nguoi_my, sum_adele_la_ca_si_nguoi_anh, sum_minh_di_du_lich_duc_5_thang_truoc, sum_nam_khong_phai_la_nguoi_han, sum_henry_la_nguoi_anh_dung_khong_khong_henry_la_nguoi_uc. Cac trang 'teach' khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_nuoc_*, listen_ex7_*, listen_ex8_* khong con dung."
+    "todo_audio": "audio/b11/nam: Tong hop = sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_anh, sum_phap, sum_duc, sum_my, sum_tay_ban_nha, sum_uc, sum_thai_lan, sum_trung_quoc, sum_han_quoc, sum_nhat_ban, sum_lao, sum_viet_nam, sum_toi_tu, sum_ca_si, sum_dien_vien, sum_noi_tieng, sum_truoc, sum_dung_roi, sum_minh_la_nguoi_my, sum_adele_la_ca_si_nguoi_anh, sum_minh_di_du_lich_duc_5_thang_truoc, sum_nam_khong_phai_la_nguoi_han, sum_henry_la_nguoi_anh_dung_khong_khong_henry_la_nguoi_uc. Cac trang 'teach' khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_nuoc_*, listen_ex7_*, listen_ex8_* khong con dung. Phan Nghe: audio/b11/nam/listen_01.mp3 den listen_04.mp3 (doc ca cau: Anna la nguoi Anh / Anh ho cua Linh la nguoi Han Quoc / Helen la nguoi My / An la nguoi Trung Quoc)."
   },
   "flow": true,
   "flat": true,
@@ -621,6 +621,102 @@
               "noNum": true,
               "en": "No. He comes from Laos",
               "vi": "{{Không::blue}}. Anh ấy tới từ Lào."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nghe",
+      "titleVi": "Nghe",
+      "titleEn": "Listening",
+      "subtopics": [
+        {
+          "id": "nghe",
+          "label": "Nghe",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "items": [
+                {
+                  "template": "Anna là người {0}.",
+                  "answers": [
+                    [
+                      "Anh"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_01.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "items": [
+                {
+                  "template": "Anh họ của Linh là người {0}.",
+                  "answers": [
+                    [
+                      "Hàn Quốc",
+                      "Hàn"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_02.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "items": [
+                {
+                  "template": "Helen là người {0}.",
+                  "answers": [
+                    [
+                      "Mỹ"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_03.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "items": [
+                {
+                  "template": "An là người {0}.",
+                  "answers": [
+                    [
+                      "Trung Quốc",
+                      "Trung"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_04.mp3"
+                }
+              ]
             }
           ]
         }
