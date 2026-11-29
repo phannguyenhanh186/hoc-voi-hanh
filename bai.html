@@ -262,10 +262,11 @@
       }
       const rows = [];
       (ex.items || []).forEach(function (item, i) {
+        const qn = (ex.startAt || 0) + i + 1;   // startAt: bài tách 1 câu / trang vẫn đánh số liên tục
         const row = el('div', 'bai-fill-row');
-        const num = el('button', 'bai-chip bai-tone-lav bai-num', String(i + 1));
-        num.type = 'button'; num.dataset.text = 'câu ' + (i + 1);
-        num.setAttribute('aria-label', 'Nghe câu ' + (i + 1));
+        const num = el('button', 'bai-chip bai-tone-lav bai-num', String(qn));
+        num.type = 'button'; num.dataset.text = 'câu ' + qn;
+        num.setAttribute('aria-label', 'Nghe câu ' + qn);
         num.addEventListener('click', function () { play(resolveAudio(item.audio), num); });
         row.appendChild(num);
 
@@ -315,10 +316,11 @@
     function renderRepeatSentences(ex) {
       const wrap = el('div', 'bai-fill');
       (ex.items || []).forEach(function (item, i) {
+        const qn = (ex.startAt || 0) + i + 1;   // startAt: bài tách 1 câu / trang vẫn đánh số liên tục
         const row = el('div', 'bai-fill-row');
-        const num = el('button', 'bai-chip bai-tone-lav bai-num', String(i + 1));
-        num.type = 'button'; num.dataset.text = 'câu ' + (i + 1);
-        num.setAttribute('aria-label', 'Nghe câu ' + (i + 1));
+        const num = el('button', 'bai-chip bai-tone-lav bai-num', String(qn));
+        num.type = 'button'; num.dataset.text = 'câu ' + qn;
+        num.setAttribute('aria-label', 'Nghe câu ' + qn);
         num.addEventListener('click', function () {
           const src = resolveAudio(item.audio || ex.audio);
           if (src) play(src, num);
@@ -1841,17 +1843,18 @@
       const wrap = el('div', 'bai-fill');
       const rows = [];
       (ex.items || []).forEach(function (item, i) {
+        const qn = (ex.startAt || 0) + i + 1;   // startAt: bài tách 1 câu / trang vẫn đánh số liên tục
         const row = el('div', 'bai-fill-row');
-        const num = el('button', 'bai-chip bai-tone-lav bai-num', String(i + 1));
-        num.type = 'button'; num.dataset.text = 'câu ' + (i + 1);
-        num.setAttribute('aria-label', 'Nghe câu ' + (i + 1));
+        const num = el('button', 'bai-chip bai-tone-lav bai-num', String(qn));
+        num.type = 'button'; num.dataset.text = 'câu ' + qn;
+        num.setAttribute('aria-label', 'Nghe câu ' + qn);
         if (item.audio || ex.audio) {
           num.addEventListener('click', function () { play(resolveAudio(item.audio || ex.audio), num); });
         } else {
           num.disabled = true; num.style.cursor = 'default';   // bài điền không có audio
         }
         row.appendChild(num);
-        const built = buildFillLine(item.template, item.answers || [], 'Câu ' + (i + 1));
+        const built = buildFillLine(item.template, item.answers || [], 'Câu ' + qn);
         if (ex.blankWidth) built.cells.forEach(function (c) { c.input.style.width = ex.blankWidth; c.input.style.maxWidth = '100%'; });
         const mark = el('span', 'bai-mark'); built.line.appendChild(mark);
         row.appendChild(built.line);
