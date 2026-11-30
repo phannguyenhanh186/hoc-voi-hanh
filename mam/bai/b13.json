@@ -5,7 +5,7 @@
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
     "todo": "Con thieu: muc Nghe va muc Luyen tap (se bo sung sau).",
-    "todo_audio": "Cac trang teach khong dung audio. Phan Tong hop: audio/b13/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_du_an, sum_bat_dau, sum_may_bay, sum_xe_buyt, sum_o_to, sum_xe_may, sum_di_bo, sum_truong, sum_cho_lam, sum_gan, sum_xa, sum_nua, sum_tai_vi, sum_gio, sum_tieng, sum_minh_lam_viec_tu_9_gio_sang_toi_6_gio_toi, sum_hoc_sinh_thuong_toi_truong_bang_xe_buyt, sum_ban_di_lam_bang_gi, sum_di_tu_vung_tau_toi_binh_duong_bang_o_to_mat_bao_lau, sum_nau_com_thuong_mat_bon_muoi_lam_phut."
+    "todo_audio": "Cac trang teach khong dung audio. Phan Tong hop: audio/b13/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_du_an, sum_bat_dau, sum_may_bay, sum_xe_buyt, sum_o_to, sum_xe_may, sum_di_bo, sum_truong, sum_cho_lam, sum_gan, sum_xa, sum_nua, sum_tai_vi, sum_tieng, sum_minh_lam_viec_tu_9_gio_sang_toi_6_gio_toi, sum_hoc_sinh_thuong_toi_truong_bang_xe_buyt, sum_ban_di_lam_bang_gi, sum_di_tu_vung_tau_toi_binh_duong_bang_o_to_mat_bao_lau, sum_nau_com_thuong_mat_bon_muoi_lam_phut."
   },
   "flow": true,
   "flat": true,
@@ -622,10 +622,6 @@
                     {
                       "vi": "tại vì",
                       "en": "because"
-                    },
-                    {
-                      "vi": "giờ",
-                      "en": "o'clock (time on a clock)"
                     },
                     {
                       "vi": "tiếng",
