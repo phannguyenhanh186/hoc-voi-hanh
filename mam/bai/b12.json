@@ -4,7 +4,7 @@
   "title": "Bạn biết Nghĩa bao lâu rồi?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo_audio": "Bai 12 lam lai theo kieu flow (teach), cac trang teach khong dung audio. Audio cu pron_*, listen_ex2_* khong con dung."
+    "todo_audio": "Bai 12 lam lai theo kieu flow (teach), cac trang teach khong dung audio. Audio cu pron_*, listen_ex2_* khong con dung. Phan Nghe: 1 file doan nghe audio/b12/nam/listen_01.mp3 (dung chung cho ca 3 cau hoi: Mai la ban than cua Lan; Lan biet Mai hon 5 nam; Mai biet choi dan)."
   },
   "flow": true,
   "flat": true,
@@ -433,6 +433,85 @@
               "noNum": true,
               "en": "Hân is my best friend. I've known Hân for more than eight years already.",
               "vi": "Hân là {{bạn thân::pink}} của mình. Mình {{biết::pink}} Hân {{hơn::pink}} tám năm {{rồi::lav}}."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nghe",
+      "titleVi": "Nghe",
+      "titleEn": "Listening",
+      "subtopics": [
+        {
+          "id": "nghe",
+          "label": "Nghe",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "16ch",
+              "items": [
+                {
+                  "template": "Mai là gì của Lan? {0}",
+                  "answers": [
+                    [
+                      "bạn thân"
+                    ]
+                  ],
+                  "audio": "audio/b12/{voice}/listen_01.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "16ch",
+              "items": [
+                {
+                  "template": "Lan biết Mai bao lâu rồi? {0}",
+                  "answers": [
+                    [
+                      "hơn 5 năm",
+                      "hơn năm năm"
+                    ]
+                  ],
+                  "audio": "audio/b12/{voice}/listen_01.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "16ch",
+              "items": [
+                {
+                  "template": "Mai biết chơi gì? {0}",
+                  "answers": [
+                    [
+                      "chơi đàn",
+                      "đàn"
+                    ]
+                  ],
+                  "audio": "audio/b12/{voice}/listen_01.mp3"
+                }
+              ]
             }
           ]
         }
