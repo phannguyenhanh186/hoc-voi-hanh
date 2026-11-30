@@ -4,7 +4,6 @@
   "title": "Đi từ Hà Nội tới Sài Gòn bằng máy bay mất bao lâu?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo": "Con thieu: muc Luyen tap (se bo sung sau).",
     "todo_audio": "Phan Nghe: 1 file doan nghe audio/b13/nam/listen_01.mp3 (dung chung cho ca 4 cau hoi: Sai Gon-Can Tho bang xe khach hon 3 tieng; Can Tho-Bac Lieu tu 3 toi 4 tieng; Bac Lieu-Ca Mau hon 1 tieng 30 phut; Ca Mau-Sai Gon hon 6 tieng). Cac trang teach khong dung audio. Phan Tong hop: audio/b13/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_du_an, sum_bat_dau, sum_may_bay, sum_xe_buyt, sum_o_to, sum_xe_may, sum_di_bo, sum_truong, sum_cho_lam, sum_gan, sum_xa, sum_nua, sum_tai_vi, sum_tieng, sum_minh_lam_viec_tu_9_gio_sang_toi_6_gio_toi, sum_hoc_sinh_thuong_toi_truong_bang_xe_buyt, sum_ban_di_lam_bang_gi, sum_di_tu_vung_tau_toi_binh_duong_bang_o_to_mat_bao_lau, sum_nau_com_thuong_mat_bon_muoi_lam_phut."
   },
   "flow": true,
@@ -796,6 +795,37 @@
                 }
               ],
               "pdf": "pdf/b13-tong-hop.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "titleVi": "Luyện tập",
+      "titleEn": "Practice",
+      "subtopics": [
+        {
+          "id": "noi",
+          "label": "Luyện tập",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "writeParagraph",
+              "num": 1,
+              "instructionVi": "Viết một đoạn văn nói về bản thân bằng cách trả lời những câu hỏi sau:",
+              "instructionEn": "Write a paragraph about yourself, answering the following questions:",
+              "questions": [
+                "Bạn thường nấu ăn mất bao lâu?",
+                "Bạn làm việc từ thứ mấy tới thứ mấy? Mỗi ngày bạn làm việc từ mấy giờ tới mấy giờ?",
+                "Bạn thường đi từ nhà tới chỗ làm bằng gì? Mất bao lâu?"
+              ],
+              "example": {
+                "label": "Mẫu",
+                "text": "Mình thường nấu ăn mất hai mươi phút. Mình đi làm từ thứ hai tới thứ sáu. Mỗi ngày mình làm việc từ chín giờ sáng tới bảy giờ tối. Mình thường đi bộ tới chỗ làm mất ba mươi phút."
+              },
+              "rows": 6,
+              "noNum": true
             }
           ]
         }
