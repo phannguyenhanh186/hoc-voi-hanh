@@ -416,6 +416,23 @@
               "noNum": true,
               "en": "I've known Giang for more than fifteen years already.",
               "vi": "Mình {{biết::pink}} Giang {{hơn::pink}} mười lăm năm {{rồi::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "bạn thân",
+                  "en": "Best friend",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Hân is my best friend. I've known Hân for more than eight years already.",
+              "vi": "Hân là {{bạn thân::pink}} của mình. Mình {{biết::pink}} Hân {{hơn::pink}} tám năm {{rồi::lav}}."
             }
           ]
         }
