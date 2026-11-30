@@ -746,6 +746,37 @@
           ]
         }
       ]
+    },
+    {
+      "id": "noi",
+      "titleVi": "Luyện tập",
+      "titleEn": "Practice",
+      "subtopics": [
+        {
+          "id": "noi",
+          "label": "Luyện tập",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "writeParagraph",
+              "num": 1,
+              "instructionVi": "Viết một đoạn văn nói về bản thân bằng cách trả lời những câu hỏi sau:",
+              "instructionEn": "Write a paragraph about yourself, answering the following questions:",
+              "questions": [
+                "Bạn biết nói tiếng gì?",
+                "Bạn có biết chơi đàn không? Đàn pi-a-nô hay đàn ghi-ta?",
+                "Bạn có biết chơi bóng đá hay cầu lông không?"
+              ],
+              "example": {
+                "label": "Mẫu",
+                "text": "Mình biết nói tiếng Việt và tiếng Anh. Mình biết chơi đàn pi-a-nô nhưng mình không biết chơi đàn ghi-ta. Mình không biết chơi bóng đá hay cầu lông."
+              },
+              "rows": 6,
+              "noNum": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }
