@@ -25,7 +25,6 @@
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "explain": true,
               "title": "FROM ... TO ...",
               "blocks": [
                 {
@@ -152,7 +151,6 @@
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "explain": true,
               "title": "BY (MEANS OR METHOD)",
               "blocks": [
                 {
@@ -335,7 +333,6 @@
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "explain": true,
               "title": "ASKING ABOUT MEANS OF TRANSPORTATION",
               "blocks": [
                 {
@@ -386,7 +383,6 @@
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "explain": true,
               "title": "ASKING HOW LONG AN ACTIVITY TAKES",
               "blocks": [
                 {
@@ -445,7 +441,6 @@
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "explain": true,
               "title": "HOW MUCH TIME AN ACTIVITY TAKES",
               "blocks": [
                 {
@@ -475,7 +470,6 @@
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "explain": true,
               "title": "",
               "blocks": [
                 {
