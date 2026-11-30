@@ -4,7 +4,7 @@
   "title": "Bạn biết Nghĩa bao lâu rồi?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo_audio": "Bai 12 lam lai theo kieu flow (teach), cac trang teach khong dung audio. Audio cu pron_*, listen_ex2_* khong con dung. Phan Nghe: 1 file doan nghe audio/b12/nam/listen_01.mp3 (dung chung cho ca 3 cau hoi: Mai la ban than cua Lan; Lan biet Mai hon 5 nam; Mai biet choi dan)."
+    "todo_audio": "Bai 12 lam lai theo kieu flow (teach), cac trang teach khong dung audio. Audio cu pron_*, listen_ex2_* khong con dung. Phan Nghe: 1 file doan nghe audio/b12/nam/listen_01.mp3 (dung chung cho ca 3 cau hoi: Mai la ban than cua Lan; Lan biet Mai hon 5 nam; Mai biet boi). Phan Tong hop: audio/b12/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_biet, sum_noi, sum_boi, sum_choi, sum_bong_da, sum_cau_long, sum_dan_pi_a_no, sum_dan_ghi_ta, sum_o_day, sum_duong, sum_quan, sum_hon, sum_ban_than, sum_ba_cua_minh_biet_noi_tieng_phap, sum_ban_co_biet_noi_tieng_nhat_ban_khong, sum_minh_khong_biet_duong_o_day, sum_ban_o_viet_nam_bao_lau_roi, sum_minh_biet_giang_hon_muoi_lam_nam_roi."
   },
   "flow": true,
   "flat": true,
@@ -439,6 +439,69 @@
       ]
     },
     {
+      "id": "chi-thoi",
+      "titleVi": "Chỉ...thôi",
+      "titleEn": "Only ... that's all",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "chi-thoi",
+          "label": "Chỉ...thôi",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "explain": true,
+              "title": "EXPRESSING LIMITATION",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{chỉ::pink}} ... {{thôi::lav}}” to say that something is limited. “{{Chỉ::pink}}” is equivalent to the words Only/Just in English, while “{{Thôi::lav}}” is an ending particle meaning that's all/nothing else.",
+                  "en": "We use “{{chỉ::pink}} ... {{thôi::lav}}” to say that something is limited. “{{Chỉ::pink}}” is equivalent to the words Only/Just in English, while “{{Thôi::lav}}” is an ending particle meaning that's all/nothing else."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "Subject + {{chỉ::pink}} + Verb/Adjective + {{thôi::lav}}."
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I only know English.",
+              "vi": "Mình {{chỉ::pink}} biết tiếng Anh {{thôi::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "My younger brother only knows how to play football.",
+              "vi": "Em trai của mình {{chỉ::pink}} biết chơi bóng đá {{thôi::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Phong is my best friend. He only knows how to play guitar.",
+              "vi": "Phong là bạn thân của mình. Bạn ấy {{chỉ::pink}} biết chơi đàn ghi-ta {{thôi::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I don't know the way to district Two. I only know the way here.",
+              "vi": "Mình không biết đường tới quận Hai. Mình {{chỉ::pink}} biết đường ở đây {{thôi::lav}}."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "nghe",
       "titleVi": "Nghe",
       "titleEn": "Listening",
@@ -505,13 +568,163 @@
                   "template": "Mai biết chơi gì? {0}",
                   "answers": [
                     [
-                      "chơi đàn",
-                      "đàn"
+                      "bơi"
                     ]
                   ],
                   "audio": "audio/b12/{voice}/listen_01.mp3"
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tong-hop",
+      "titleVi": "Tổng hợp",
+      "titleEn": "Summary",
+      "subtopics": [
+        {
+          "id": "tong-hop",
+          "label": "Từ vựng & ngữ pháp",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "summary",
+              "noNum": true,
+              "title": "Bạn biết Nghĩa bao lâu rồi?",
+              "titleEm": "tổng hợp",
+              "desc": "Say what you know how to do, ask if someone knows something, and ask how long something has lasted.",
+              "audio": "audio/b12/{voice}/sum_{slug}.mp3",
+              "blocks": [
+                {
+                  "kind": "table",
+                  "rows": [
+                    {
+                      "group": "Biết & kỹ năng · Knowing & skills"
+                    },
+                    {
+                      "vi": "biết",
+                      "en": "to know"
+                    },
+                    {
+                      "vi": "nói",
+                      "en": "to say, to speak"
+                    },
+                    {
+                      "vi": "bơi",
+                      "en": "to swim"
+                    },
+                    {
+                      "vi": "chơi",
+                      "en": "to play"
+                    },
+                    {
+                      "vi": "bóng đá",
+                      "en": "football"
+                    },
+                    {
+                      "vi": "cầu lông",
+                      "en": "badminton"
+                    },
+                    {
+                      "vi": "đàn pi-a-nô",
+                      "en": "piano"
+                    },
+                    {
+                      "vi": "đàn ghi-ta",
+                      "en": "guitar"
+                    },
+                    {
+                      "group": "Từ mới · New words"
+                    },
+                    {
+                      "vi": "ở đây",
+                      "en": "here"
+                    },
+                    {
+                      "vi": "đường",
+                      "en": "street / way"
+                    },
+                    {
+                      "vi": "quận",
+                      "en": "district"
+                    },
+                    {
+                      "vi": "hơn",
+                      "en": "over, more than"
+                    },
+                    {
+                      "vi": "bạn thân",
+                      "en": "best friend"
+                    }
+                  ]
+                },
+                {
+                  "kind": "table",
+                  "label": "Ngữ pháp · Grammar",
+                  "rows": [
+                    {
+                      "vi": "{{Biết::pink}} + [Verb]",
+                      "en": "To know how to do an activity or skill. “Know how to cook.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Biết::pink}} + [Noun]",
+                      "en": "To know a person, place, or piece of information. “I know Linh's mother.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{tiếng::lav}} + [Country name]",
+                      "en": "Talk about a language. “Vietnamese language” = tiếng Việt.",
+                      "play": false
+                    },
+                    {
+                      "vi": "... {{có::lav}} {{biết::pink}} + [verb/noun] + {{không::blue}}?",
+                      "en": "Ask if someone knows how to do something or knows something. “Do you know how to speak Japanese?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "Subject + Verb + ... + {{bao lâu::pink}} + {{rồi::lav}}?",
+                      "en": "Ask how long something has lasted until now. “How long have you been in Vietnam?”",
+                      "play": false
+                    }
+                  ],
+                  "tone": "yellow"
+                },
+                {
+                  "kind": "examples",
+                  "label": "Ví dụ · Examples",
+                  "items": [
+                    {
+                      "vi": "Ba của mình biết nói tiếng Pháp.",
+                      "en": "My father knows how to speak French."
+                    },
+                    {
+                      "vi": "Bạn có biết nói tiếng Nhật Bản không?",
+                      "en": "Do you know how to speak Japanese?"
+                    },
+                    {
+                      "vi": "Mình không biết đường ở đây.",
+                      "en": "I don't know the way here."
+                    },
+                    {
+                      "vi": "Bạn ở Việt Nam bao lâu rồi?",
+                      "en": "How long have you been in Vietnam?"
+                    },
+                    {
+                      "vi": "Mình biết Giang hơn mười lăm năm rồi.",
+                      "en": "I've known Giang for more than fifteen years already."
+                    }
+                  ]
+                },
+                {
+                  "kind": "tip",
+                  "label": "Mẹo · Tip",
+                  "text": "Use {{có ... không}} for a yes/no question. Answer {{Có, mình biết}} (yes) or {{Không, mình không biết}} (no)."
+                }
+              ],
+              "pdf": "pdf/b12-tong-hop.pdf"
             }
           ]
         }
