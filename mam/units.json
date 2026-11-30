@@ -96,7 +96,8 @@
       "id": "b13",
       "num": 13,
       "title": "Đi từ Hà Nội tới Sài Gòn bằng máy bay mất bao lâu?",
-      "status": "todo"
+      "status": "ready",
+      "page": "bai.html"
     },
     {
       "id": "b14",
