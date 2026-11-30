@@ -4,7 +4,7 @@
   "title": "Bạn biết Nghĩa bao lâu rồi?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo_audio": "Bai 12 lam lai theo kieu flow (teach), cac trang teach khong dung audio. Audio cu pron_*, listen_ex2_* khong con dung. Phan Nghe: 1 file doan nghe audio/b12/nam/listen_01.mp3 (dung chung cho ca 3 cau hoi: Mai la ban than cua Lan; Lan biet Mai hon 5 nam; Mai biet boi). Phan Tong hop: audio/b12/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_biet, sum_noi, sum_boi, sum_choi, sum_bong_da, sum_cau_long, sum_dan_pi_a_no, sum_dan_ghi_ta, sum_o_day, sum_duong, sum_quan, sum_hon, sum_ban_than, sum_ba_cua_minh_biet_noi_tieng_phap, sum_ban_co_biet_noi_tieng_nhat_ban_khong, sum_minh_khong_biet_duong_o_day, sum_ban_o_viet_nam_bao_lau_roi, sum_minh_biet_giang_hon_muoi_lam_nam_roi."
+    "todo_audio": "Bai 12 lam lai theo kieu flow (teach), cac trang teach khong dung audio. Audio cu pron_*, listen_ex2_* khong con dung. Phan Nghe: 1 file doan nghe audio/b12/nam/listen_01.mp3 (dung chung cho ca 3 cau hoi: Mai la ban than cua Lan; Lan biet Mai hon 5 nam; Mai biet boi). Phan Tong hop: audio/b12/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_biet, sum_noi, sum_boi, sum_choi, sum_bong_da, sum_cau_long, sum_dan_pi_a_no, sum_dan_ghi_ta, sum_o_day, sum_duong, sum_quan, sum_hon, sum_ban_than, sum_chi, sum_thoi, sum_ba_cua_minh_biet_noi_tieng_phap, sum_ban_co_biet_noi_tieng_nhat_ban_khong, sum_minh_khong_biet_duong_o_day, sum_ban_o_viet_nam_bao_lau_roi, sum_minh_biet_giang_hon_muoi_lam_nam_roi, sum_minh_chi_biet_tieng_anh_thoi."
   },
   "flow": true,
   "flat": true,
@@ -594,7 +594,7 @@
               "noNum": true,
               "title": "Bạn biết Nghĩa bao lâu rồi?",
               "titleEm": "tổng hợp",
-              "desc": "Say what you know how to do, ask if someone knows something, and ask how long something has lasted.",
+              "desc": "Say what you know how to do, ask if someone knows something, ask how long something has lasted, and say that something is limited.",
               "audio": "audio/b12/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
@@ -657,6 +657,14 @@
                     {
                       "vi": "bạn thân",
                       "en": "best friend"
+                    },
+                    {
+                      "vi": "chỉ",
+                      "en": "only, just"
+                    },
+                    {
+                      "vi": "thôi",
+                      "en": "that's all (ending particle)"
                     }
                   ]
                 },
@@ -688,6 +696,11 @@
                       "vi": "Subject + Verb + ... + {{bao lâu::pink}} + {{rồi::lav}}?",
                       "en": "Ask how long something has lasted until now. “How long have you been in Vietnam?”",
                       "play": false
+                    },
+                    {
+                      "vi": "Subject + {{chỉ::pink}} + Verb/Adjective + {{thôi::lav}}.",
+                      "en": "Say that something is limited. “I only know English.”",
+                      "play": false
                     }
                   ],
                   "tone": "yellow"
@@ -715,6 +728,10 @@
                     {
                       "vi": "Mình biết Giang hơn mười lăm năm rồi.",
                       "en": "I've known Giang for more than fifteen years already."
+                    },
+                    {
+                      "vi": "Mình chỉ biết tiếng Anh thôi.",
+                      "en": "I only know English."
                     }
                   ]
                 },
