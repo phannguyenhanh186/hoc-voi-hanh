@@ -4,8 +4,8 @@
   "title": "Đi từ Hà Nội tới Sài Gòn bằng máy bay mất bao lâu?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo": "Con thieu: muc Nghe va muc Luyen tap (se bo sung sau).",
-    "todo_audio": "Cac trang teach khong dung audio. Phan Tong hop: audio/b13/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_du_an, sum_bat_dau, sum_may_bay, sum_xe_buyt, sum_o_to, sum_xe_may, sum_di_bo, sum_truong, sum_cho_lam, sum_gan, sum_xa, sum_nua, sum_tai_vi, sum_tieng, sum_minh_lam_viec_tu_9_gio_sang_toi_6_gio_toi, sum_hoc_sinh_thuong_toi_truong_bang_xe_buyt, sum_ban_di_lam_bang_gi, sum_di_tu_vung_tau_toi_binh_duong_bang_o_to_mat_bao_lau, sum_nau_com_thuong_mat_bon_muoi_lam_phut."
+    "todo": "Con thieu: muc Luyen tap (se bo sung sau).",
+    "todo_audio": "Phan Nghe: 1 file doan nghe audio/b13/nam/listen_01.mp3 (dung chung cho ca 4 cau hoi: Sai Gon-Can Tho bang xe khach hon 3 tieng; Can Tho-Bac Lieu tu 3 toi 4 tieng; Bac Lieu-Ca Mau hon 1 tieng 30 phut; Ca Mau-Sai Gon hon 6 tieng). Cac trang teach khong dung audio. Phan Tong hop: audio/b13/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_du_an, sum_bat_dau, sum_may_bay, sum_xe_buyt, sum_o_to, sum_xe_may, sum_di_bo, sum_truong, sum_cho_lam, sum_gan, sum_xa, sum_nua, sum_tai_vi, sum_tieng, sum_minh_lam_viec_tu_9_gio_sang_toi_6_gio_toi, sum_hoc_sinh_thuong_toi_truong_bang_xe_buyt, sum_ban_di_lam_bang_gi, sum_di_tu_vung_tau_toi_binh_duong_bang_o_to_mat_bao_lau, sum_nau_com_thuong_mat_bon_muoi_lam_phut."
   },
   "flow": true,
   "flat": true,
@@ -542,6 +542,108 @@
               "noNum": true,
               "en": "I walk to the company within just ten minutes because my house is very close to the office.",
               "vi": "Mình đi bộ tới chỗ làm chỉ {{mất::pink}} mười phút (thôi) tại vì nhà của mình rất gần văn phòng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nghe",
+      "titleVi": "Nghe",
+      "titleEn": "Listening",
+      "subtopics": [
+        {
+          "id": "nghe",
+          "label": "Nghe",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Sài Gòn tới Cần Thơ bằng xe khách mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "hơn 3 tiếng",
+                      "hơn ba tiếng"
+                    ]
+                  ],
+                  "audio": "audio/b13/{voice}/listen_01.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Cần Thơ tới Bạc Liêu mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "từ 3 tới 4 tiếng",
+                      "từ ba tới bốn tiếng"
+                    ]
+                  ],
+                  "audio": "audio/b13/{voice}/listen_01.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Bạc Liêu tới Cà Mau mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "hơn 1 tiếng 30 phút",
+                      "hơn một tiếng ba mươi phút"
+                    ]
+                  ],
+                  "audio": "audio/b13/{voice}/listen_01.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Cà Mau về Sài Gòn mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "hơn 6 tiếng",
+                      "hơn sáu tiếng"
+                    ]
+                  ],
+                  "audio": "audio/b13/{voice}/listen_01.mp3"
+                }
+              ]
             }
           ]
         }
