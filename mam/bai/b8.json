@@ -4,7 +4,8 @@
   "title": "Bây giờ là mấy giờ?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo": "Bai 8 lam lai theo kieu flow (teach). Nghe giu tu bai cu, moi cau 1 trang (audio nghe1_01..05, nghe2_01..05, nghe3_01..03). Chua co Tong hop / Luyen tap (se bo sung sau). Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
+    "todo": "Bai 8 lam lai theo kieu flow (teach). Nghe giu tu bai cu. Tong hop da co. Chua co Luyen tap (se bo sung sau).",
+    "todo_audio": "Giu: nghe1_01..05, nghe2_01..05, nghe3_01..03 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_gio, sum_bay_gio, sum_luc, sum_phut, sum_ruoi, sum_sang, sum_trua, sum_chieu, sum_toi, sum_dem, sum_co_hen_voi, sum_bay_gio_la_6_gio, sum_minh_an_sang_luc_7_gio, sum_minh_toi_san_bay_luc_7_gio_40, sum_hom_nay_minh_di_lam_luc_8_gio_15_sang, sum_minh_thuong_tap_the_duc_luc_3_ruoi_chieu, sum_trang_thuong_di_ngu_luc_12_gio_dem. Cac trang teach khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
   },
   "flow": true,
   "flat": true,
@@ -656,6 +657,150 @@
                   ]
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tong-hop",
+      "titleVi": "Tổng hợp",
+      "titleEn": "Summary",
+      "subtopics": [
+        {
+          "id": "tong-hop",
+          "label": "Từ vựng & ngữ pháp",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "summary",
+              "noNum": true,
+              "title": "Bây giờ là mấy giờ?",
+              "titleEm": "tổng hợp",
+              "desc": "Tell the time, say when an action happens, and name the parts of the day.",
+              "audio": "audio/b8/{voice}/sum_{slug}.mp3",
+              "blocks": [
+                {
+                  "kind": "table",
+                  "rows": [
+                    {
+                      "group": "Từ vựng · Vocabulary"
+                    },
+                    {
+                      "vi": "giờ",
+                      "en": "hour, o'clock"
+                    },
+                    {
+                      "vi": "bây giờ",
+                      "en": "now"
+                    },
+                    {
+                      "vi": "lúc",
+                      "en": "at"
+                    },
+                    {
+                      "vi": "phút",
+                      "en": "minute"
+                    },
+                    {
+                      "vi": "rưỡi",
+                      "en": "half past"
+                    },
+                    {
+                      "vi": "sáng",
+                      "en": "morning"
+                    },
+                    {
+                      "vi": "trưa",
+                      "en": "noon"
+                    },
+                    {
+                      "vi": "chiều",
+                      "en": "afternoon"
+                    },
+                    {
+                      "vi": "tối",
+                      "en": "evening"
+                    },
+                    {
+                      "vi": "đêm",
+                      "en": "night"
+                    },
+                    {
+                      "vi": "có hẹn với",
+                      "en": "to have an appointment with someone"
+                    }
+                  ]
+                },
+                {
+                  "kind": "table",
+                  "label": "Ngữ pháp · Grammar",
+                  "rows": [
+                    {
+                      "vi": "[Number] + {{giờ::pink}}",
+                      "en": "Tell the hour. “8 o'clock” = 8 giờ.",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Verb] + {{lúc::pink}} + [Time]",
+                      "en": "Say when an action happens. “I eat breakfast at 7 o'clock.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Number] + {{giờ::pink}} + [Number] + {{phút::lav}}",
+                      "en": "Tell the hour and minutes; “phút” is optional. “4:15” = 4 giờ 15.",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Number] + {{giờ::pink}} + {{rưỡi::pink}}",
+                      "en": "Half past the hour. “Half past 5” = 5 giờ rưỡi.",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Time] + {{sáng::pink}} / {{trưa::blue}} / {{chiều::lav}} / {{tối::green}} / {{đêm::yellow}}",
+                      "en": "The part of the day. “7 AM” = 7 giờ sáng.",
+                      "play": false
+                    }
+                  ],
+                  "tone": "yellow"
+                },
+                {
+                  "kind": "examples",
+                  "label": "Ví dụ · Examples",
+                  "items": [
+                    {
+                      "vi": "Bây giờ là 6 giờ.",
+                      "en": "Now it is 6 o'clock."
+                    },
+                    {
+                      "vi": "Mình ăn sáng lúc 7 giờ.",
+                      "en": "I eat breakfast at 7 o'clock."
+                    },
+                    {
+                      "vi": "Mình tới sân bay lúc 7 giờ 40.",
+                      "en": "I arrived at the airport at 7:40."
+                    },
+                    {
+                      "vi": "Hôm nay mình đi làm lúc 8 giờ 15 sáng.",
+                      "en": "Today I went to work at 8:15 AM."
+                    },
+                    {
+                      "vi": "Mình thường tập thể dục lúc 3 rưỡi chiều.",
+                      "en": "I often exercise at 3:30 PM."
+                    },
+                    {
+                      "vi": "Trang thường đi ngủ lúc 12 giờ đêm.",
+                      "en": "Trang often goes to sleep at 12 night."
+                    }
+                  ]
+                },
+                {
+                  "kind": "tip",
+                  "label": "Mẹo · Tip",
+                  "text": "“{{phút}}” is optional when telling time: {{4 giờ 15}} = {{4 giờ 15 phút}}. After {{giờ}}, add {{rưỡi}} for half past: {{5 giờ rưỡi}}."
+                }
+              ],
+              "pdf": "pdf/b8-tong-hop.pdf"
             }
           ]
         }
