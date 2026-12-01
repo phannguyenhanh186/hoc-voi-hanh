@@ -2183,3 +2183,6 @@ a.lesson-row:hover { background: #FAFAF7; }
 
 /* Trang ghi chú (teach có "note"): tiêu đề to + dòng giải thích đóng khung, hiện sẵn */
 .bai-teach-note { margin-top: 6px; }
+
+/* Thêm tone vàng cho highlight ({{chữ::yellow}}) */
+.bai-hl-yellow { background: #FFE39A; }
