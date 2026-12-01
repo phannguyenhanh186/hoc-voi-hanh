@@ -5,7 +5,7 @@
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
     "todo": "Bai 8 lam lai theo kieu flow (teach). Nghe giu tu bai cu. Tong hop da co. Chua co Luyen tap (se bo sung sau).",
-    "todo_audio": "Giu: nghe1_01..05, nghe2_01..05, nghe3_01..03 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_gio, sum_bay_gio, sum_luc, sum_may_gio, sum_phut, sum_ruoi, sum_sang, sum_trua, sum_chieu, sum_toi, sum_dem, sum_co_hen_voi, sum_bay_gio_la_6_gio, sum_bay_gio_la_may_gio, sum_minh_an_sang_luc_7_gio, sum_ban_di_lam_luc_may_gio, sum_minh_toi_san_bay_luc_7_gio_40, sum_hom_nay_minh_di_lam_luc_8_gio_15_phut_sang, sum_minh_thuong_tap_the_duc_luc_3_gio_ruoi_chieu, sum_trang_thuong_di_ngu_luc_12_gio_dem. Cac trang teach khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
+    "todo_audio": "Giu: nghe1_01..05, nghe2_01..05, nghe3_01..03 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_gio, sum_bay_gio, sum_luc, sum_may_gio, sum_phut, sum_ruoi, sum_sang, sum_trua, sum_chieu, sum_toi, sum_dem, sum_co_hen_voi, sum_bay_gio_la_may_gio, sum_bay_gio_la_6_gio, sum_ban_di_lam_luc_may_gio, sum_minh_di_lam_luc_9_gio, sum_minh_toi_san_bay_luc_7_gio_40, sum_hom_nay_minh_di_lam_luc_8_gio_15_phut_sang, sum_minh_thuong_tap_the_duc_luc_3_gio_ruoi_chieu, sum_trang_thuong_di_ngu_luc_12_gio_dem. Cac trang teach khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
   },
   "flow": true,
   "flat": true,
@@ -817,33 +817,33 @@
                   "label": "Ngữ pháp · Grammar",
                   "rows": [
                     {
-                      "vi": "[Number] + {{giờ::pink}}",
-                      "en": "Tell the hour. “8 o'clock” = 8 giờ.",
+                      "vi": "[Number] + {{giờ::pink}} (+ [Number] + {{phút::lav}}) + {{sáng::pink}} / {{trưa::blue}} / {{chiều::lav}} / {{tối::green}}",
+                      "en": "Tell the time and the part of the day. “7 AM” = 7 giờ sáng.",
                       "play": false
                     },
                     {
-                      "vi": "[Verb] + {{lúc::pink}} + [Time]",
-                      "en": "Say when an action happens. “I eat breakfast at 7 o'clock.”",
-                      "play": false
-                    },
-                    {
-                      "vi": "[Question] + {{mấy giờ::pink}}?",
-                      "en": "Ask what time. “What time is it now?” = Bây giờ là mấy giờ?",
-                      "play": false
-                    },
-                    {
-                      "vi": "[Number] + {{giờ::pink}} + [Number] + {{phút::lav}}",
-                      "en": "Tell the hour and minutes; “phút” is optional. “4:15” = 4 giờ 15.",
-                      "play": false
-                    },
-                    {
-                      "vi": "[Number] + {{giờ::pink}} + {{rưỡi::pink}}",
+                      "vi": "[Number] {{giờ::pink}} + {{rưỡi::pink}}",
                       "en": "Half past the hour. “Half past 5” = 5 giờ rưỡi.",
                       "play": false
                     },
                     {
-                      "vi": "[Time] + {{sáng::pink}} / {{trưa::blue}} / {{chiều::lav}} / {{tối::green}} / {{đêm::yellow}}",
-                      "en": "The part of the day. “7 AM” = 7 giờ sáng.",
+                      "vi": "Bây giờ là {{mấy giờ::pink}}?",
+                      "en": "Ask what time it is now.",
+                      "play": false
+                    },
+                    {
+                      "vi": "Bây giờ là + [Time]",
+                      "en": "Say what time it is now. “Now it is 6 o'clock.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Verb] + {{lúc::pink}} {{mấy giờ::pink}}?",
+                      "en": "Ask what time an action happens. “What time do you go to work?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Verb] + {{lúc::pink}} + [Time]",
+                      "en": "Say what time an action happens. “I eat breakfast at 7 o'clock.”",
                       "play": false
                     }
                   ],
@@ -854,20 +854,20 @@
                   "label": "Ví dụ · Examples",
                   "items": [
                     {
-                      "vi": "Bây giờ là 6 giờ.",
-                      "en": "Now it is 6 o'clock."
-                    },
-                    {
                       "vi": "Bây giờ là mấy giờ?",
                       "en": "What time is it now?"
                     },
                     {
-                      "vi": "Mình ăn sáng lúc 7 giờ.",
-                      "en": "I eat breakfast at 7 o'clock."
+                      "vi": "Bây giờ là 6 giờ.",
+                      "en": "Now it is 6 o'clock."
                     },
                     {
                       "vi": "Bạn đi làm lúc mấy giờ?",
                       "en": "What time do you go to work?"
+                    },
+                    {
+                      "vi": "Mình đi làm lúc 9 giờ.",
+                      "en": "I go to work at 9 o'clock."
                     },
                     {
                       "vi": "Mình tới sân bay lúc 7 giờ 40.",
