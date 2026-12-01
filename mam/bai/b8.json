@@ -208,13 +208,13 @@
     },
     {
       "id": "buoi",
-      "titleVi": "Sáng - Trưa - Chiều - Tối",
-      "titleEn": "Morning - Noon - Afternoon - Evening",
+      "titleVi": "Sáng - Trưa - Chiều - Tối - Đêm",
+      "titleEn": "Morning - Noon - Afternoon - Evening - Night",
       "enOnly": true,
       "subtopics": [
         {
           "id": "buoi",
-          "label": "Sáng - Trưa - Chiều - Tối",
+          "label": "Sáng - Trưa - Chiều - Tối - Đêm",
           "hideLabel": true,
           "exercises": [
             {
@@ -225,8 +225,8 @@
               "blocks": [
                 {
                   "type": "paragraph",
-                  "vi": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening) to indicate different parts of the day.",
-                  "en": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening) to indicate different parts of the day."
+                  "vi": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening), “{{đêm::yellow}}” (night) to indicate different parts of the day.",
+                  "en": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening), “{{đêm::yellow}}” (night) to indicate different parts of the day."
                 }
               ]
             },
@@ -276,6 +276,18 @@
               "noNum": true,
               "en": "Tomorrow I have an appointment with Linh at 7:45 PM.",
               "vi": "Ngày mai mình có hẹn với Linh lúc 7 giờ 45 {{tối::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Yesterday, I finished working at 11 night",
+              "vi": "Hôm qua mình làm việc xong lúc 11 giờ {{đêm::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Trang often goes to sleep at 12 night",
+              "vi": "Trang thường đi ngủ lúc 12 giờ {{đêm::yellow}}."
             }
           ]
         }
