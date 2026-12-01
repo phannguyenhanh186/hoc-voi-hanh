@@ -4,7 +4,7 @@
   "title": "Bây giờ là mấy giờ?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo": "Bai 8 lam lai theo kieu flow (teach). Chua co Nghe / Tong hop / Luyen tap (se bo sung sau). Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
+    "todo": "Bai 8 lam lai theo kieu flow (teach). Nghe giu tu bai cu, moi cau 1 trang (audio nghe1_01..05, nghe2_01..05, nghe3_01..03). Chua co Tong hop / Luyen tap (se bo sung sau). Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
   },
   "flow": true,
   "flat": true,
@@ -326,14 +326,324 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "Yesterday I slept at 10 PM",
-              "vi": "Hôm qua mình ngủ lúc 10 giờ tối."
+              "en": "Yesterday I slept at 10:30 PM",
+              "vi": "Hôm qua mình ngủ lúc 10 giờ {{rưỡi::pink}} tối."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Tomorrow I go to work at 9:30 AM",
               "vi": "Ngày mai mình đi làm lúc 9 {{rưỡi::pink}} sáng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nghe",
+      "titleVi": "Nghe",
+      "titleEn": "Listening",
+      "subtopics": [
+        {
+          "id": "nghe",
+          "label": "Nghe",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_01.mp3",
+                  "options": [
+                    "07:10",
+                    "10:07",
+                    "07:17"
+                  ],
+                  "answer": "a"
+                }
+              ]
+            },
+            {
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_02.mp3",
+                  "options": [
+                    "12:45",
+                    "12:54",
+                    "04:12"
+                  ],
+                  "answer": "b"
+                }
+              ]
+            },
+            {
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_03.mp3",
+                  "options": [
+                    "08:30",
+                    "05:30",
+                    "20:30"
+                  ],
+                  "answer": "a"
+                }
+              ]
+            },
+            {
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_04.mp3",
+                  "options": [
+                    "02:15",
+                    "02:25",
+                    "14:25"
+                  ],
+                  "answer": "c"
+                }
+              ]
+            },
+            {
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 4,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_05.mp3",
+                  "options": [
+                    "12:25",
+                    "12:52",
+                    "00:25"
+                  ],
+                  "answer": "c"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe2_01.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "tám giờ mười phút sáng",
+                      "tám giờ mười sáng"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe2_02.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "ba giờ hai lăm phút chiều",
+                      "ba giờ hai mươi lăm chiều",
+                      "ba giờ hai mươi lăm phút chiều",
+                      "ba giờ hai lăm chiều"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe2_03.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "mười hai giờ mười bốn phút trưa",
+                      "mười hai giờ mười bốn trưa"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe2_04.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "bốn rưỡi chiều",
+                      "bốn giờ ba mươi chiều",
+                      "bốn giờ ba mươi phút chiều",
+                      "bốn giờ rưỡi chiều"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 4,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe2_05.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "chín giờ bốn ba phút tối",
+                      "chín giờ bốn mươi ba tối",
+                      "chín giờ bốn mươi ba phút tối",
+                      "chín giờ bốn ba tối"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "16ch",
+              "instructionVi": "Nghe và trả lời câu hỏi.",
+              "instructionEn": "Listen and answer the questions.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe3_01.mp3",
+                  "template": "Bây giờ là mấy giờ? {0}",
+                  "answers": [
+                    [
+                      "10:42",
+                      "10h42",
+                      "10 giờ 42",
+                      "mười giờ bốn mươi hai",
+                      "mười giờ bốn mươi hai phút",
+                      "mười giờ bốn hai",
+                      "mười giờ bốn hai phút"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "16ch",
+              "instructionVi": "Nghe và trả lời câu hỏi.",
+              "instructionEn": "Listen and answer the questions.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe3_02.mp3",
+                  "template": "Hiền đi làm lúc mấy giờ? {0}",
+                  "answers": [
+                    [
+                      "7:00",
+                      "07:00",
+                      "7h00",
+                      "07h00",
+                      "7 giờ 0",
+                      "07 giờ 00",
+                      "7h",
+                      "7 giờ",
+                      "07h",
+                      "bảy giờ",
+                      "bảy giờ sáng"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "16ch",
+              "instructionVi": "Nghe và trả lời câu hỏi.",
+              "instructionEn": "Listen and answer the questions.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe3_03.mp3",
+                  "template": "Hôm qua cô Tư đi ngủ lúc mấy giờ? {0}",
+                  "answers": [
+                    [
+                      "23:30",
+                      "23h30",
+                      "23 giờ 30",
+                      "mười một giờ ba mươi",
+                      "mười một giờ ba mươi phút",
+                      "mười một rưỡi",
+                      "mười một giờ rưỡi",
+                      "mười một giờ ba mươi đêm",
+                      "mười một giờ ba mươi tối",
+                      "mười một giờ ba mươi phút đêm",
+                      "mười một giờ ba mươi phút tối",
+                      "mười một rưỡi đêm",
+                      "mười một rưỡi tối",
+                      "mười một giờ rưỡi đêm",
+                      "mười một giờ rưỡi tối"
+                    ]
+                  ]
+                }
+              ]
             }
           ]
         }
