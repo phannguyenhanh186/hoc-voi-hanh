@@ -5,7 +5,7 @@
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
     "todo": "Bai 8 lam lai theo kieu flow (teach). Nghe giu tu bai cu. Tong hop da co. Chua co Luyen tap (se bo sung sau).",
-    "todo_audio": "Giu: nghe1_01..05, nghe2_01..05, nghe3_01..03 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_gio, sum_bay_gio, sum_luc, sum_phut, sum_ruoi, sum_sang, sum_trua, sum_chieu, sum_toi, sum_dem, sum_co_hen_voi, sum_bay_gio_la_6_gio, sum_minh_an_sang_luc_7_gio, sum_minh_toi_san_bay_luc_7_gio_40, sum_hom_nay_minh_di_lam_luc_8_gio_15_sang, sum_minh_thuong_tap_the_duc_luc_3_ruoi_chieu, sum_trang_thuong_di_ngu_luc_12_gio_dem. Cac trang teach khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
+    "todo_audio": "Giu: nghe1_01..05, nghe2_01..05, nghe3_01..03 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_gio, sum_bay_gio, sum_luc, sum_may_gio, sum_phut, sum_ruoi, sum_sang, sum_trua, sum_chieu, sum_toi, sum_dem, sum_co_hen_voi, sum_bay_gio_la_6_gio, sum_bay_gio_la_may_gio, sum_minh_an_sang_luc_7_gio, sum_ban_di_lam_luc_may_gio, sum_minh_toi_san_bay_luc_7_gio_40, sum_hom_nay_minh_di_lam_luc_8_gio_15_phut_sang, sum_minh_thuong_tap_the_duc_luc_3_gio_ruoi_chieu, sum_trang_thuong_di_ngu_luc_12_gio_dem. Cac trang teach khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
   },
   "flow": true,
   "flat": true,
@@ -140,6 +140,82 @@
               "noNum": true,
               "en": "I don't usually sleep at 10 o'clock.",
               "vi": "Mình không thường ngủ {{lúc::pink}} 10 giờ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "may-gio",
+      "titleVi": "Mấy giờ",
+      "titleEn": "What time?",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "may-gio",
+          "label": "Mấy giờ",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "ASKING WHAT TIME",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{Mấy giờ::pink}}” to ask “What time?” “{{Mấy::pink}}” acts as a placeholder for the specific time. In other words, when answering, we simply replace “{{Mấy::pink}}” with a number.",
+                  "en": "We use “{{Mấy giờ::pink}}” to ask “What time?” “{{Mấy::pink}}” acts as a placeholder for the specific time. In other words, when answering, we simply replace “{{Mấy::pink}}” with a number."
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Now it is 6 o'clock",
+              "vi": "Bây giờ là 6 giờ."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What time is it now?",
+              "vi": "Bây giờ là {{mấy giờ::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I go to work at 9 o'clock.",
+              "vi": "Mình đi làm lúc 9 giờ."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What time do you go to work?",
+              "vi": "Bạn đi làm lúc {{mấy giờ::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What time do you often eat breakfast?",
+              "vi": "Bạn thường ăn sáng lúc {{mấy giờ::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I often eat breakfast at half past 8",
+              "vi": "Mình thường ăn sáng lúc 8 rưỡi."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Yesterday, what time did you sleep?",
+              "vi": "Hôm qua bạn ngủ lúc {{mấy giờ::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Yesterday, I slept at 11:20 night",
+              "vi": "Hôm qua mình ngủ lúc 11 giờ 20 đêm."
             }
           ]
         }
@@ -677,7 +753,7 @@
               "noNum": true,
               "title": "Bây giờ là mấy giờ?",
               "titleEm": "tổng hợp",
-              "desc": "Tell the time, say when an action happens, and name the parts of the day.",
+              "desc": "Tell the time, ask what time, say when an action happens, and name the parts of the day.",
               "audio": "audio/b8/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
@@ -697,6 +773,10 @@
                     {
                       "vi": "lúc",
                       "en": "at"
+                    },
+                    {
+                      "vi": "mấy giờ",
+                      "en": "what time"
                     },
                     {
                       "vi": "phút",
@@ -747,6 +827,11 @@
                       "play": false
                     },
                     {
+                      "vi": "[Question] + {{mấy giờ::pink}}?",
+                      "en": "Ask what time. “What time is it now?” = Bây giờ là mấy giờ?",
+                      "play": false
+                    },
+                    {
                       "vi": "[Number] + {{giờ::pink}} + [Number] + {{phút::lav}}",
                       "en": "Tell the hour and minutes; “phút” is optional. “4:15” = 4 giờ 15.",
                       "play": false
@@ -773,19 +858,27 @@
                       "en": "Now it is 6 o'clock."
                     },
                     {
+                      "vi": "Bây giờ là mấy giờ?",
+                      "en": "What time is it now?"
+                    },
+                    {
                       "vi": "Mình ăn sáng lúc 7 giờ.",
                       "en": "I eat breakfast at 7 o'clock."
+                    },
+                    {
+                      "vi": "Bạn đi làm lúc mấy giờ?",
+                      "en": "What time do you go to work?"
                     },
                     {
                       "vi": "Mình tới sân bay lúc 7 giờ 40.",
                       "en": "I arrived at the airport at 7:40."
                     },
                     {
-                      "vi": "Hôm nay mình đi làm lúc 8 giờ 15 sáng.",
+                      "vi": "Hôm nay mình đi làm lúc 8 giờ 15 phút sáng.",
                       "en": "Today I went to work at 8:15 AM."
                     },
                     {
-                      "vi": "Mình thường tập thể dục lúc 3 rưỡi chiều.",
+                      "vi": "Mình thường tập thể dục lúc 3 giờ rưỡi chiều.",
                       "en": "I often exercise at 3:30 PM."
                     },
                     {
