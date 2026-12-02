@@ -200,8 +200,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "5 hours ago",
-              "vi": "5 tiếng {{trước::pink}}."
+              "en": "40 minutes ago",
+              "vi": "40 phút {{trước::pink}}."
             },
             {
               "type": "teach",
