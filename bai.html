@@ -1930,10 +1930,12 @@
         const box = el('div', 'bai-teach-terms');
         termList.forEach(function (tm) {
           const t = el('div', 'bai-teach-term');
-          const v = el('div', 'bai-teach-term-vi'); hlText(v, '{{' + tm.vi + '::' + (tm.tone || 'lav') + '}}');
+          const v = el('div', 'bai-teach-term-vi'); hlText(v, tm.viHl || ('{{' + tm.vi + '::' + (tm.tone || 'lav') + '}}'));   // viHl / enHl: tô nhiều màu theo từng chữ
           t.appendChild(v);
           t.appendChild(el('div', 'bai-teach-eq', '='));
-          t.appendChild(el('div', 'bai-teach-term-en', tm.en));
+          const en = el('div', 'bai-teach-term-en');
+          if (tm.enHl) hlText(en, tm.enHl); else en.textContent = tm.en;
+          t.appendChild(en);
           box.appendChild(t);
         });
         wrap.appendChild(box);
