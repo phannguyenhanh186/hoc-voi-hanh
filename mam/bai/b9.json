@@ -1,571 +1,428 @@
 {
   "id": "b9",
   "num": 9,
-  "title": "Mẹ của bạn bao nhiêu tuổi?",
+  "title": "Bây giờ là mấy giờ?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo_audio": "audio/b9/nam: ex7_01..09.mp3 (phan Nghe) - da co, giu nguyen. Phan Tong hop: audio/b9/<voice>/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_nha, sum_ba, sum_me, sum_a_cua_b, sum_anh, sum_chi, sum_em, sum_em_trai, sum_em_gai, sum_anh_chi_em, sum_ong, sum_ba_grandmother, sum_ong_ba, sum_chu, sum_co, sum_anh_ho, sum_chi_ho, sum_em_ho, sum_con, sum_con_trai, sum_con_gai, sum_vo, sum_chong, sum_o_voi, sum_tuoi, sum_may_nguoi, sum_bao_nhieu_tuoi, sum_nha_cua_minh_co_bon_nguoi_ba_me_em_trai_va_minh, sum_co_mai_la_em_gai_cua_me_minh, sum_me_cua_minh_61_tuoi, sum_nha_cua_ban_co_may_nguoi_nha_cua_minh_co_ba_nguoi, sum_co_linh_bao_nhieu_tuoi_co_linh_45_tuoi. Cac trang 'teach' (Ngu phap / Tu vung) khong dung audio.",
-    "removed": "Bai 9 doi theo kieu bai 10 (flow + teach). Phat am, Doc, Viet, bai 5/6 (Tu vung), bai 8/9 (Ngu phap) da bo khoi bai, noi dung cu luu o _archive."
+    "todo": "Bai 8 lam lai theo kieu flow (teach). Nghe giu tu bai cu. Tong hop da co. Chua co Luyen tap (se bo sung sau).",
+    "todo_audio": "Giu: nghe1_01..05, nghe2_01..05, nghe3_01..03 (phan Nghe). Can thu them (Tong hop, audio/b9/nam/sum_<slug>.mp3): sum_gio, sum_bay_gio, sum_luc, sum_may_gio, sum_phut, sum_ruoi, sum_sang, sum_trua, sum_chieu, sum_toi, sum_dem, sum_co_hen_voi, sum_bay_gio_la_may_gio, sum_bay_gio_la_6_gio, sum_ban_di_lam_luc_may_gio, sum_minh_di_lam_luc_9_gio, sum_minh_toi_san_bay_luc_7_gio_40, sum_hom_nay_minh_di_lam_luc_8_gio_15_phut_sang, sum_minh_thuong_tap_the_duc_luc_3_gio_ruoi_chieu, sum_trang_thuong_di_ngu_luc_12_gio_dem. Cac trang teach khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
   },
   "flow": true,
   "flat": true,
   "sections": [
     {
-      "id": "so-nguoi",
-      "titleVi": "Nói về số người trong gia đình",
-      "titleEn": "Talking about the number of family members",
+      "id": "gio",
+      "titleVi": "Giờ",
+      "titleEn": "Hour",
       "enOnly": true,
       "subtopics": [
         {
-          "id": "so-nguoi",
-          "label": "Nói về số người trong gia đình",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Nhà",
-                  "en": "House",
-                  "tone": "pink"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "To talk about the total number of people in a house",
-              "vi": "{{Nhà::pink}} của mình {{có::lav}} [X] {{người::blue}}"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My house has four people.",
-              "vi": "{{Nhà::pink}} của mình {{có::lav}} {{bốn::green}} {{người::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Ba",
-                  "en": "Father",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Mẹ",
-                  "en": "Mother",
-                  "tone": "blue"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cua",
-      "titleVi": "Của",
-      "titleEn": "Of",
-      "subtopics": [
-        {
-          "id": "cua",
-          "label": "Của",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "A của B",
-                  "en": "A of B / B's A",
-                  "tone": "lav"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My father",
-              "vi": "{{Ba::pink}} {{của::lav}} mình."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My mother",
-              "vi": "{{Mẹ::blue}} {{của::lav}} mình."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My house has three people, father, mother, and me.",
-              "vi": "Nhà của mình có ba người, {{ba::pink}}, {{mẹ::blue}}, và mình."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Anh",
-                  "en": "Older brother",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Chị",
-                  "en": "Older sister",
-                  "tone": "blue"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I have two older brothers and one older sister",
-              "vi": "Mình có hai {{anh::pink}} và một {{chị::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Em",
-                  "en": "Younger sibling",
-                  "tone": "lav"
-                },
-                {
-                  "vi": "Em trai",
-                  "en": "Younger brother",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Em gái",
-                  "en": "Younger sister",
-                  "tone": "blue"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I have two younger siblings, one younger brother and one younger sister.",
-              "vi": "Mình có hai {{em::lav}}, một {{em trai::pink}} và một {{em gái::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I have one older brother. I don't have older sisters.",
-              "vi": "Mình có một {{anh::pink}}. Mình {{không::blue}} có {{chị::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Anh chị em",
-                  "en": "Siblings (in general)",
-                  "tone": "lav"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I don't have siblings",
-              "vi": "Mình {{không::blue}} có {{anh chị em::lav}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Ông",
-                  "en": "Grandfather",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Bà",
-                  "en": "Grandmother",
-                  "tone": "blue"
-                },
-                {
-                  "vi": "Ông bà",
-                  "en": "Grandparents",
-                  "tone": "lav"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Ở với",
-                  "en": "Live with, stay with",
-                  "tone": "lav"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I live with my grandparents",
-              "vi": "Mình {{ở với::lav}} {{ông bà::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Chú",
-                  "en": "Uncle",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Cô",
-                  "en": "Aunt",
-                  "tone": "blue"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Aunt Mai is my mom's younger sister.",
-              "vi": "{{Cô::blue}} Mai là em gái của mẹ mình."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Uncle Nam is my father's younger brother.",
-              "vi": "{{Chú::pink}} Nam là em trai của ba mình."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Anh họ",
-                  "en": "Older male cousin",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Chị họ",
-                  "en": "Older female cousin",
-                  "tone": "blue"
-                },
-                {
-                  "vi": "Em họ",
-                  "en": "Younger cousin",
-                  "tone": "lav"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I have one older male cousin and two older female cousins",
-              "vi": "Mình có một {{anh họ::pink}} và hai {{chị họ::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Con",
-                  "en": "Child / Children",
-                  "tone": "lav"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My younger cousin is my aunt's child.",
-              "vi": "{{Em họ::lav}} của mình là {{con::green}} của cô mình."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Con trai",
-                  "en": "Son",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Con gái",
-                  "en": "Daughter",
-                  "tone": "blue"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My older male cousin is my uncle's son",
-              "vi": "Anh họ của mình là {{con trai::pink}} của chú mình."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My grandparents have two daughters",
-              "vi": "Ông bà của mình có hai {{con gái::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Vợ",
-                  "en": "Wife",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Chồng",
-                  "en": "Husband",
-                  "tone": "blue"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Linh is Phong's wife",
-              "vi": "Linh là {{vợ::pink}} của Phong."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Giang is my older sister's husband",
-              "vi": "Giang là {{chồng::blue}} của chị mình."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tuoi",
-      "titleVi": "Nói về số tuổi",
-      "titleEn": "Telling the age",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "tuoi",
-          "label": "Nói về số tuổi",
+          "id": "gio",
+          "label": "Giờ",
           "hideLabel": true,
           "exercises": [
             {
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "title": "NÓI VỀ SỐ TUỔI · TELLING THE AGE",
+              "title": "TELLING THE HOUR",
               "blocks": [
                 {
+                  "type": "paragraph",
+                  "vi": "To identify the hour on a clock we use the word “{{Giờ::pink}}”.",
+                  "en": "To identify the hour on a clock we use the word “{{Giờ::pink}}”."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
                   "type": "structure",
-                  "vi": "[Chủ ngữ] + [X] + {{tuổi::pink}}.",
-                  "en": "[Subject] + [X] + {{years old::pink}}."
+                  "vi": "[Number] + {{giờ::pink}}"
                 }
               ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I'm 30 years old.",
-              "vi": "Mình 30 {{tuổi::pink}}."
+              "en": "8 o'clock",
+              "vi": "8 {{giờ::pink}}"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My mother is 61 years old",
-              "vi": "Mẹ của mình 61 {{tuổi::pink}}."
+              "en": "12 o'clock",
+              "vi": "12 {{giờ::pink}}"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My father is 65 years old.",
-              "vi": "Ba của mình 65 {{tuổi::pink}}."
+              "terms": [
+                {
+                  "vi": "bây giờ",
+                  "en": "Now",
+                  "tone": "lav"
+                }
+              ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My grandfather is 94 years old and my grandmother is 86 years old.",
-              "vi": "Ông của mình 94 {{tuổi::pink}} và bà của mình 86 {{tuổi::pink}}."
+              "en": "Now it is 6 o'clock",
+              "vi": "{{Bây giờ::lav}} là 6 {{giờ::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My uncle's wife is 47 years old.",
-              "vi": "Vợ của chú mình 47 {{tuổi::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My older sister's husband is 36 years old.",
-              "vi": "Chồng của chị mình 36 {{tuổi::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My older brother's son is 14 years old",
-              "vi": "Con trai của anh mình 14 {{tuổi::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My younger brother's daughter is 8 years old",
-              "vi": "Con gái của em trai mình 8 {{tuổi::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My younger cousin's son is 10 years old.",
-              "vi": "Con trai của em họ mình 10 {{tuổi::pink}}."
+              "en": "Now it is 2 o'clock",
+              "vi": "{{Bây giờ::lav}} là 2 {{giờ::pink}}."
             }
           ]
         }
       ]
     },
     {
-      "id": "hoi-so-nguoi",
-      "titleVi": "Hỏi về số người trong gia đình",
-      "titleEn": "Asking about the number of family members",
+      "id": "luc",
+      "titleVi": "Lúc",
+      "titleEn": "At",
       "enOnly": true,
       "subtopics": [
         {
-          "id": "hoi-so-nguoi",
-          "label": "Hỏi về số người trong gia đình",
+          "id": "luc",
+          "label": "Lúc",
           "hideLabel": true,
           "exercises": [
             {
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "title": "HỎI SỐ NGƯỜI TRONG GIA ĐÌNH · ASKING HOW MANY PEOPLE ARE IN A FAMILY",
+              "title": "AT A SPECIFIC TIME",
               "blocks": [
                 {
+                  "type": "paragraph",
+                  "vi": "When talking about time, “{{Lúc::pink}}” is used to identify the specific time when an action happens. “{{Lúc::pink}}” means at.",
+                  "en": "When talking about time, “{{Lúc::pink}}” is used to identify the specific time when an action happens. “{{Lúc::pink}}” means at."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
                   "type": "structure",
-                  "vi": "Nhà của + [pronoun] + {{có::lav}} {{mấy người::pink}}?"
+                  "vi": "[Verb] + {{lúc::pink}} + [Time]"
                 }
               ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "How many people are there in your house",
-              "vi": "Nhà của bạn {{có::lav}} {{mấy người::pink}}?"
+              "en": "I eat breakfast at 7 o'clock.",
+              "vi": "Mình ăn sáng {{lúc::pink}} 7 giờ."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My house has four people: father, mother, my younger brother and me.",
-              "vi": "Nhà của mình có {{bốn người::pink}}: ba, mẹ, em trai và mình."
+              "en": "I usually go to work at 9 o'clock.",
+              "vi": "Mình thường đi làm {{lúc::pink}} 9 giờ."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "How many people are there in uncle Nam's house",
-              "vi": "Nhà của chú Nam {{có::lav}} {{mấy người::pink}}?"
+              "en": "I take a shower at 11 o'clock",
+              "vi": "Mình tắm {{lúc::pink}} 11 giờ."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Uncle Nam's house has three people: Uncle Nam, his wife, and his daughter.",
-              "vi": "Nhà của chú Nam có {{ba người::pink}}: Chú Nam, vợ của chú và con gái của chú."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "How many siblings do you have?",
-              "vi": "Bạn có {{mấy::pink}} anh chị em?"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I have one older brother and one younger sister. My older brother is 27 years old and my younger sister is 19 years old.",
-              "vi": "Mình có một anh trai và một em gái. Anh trai của mình 27 tuổi và em gái của mình 19 tuổi."
+              "en": "I don't usually sleep at 10 o'clock.",
+              "vi": "Mình không thường ngủ {{lúc::pink}} 10 giờ."
             }
           ]
         }
       ]
     },
     {
-      "id": "hoi-tuoi",
-      "titleVi": "Hỏi về số tuổi",
-      "titleEn": "Asking about age",
+      "id": "may-gio",
+      "titleVi": "Mấy giờ",
+      "titleEn": "What time?",
       "enOnly": true,
       "subtopics": [
         {
-          "id": "hoi-tuoi",
-          "label": "Hỏi về số tuổi",
+          "id": "may-gio",
+          "label": "Mấy giờ",
           "hideLabel": true,
           "exercises": [
             {
               "type": "grammarNote",
               "noNum": true,
               "instructionVi": "",
-              "title": "HỎI TUỔI · ASKING ABOUT AGE",
+              "title": "ASKING WHAT TIME",
               "blocks": [
                 {
-                  "type": "structure",
-                  "vi": "[Subject] + {{bao nhiêu tuổi::pink}}?"
+                  "type": "paragraph",
+                  "vi": "We use “{{Mấy giờ::pink}}” to ask “What time?” “{{Mấy::pink}}” acts as a placeholder for the specific time. In other words, when answering, we simply replace “{{Mấy::pink}}” with a number.",
+                  "en": "We use “{{Mấy giờ::pink}}” to ask “What time?” “{{Mấy::pink}}” acts as a placeholder for the specific time. In other words, when answering, we simply replace “{{Mấy::pink}}” with a number."
                 }
               ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "How old are you?",
-              "vi": "Bạn {{bao nhiêu tuổi::pink}}?"
+              "en": "Now it is 6 o'clock",
+              "vi": "Bây giờ là 6 giờ."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I'm 42 years old.",
-              "vi": "Mình 42 tuổi."
+              "en": "What time is it now?",
+              "vi": "Bây giờ là {{mấy giờ::pink}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "How old is aunt Linh",
-              "vi": "Cô Linh {{bao nhiêu tuổi::pink}}?"
+              "en": "I go to work at 9 o'clock.",
+              "vi": "Mình đi làm lúc 9 giờ."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Aunt Linh is 45 years old.",
-              "vi": "Cô Linh 45 tuổi."
+              "en": "What time do you go to work?",
+              "vi": "Bạn đi làm lúc {{mấy giờ::pink}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "How old is your grandmother",
-              "vi": "Bà của bạn {{bao nhiêu tuổi::pink}}?"
+              "en": "What time do you often eat breakfast?",
+              "vi": "Bạn thường ăn sáng lúc {{mấy giờ::pink}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "How old is your son?",
-              "vi": "Con trai của bạn {{bao nhiêu tuổi::pink}}?"
+              "en": "I often eat breakfast at half past 8",
+              "vi": "Mình thường ăn sáng lúc 8 rưỡi."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My son is 7 years old",
-              "vi": "Con trai của mình 7 tuổi."
+              "en": "Yesterday, what time did you sleep?",
+              "vi": "Hôm qua bạn ngủ lúc {{mấy giờ::pink}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "How old is your older sister's daughter",
-              "vi": "Con gái của chị của bạn {{bao nhiêu tuổi::pink}}?"
+              "en": "Yesterday, I slept at 11:20 night",
+              "vi": "Hôm qua mình ngủ lúc 11 giờ 20 đêm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phut",
+      "titleVi": "Phút",
+      "titleEn": "Minute",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "phut",
+          "label": "Phút",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "MINUTES",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "“{{Phút::lav}}” literally means minute. When telling time, “{{phút::lav}}” is optional, meaning you can omit “{{phút::lav}}” in everyday conversations.",
+                  "en": "“{{Phút::lav}}” literally means minute. When telling time, “{{phút::lav}}” is optional, meaning you can omit “{{phút::lav}}” in everyday conversations."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "[Number] + {{giờ::pink}} + [Number] + {{phút::lav}}"
+                }
+              ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My older sister's daughter is 9 years old.",
-              "vi": "Con gái của chị mình 9 tuổi."
+              "en": "4:15",
+              "vi": "4 {{giờ::pink}} 15 / 4 {{giờ::pink}} 15 {{phút::lav}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "9:36",
+              "vi": "9 {{giờ::pink}} 36 / 9 {{giờ::pink}} 36 {{phút::lav}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "8:27",
+              "vi": "8 {{giờ::pink}} 27 / 8 {{giờ::pink}} 27 {{phút::lav}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I arrived at the airport at 7:40",
+              "vi": "Mình tới sân bay lúc 7 {{giờ::pink}} 40 ({{phút::lav}})."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buoi",
+      "titleVi": "Sáng - Trưa - Chiều - Tối - Đêm",
+      "titleEn": "Morning - Noon - Afternoon - Evening - Night",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "buoi",
+          "label": "Sáng - Trưa - Chiều - Tối - Đêm",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "PARTS OF THE DAY",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening), “{{đêm::yellow}}” (night) to indicate different parts of the day.",
+                  "en": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening), “{{đêm::yellow}}” (night) to indicate different parts of the day."
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "7 AM",
+              "vi": "7 giờ {{sáng::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Today I went to work at 8:15 AM",
+              "vi": "Hôm nay mình đi làm lúc 8 giờ 15 {{sáng::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Yesterday I had lunch at 11 AM",
+              "vi": "Hôm qua mình ăn {{trưa::blue}} lúc 11 giờ {{trưa::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Today I went home at 4:45 PM",
+              "vi": "Hôm nay mình về nhà lúc 4 giờ 45 {{chiều::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Today I went to the market at 6:15 PM",
+              "vi": "Hôm nay mình đi chợ lúc 6 giờ 15 {{tối::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "có hẹn với",
+                  "en": "To have an appointment with someone",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Tomorrow I have an appointment with Linh at 7:45 PM.",
+              "vi": "Ngày mai mình có hẹn với Linh lúc 7 giờ 45 {{tối::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Yesterday, I finished working at 11 night",
+              "vi": "Hôm qua mình làm việc xong lúc 11 giờ {{đêm::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Trang often goes to sleep at 12 night",
+              "vi": "Trang thường đi ngủ lúc 12 giờ {{đêm::yellow}}."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruoi",
+      "titleVi": "Rưỡi",
+      "titleEn": "Half past",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "ruoi",
+          "label": "Rưỡi",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "HALF PAST",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "“{{Rưỡi::pink}}” means half (30 minutes) when telling time. In English, we say half past, but in Vietnamese, we simply add “{{rưỡi::pink}}” after “giờ” (hour).",
+                  "en": "“{{Rưỡi::pink}}” means half (30 minutes) when telling time. In English, we say half past, but in Vietnamese, we simply add “{{rưỡi::pink}}” after “giờ” (hour)."
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Half past 5",
+              "vi": "5 giờ {{rưỡi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "10:30 AM",
+              "vi": "10 giờ {{rưỡi::pink}} sáng"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I often exercise at 3:30 PM",
+              "vi": "Mình thường tập thể dục lúc 3 {{rưỡi::pink}} chiều."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Yesterday I slept at 10:30 PM",
+              "vi": "Hôm qua mình ngủ lúc 10 giờ {{rưỡi::pink}} tối."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Tomorrow I go to work at 9:30 AM",
+              "vi": "Ngày mai mình đi làm lúc 9 {{rưỡi::pink}} sáng."
             }
           ]
         }
@@ -582,329 +439,298 @@
           "hideLabel": true,
           "exercises": [
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "noNum": true,
               "plainNum": true,
               "startAt": 0,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
-                  "answers": [
-                    [
-                      "chú"
-                    ],
-                    [
-                      "46"
-                    ]
+                  "audio": "audio/b9/{voice}/nghe1_01.mp3",
+                  "options": [
+                    "07:10",
+                    "10:07",
+                    "07:17"
                   ],
-                  "example": true
-                },
-                {
-                  "template": "{0} của mình {1} tuổi.",
-                  "answers": [
-                    [
-                      "vợ"
-                    ],
-                    [
-                      "27"
-                    ]
-                  ],
-                  "audio": "audio/b9/{voice}/ex7_01.mp3"
+                  "answer": "a"
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "noNum": true,
               "plainNum": true,
               "startAt": 1,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
-                  "answers": [
-                    [
-                      "bà"
-                    ],
-                    [
-                      "79"
-                    ]
+                  "audio": "audio/b9/{voice}/nghe1_02.mp3",
+                  "options": [
+                    "12:45",
+                    "12:54",
+                    "04:12"
                   ],
-                  "audio": "audio/b9/{voice}/ex7_02.mp3"
+                  "answer": "b"
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "noNum": true,
               "plainNum": true,
               "startAt": 2,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
-                  "answers": [
-                    [
-                      "em họ"
-                    ],
-                    [
-                      "15"
-                    ]
+                  "audio": "audio/b9/{voice}/nghe1_03.mp3",
+                  "options": [
+                    "08:30",
+                    "05:30",
+                    "20:30"
                   ],
-                  "audio": "audio/b9/{voice}/ex7_03.mp3"
+                  "answer": "a"
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "noNum": true,
               "plainNum": true,
               "startAt": 3,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
-                  "answers": [
-                    [
-                      "ông"
-                    ],
-                    [
-                      "68"
-                    ]
+                  "audio": "audio/b9/{voice}/nghe1_04.mp3",
+                  "options": [
+                    "02:15",
+                    "02:25",
+                    "14:25"
                   ],
-                  "audio": "audio/b9/{voice}/ex7_04.mp3"
+                  "answer": "c"
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "noNum": true,
               "plainNum": true,
               "startAt": 4,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
-                  "answers": [
-                    [
-                      "cô"
-                    ],
-                    [
-                      "43"
-                    ]
+                  "audio": "audio/b9/{voice}/nghe1_05.mp3",
+                  "options": [
+                    "12:25",
+                    "12:52",
+                    "00:25"
                   ],
-                  "audio": "audio/b9/{voice}/ex7_05.mp3"
+                  "answer": "c"
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
               "noNum": true,
               "plainNum": true,
-              "startAt": 5,
+              "startAt": 0,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
+                  "audio": "audio/b9/{voice}/nghe2_01.mp3",
+                  "template": "{0}",
                   "answers": [
                     [
-                      "chị"
-                    ],
-                    [
-                      "30"
+                      "tám giờ mười phút sáng",
+                      "tám giờ mười sáng"
                     ]
-                  ],
-                  "audio": "audio/b9/{voice}/ex7_06.mp3"
+                  ]
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
               "noNum": true,
               "plainNum": true,
-              "startAt": 6,
+              "startAt": 1,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
+                  "audio": "audio/b9/{voice}/nghe2_02.mp3",
+                  "template": "{0}",
                   "answers": [
                     [
-                      "ba"
-                    ],
-                    [
-                      "55"
+                      "ba giờ hai lăm phút chiều",
+                      "ba giờ hai mươi lăm chiều",
+                      "ba giờ hai mươi lăm phút chiều",
+                      "ba giờ hai lăm chiều"
                     ]
-                  ],
-                  "audio": "audio/b9/{voice}/ex7_07.mp3"
+                  ]
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
               "noNum": true,
               "plainNum": true,
-              "startAt": 7,
+              "startAt": 2,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
+                  "audio": "audio/b9/{voice}/nghe2_03.mp3",
+                  "template": "{0}",
                   "answers": [
                     [
-                      "anh"
-                    ],
-                    [
-                      "34"
+                      "mười hai giờ mười bốn phút trưa",
+                      "mười hai giờ mười bốn trưa"
                     ]
-                  ],
-                  "audio": "audio/b9/{voice}/ex7_08.mp3"
+                  ]
                 }
               ]
             },
             {
-              "type": "bankSentences",
-              "num": 1,
-              "instructionVi": "Hoàn thành các câu sau.",
-              "instructionEn": "Complete the following sentences.",
-              "words": [
-                "chú",
-                "cô",
-                "ông",
-                "bà",
-                "ba",
-                "mẹ",
-                "anh",
-                "chị",
-                "em họ",
-                "vợ"
-              ],
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
               "noNum": true,
               "plainNum": true,
-              "startAt": 8,
+              "startAt": 3,
               "items": [
                 {
-                  "template": "{0} của mình {1} tuổi.",
+                  "audio": "audio/b9/{voice}/nghe2_04.mp3",
+                  "template": "{0}",
                   "answers": [
                     [
-                      "mẹ"
-                    ],
-                    [
-                      "51"
+                      "bốn rưỡi chiều",
+                      "bốn giờ ba mươi chiều",
+                      "bốn giờ ba mươi phút chiều",
+                      "bốn giờ rưỡi chiều"
                     ]
-                  ],
-                  "audio": "audio/b9/{voice}/ex7_09.mp3"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "34ch",
+              "instructionVi": "Nghe và viết giờ.",
+              "instructionEn": "Listen and write the time.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 4,
+              "items": [
+                {
+                  "audio": "audio/b9/{voice}/nghe2_05.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "chín giờ bốn ba phút tối",
+                      "chín giờ bốn mươi ba tối",
+                      "chín giờ bốn mươi ba phút tối",
+                      "chín giờ bốn ba tối"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "16ch",
+              "instructionVi": "Nghe và trả lời câu hỏi.",
+              "instructionEn": "Listen and answer the questions.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "items": [
+                {
+                  "audio": "audio/b9/{voice}/nghe3_01.mp3",
+                  "template": "Bây giờ là mấy giờ? {0}",
+                  "answers": [
+                    [
+                      "10:42",
+                      "10h42",
+                      "10 giờ 42",
+                      "mười giờ bốn mươi hai",
+                      "mười giờ bốn mươi hai phút",
+                      "mười giờ bốn hai",
+                      "mười giờ bốn hai phút"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "16ch",
+              "instructionVi": "Nghe và trả lời câu hỏi.",
+              "instructionEn": "Listen and answer the questions.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
+                {
+                  "audio": "audio/b9/{voice}/nghe3_02.mp3",
+                  "template": "Hiền đi làm lúc mấy giờ? {0}",
+                  "answers": [
+                    [
+                      "7:00",
+                      "07:00",
+                      "7h00",
+                      "07h00",
+                      "7 giờ 0",
+                      "07 giờ 00",
+                      "7h",
+                      "7 giờ",
+                      "07h",
+                      "bảy giờ",
+                      "bảy giờ sáng"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "16ch",
+              "instructionVi": "Nghe và trả lời câu hỏi.",
+              "instructionEn": "Listen and answer the questions.",
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
+                {
+                  "audio": "audio/b9/{voice}/nghe3_03.mp3",
+                  "template": "Hôm qua cô Tư đi ngủ lúc mấy giờ? {0}",
+                  "answers": [
+                    [
+                      "23:30",
+                      "23h30",
+                      "23 giờ 30",
+                      "mười một giờ ba mươi",
+                      "mười một giờ ba mươi phút",
+                      "mười một rưỡi",
+                      "mười một giờ rưỡi",
+                      "mười một giờ ba mươi đêm",
+                      "mười một giờ ba mươi tối",
+                      "mười một giờ ba mươi phút đêm",
+                      "mười một giờ ba mươi phút tối",
+                      "mười một rưỡi đêm",
+                      "mười một rưỡi tối",
+                      "mười một giờ rưỡi đêm",
+                      "mười một giờ rưỡi tối"
+                    ]
+                  ]
                 }
               ]
             }
@@ -919,134 +745,70 @@
       "subtopics": [
         {
           "id": "tong-hop",
-          "label": "Tổng hợp",
+          "label": "Từ vựng & ngữ pháp",
           "hideLabel": true,
           "exercises": [
             {
               "type": "summary",
               "noNum": true,
-              "title": "Mẹ của bạn bao nhiêu tuổi?",
+              "title": "Bây giờ là mấy giờ?",
               "titleEm": "tổng hợp",
-              "desc": "Name the people in a family, say how many people are in your house, and ask and tell the age.",
+              "desc": "Tell the time, ask what time, say when an action happens, and name the parts of the day.",
               "audio": "audio/b9/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
                   "kind": "table",
                   "rows": [
                     {
-                      "group": "Gia đình · Family"
+                      "group": "Từ vựng · Vocabulary"
                     },
                     {
-                      "vi": "nhà",
-                      "en": "house"
+                      "vi": "giờ",
+                      "en": "hour, o'clock"
                     },
                     {
-                      "vi": "ba",
-                      "en": "father"
+                      "vi": "bây giờ",
+                      "en": "now"
                     },
                     {
-                      "vi": "mẹ",
-                      "en": "mother"
+                      "vi": "lúc",
+                      "en": "at"
                     },
                     {
-                      "vi": "A của B",
-                      "en": "A of B / B's A"
+                      "vi": "mấy giờ",
+                      "en": "what time"
                     },
                     {
-                      "vi": "anh",
-                      "en": "older brother"
+                      "vi": "phút",
+                      "en": "minute"
                     },
                     {
-                      "vi": "chị",
-                      "en": "older sister"
+                      "vi": "rưỡi",
+                      "en": "half past"
                     },
                     {
-                      "vi": "em",
-                      "en": "younger sibling"
+                      "vi": "sáng",
+                      "en": "morning"
                     },
                     {
-                      "vi": "em trai",
-                      "en": "younger brother"
+                      "vi": "trưa",
+                      "en": "noon"
                     },
                     {
-                      "vi": "em gái",
-                      "en": "younger sister"
+                      "vi": "chiều",
+                      "en": "afternoon"
                     },
                     {
-                      "vi": "anh chị em",
-                      "en": "siblings (in general)"
+                      "vi": "tối",
+                      "en": "evening"
                     },
                     {
-                      "vi": "ông",
-                      "en": "grandfather"
+                      "vi": "đêm",
+                      "en": "night"
                     },
                     {
-                      "vi": "bà",
-                      "en": "grandmother",
-                      "audio": "audio/b9/{voice}/sum_ba_grandmother.mp3"
-                    },
-                    {
-                      "vi": "ông bà",
-                      "en": "grandparents"
-                    },
-                    {
-                      "vi": "chú",
-                      "en": "uncle"
-                    },
-                    {
-                      "vi": "cô",
-                      "en": "aunt"
-                    },
-                    {
-                      "vi": "anh họ",
-                      "en": "older male cousin"
-                    },
-                    {
-                      "vi": "chị họ",
-                      "en": "older female cousin"
-                    },
-                    {
-                      "vi": "em họ",
-                      "en": "younger cousin"
-                    },
-                    {
-                      "vi": "con",
-                      "en": "child / children"
-                    },
-                    {
-                      "vi": "con trai",
-                      "en": "son"
-                    },
-                    {
-                      "vi": "con gái",
-                      "en": "daughter"
-                    },
-                    {
-                      "vi": "vợ",
-                      "en": "wife"
-                    },
-                    {
-                      "vi": "chồng",
-                      "en": "husband"
-                    },
-                    {
-                      "group": "Từ mới · New words"
-                    },
-                    {
-                      "vi": "ở với",
-                      "en": "live with, stay with"
-                    },
-                    {
-                      "vi": "tuổi",
-                      "en": "years old"
-                    },
-                    {
-                      "vi": "mấy người",
-                      "en": "how many people"
-                    },
-                    {
-                      "vi": "bao nhiêu tuổi",
-                      "en": "how old"
+                      "vi": "có hẹn với",
+                      "en": "to have an appointment with someone"
                     }
                   ]
                 },
@@ -1055,28 +817,33 @@
                   "label": "Ngữ pháp · Grammar",
                   "rows": [
                     {
-                      "vi": "Nhà của mình {{có::lav}} [X] {{người::pink}}.",
-                      "en": "Say how many people are in your house. “My house has four people.”",
+                      "vi": "[Number] + {{giờ::pink}} (+ [Number] + {{phút::lav}}) + {{sáng::pink}} / {{trưa::blue}} / {{chiều::lav}} / {{tối::green}}",
+                      "en": "Tell the time and the part of the day. “7 AM” = 7 giờ sáng.",
                       "play": false
                     },
                     {
-                      "vi": "[Subject] + [X] + {{tuổi::pink}}.",
-                      "en": "Tell the age. “My mother is 61 years old.”",
+                      "vi": "[Number] {{giờ::pink}} + {{rưỡi::pink}}",
+                      "en": "Half past the hour. “Half past 5” = 5 giờ rưỡi.",
                       "play": false
                     },
                     {
-                      "vi": "Nhà của + [pronoun] + {{có::lav}} {{mấy người::pink}}?",
-                      "en": "Ask how many people are in a family. “How many people are there in your house?”",
+                      "vi": "Bây giờ là {{mấy giờ::pink}}?",
+                      "en": "Ask what time it is now.",
                       "play": false
                     },
                     {
-                      "vi": "[Subject] + {{bao nhiêu tuổi::pink}}?",
-                      "en": "Ask about age. “How old are you?”",
+                      "vi": "Bây giờ là + [Time]",
+                      "en": "Say what time it is now. “Now it is 6 o'clock.”",
                       "play": false
                     },
                     {
-                      "vi": "A {{của::lav}} B",
-                      "en": "A of B / B’s A: put của between the two. “My father” = ba của mình.",
+                      "vi": "[Verb] + {{lúc::pink}} {{mấy giờ::pink}}?",
+                      "en": "Ask what time an action happens. “What time do you go to work?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Verb] + {{lúc::pink}} + [Time]",
+                      "en": "Say what time an action happens. “I eat breakfast at 7 o'clock.”",
                       "play": false
                     }
                   ],
@@ -1087,31 +854,43 @@
                   "label": "Ví dụ · Examples",
                   "items": [
                     {
-                      "vi": "Nhà của mình có bốn người: ba, mẹ, em trai và mình.",
-                      "en": "My house has four people: father, mother, my younger brother and me."
+                      "vi": "Bây giờ là mấy giờ?",
+                      "en": "What time is it now?"
                     },
                     {
-                      "vi": "Cô Mai là em gái của mẹ mình.",
-                      "en": "Aunt Mai is my mom's younger sister."
+                      "vi": "Bây giờ là 6 giờ.",
+                      "en": "Now it is 6 o'clock."
                     },
                     {
-                      "vi": "Mẹ của mình 61 tuổi.",
-                      "en": "My mother is 61 years old."
+                      "vi": "Bạn đi làm lúc mấy giờ?",
+                      "en": "What time do you go to work?"
                     },
                     {
-                      "vi": "Nhà của bạn có mấy người? — Nhà của mình có ba người.",
-                      "en": "How many people are there in your house? — My house has three people."
+                      "vi": "Mình đi làm lúc 9 giờ.",
+                      "en": "I go to work at 9 o'clock."
                     },
                     {
-                      "vi": "Cô Linh bao nhiêu tuổi? — Cô Linh 45 tuổi.",
-                      "en": "How old is aunt Linh? — Aunt Linh is 45 years old."
+                      "vi": "Mình tới sân bay lúc 7 giờ 40.",
+                      "en": "I arrived at the airport at 7:40."
+                    },
+                    {
+                      "vi": "Hôm nay mình đi làm lúc 8 giờ 15 phút sáng.",
+                      "en": "Today I went to work at 8:15 AM."
+                    },
+                    {
+                      "vi": "Mình thường tập thể dục lúc 3 giờ rưỡi chiều.",
+                      "en": "I often exercise at 3:30 PM."
+                    },
+                    {
+                      "vi": "Trang thường đi ngủ lúc 12 giờ đêm.",
+                      "en": "Trang often goes to sleep at 12 night."
                     }
                   ]
                 },
                 {
                   "kind": "tip",
                   "label": "Mẹo · Tip",
-                  "text": "Put {{của}} between the two people: {{ba của mình}} = my father. For age, no verb is needed: {{Mình 30 tuổi}}."
+                  "text": "“{{phút}}” is optional when telling time: {{4 giờ 15}} = {{4 giờ 15 phút}}. After {{giờ}}, add {{rưỡi}} for half past: {{5 giờ rưỡi}}."
                 }
               ],
               "pdf": "pdf/b9-tong-hop.pdf"
@@ -1119,48 +898,10 @@
           ]
         }
       ]
-    },
-    {
-      "id": "noi",
-      "titleVi": "Luyện tập",
-      "titleEn": "Practice",
-      "subtopics": [
-        {
-          "id": "noi",
-          "label": "Luyện tập",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "openAnswer",
-              "num": 2,
-              "instructionVi": "Trả lời câu hỏi.",
-              "instructionEn": "Answer the questions.",
-              "items": [
-                {
-                  "question": "Bạn bao nhiêu tuổi?"
-                },
-                {
-                  "question": "Mẹ bạn bao nhiêu tuổi?"
-                },
-                {
-                  "question": "Bố bạn bao nhiêu tuổi?"
-                },
-                {
-                  "question": "Bạn có anh, chị hay em không?"
-                },
-                {
-                  "question": "Anh, chị hay em của bạn bao nhiêu tuổi?"
-                }
-              ],
-              "noNum": true
-            }
-          ]
-        }
-      ]
     }
   ],
   "_archive": {
-    "note": "Noi dung cu cua bai 9 (truoc khi doi cau truc). App bo qua.",
+    "note": "Noi dung cu cua bai 8 (truoc khi lam lai). App bo qua.",
     "sections": [
       {
         "id": "phat-am",
@@ -1168,8 +909,8 @@
         "titleEn": "Pronunciation",
         "subtopics": [
           {
-            "id": "uoi-uoi",
-            "label": "Âm \"uôi\", \"ươi\"",
+            "id": "ay",
+            "label": "Âm \"ay\", \"ây\"",
             "exercises": [
               {
                 "type": "sounds",
@@ -1182,12 +923,13 @@
                       "tone": "yellow",
                       "rows": [
                         [
-                          "uôi",
-                          "chuôi",
-                          "muối",
-                          "tuổi",
-                          "muỗi",
-                          "cuội"
+                          "ay",
+                          "bay",
+                          "máy",
+                          "này",
+                          "nhảy",
+                          "nãy",
+                          "dạy"
                         ]
                       ]
                     },
@@ -1195,12 +937,12 @@
                       "tone": "pink",
                       "rows": [
                         [
-                          "ươi",
-                          "mươi",
-                          "tưới",
-                          "người",
-                          "bưởi",
-                          "rưỡi"
+                          "ây",
+                          "mây",
+                          "ấy",
+                          "thầy",
+                          "tẩy",
+                          "dậy"
                         ]
                       ]
                     }
@@ -1215,28 +957,32 @@
                 "instructionEn": "Listen and repeat the following sentences.",
                 "items": [
                   {
-                    "text": "Bưởi rất ngon.",
+                    "text": "Cây này rất cao.",
                     "audio": "audio/b9/{voice}/ex2_01.mp3"
                   },
                   {
-                    "text": "Có mười người ở đây.",
+                    "text": "Hãy chạy thật nhanh.",
                     "audio": "audio/b9/{voice}/ex2_02.mp3"
                   },
                   {
-                    "text": "Cô Tươi ba mươi tuổi.",
+                    "text": "Thầy Châu dạy rất hay.",
                     "audio": "audio/b9/{voice}/ex2_03.mp3"
                   },
                   {
-                    "text": "Chú Mười thích ăn chuối.",
+                    "text": "Hôm nay mây bay đầy trời.",
                     "audio": "audio/b9/{voice}/ex2_04.mp3"
                   },
                   {
-                    "text": "Có người đứng dưới cây bưởi.",
+                    "text": "Hôm nay mình ngủ dậy lúc bảy giờ.",
                     "audio": "audio/b9/{voice}/ex2_05.mp3"
                   },
                   {
-                    "text": "Cường sẽ cưới vào cuối năm.",
+                    "text": "Mấy ngày nay thay đổi rất nhiều.",
                     "audio": "audio/b9/{voice}/ex2_06.mp3"
+                  },
+                  {
+                    "text": "Cô Bảy may váy mới cho bé Mây.",
+                    "audio": "audio/b9/{voice}/ex2_07.mp3"
                   }
                 ],
                 "num": 2
@@ -1244,8 +990,8 @@
             ]
           },
           {
-            "id": "t",
-            "label": "Phụ âm \"t\"",
+            "id": "d-gi",
+            "label": "Phụ âm \"d\", \"gi\"",
             "exercises": [
               {
                 "type": "sounds",
@@ -1258,19 +1004,54 @@
                       "tone": "yellow",
                       "rows": [
                         [
-                          "tên",
-                          "tuổi",
-                          "tiền",
-                          "tay",
-                          "tim",
-                          "táo"
+                          "d",
+                          "da",
+                          "dân",
+                          "dặn",
+                          "dư"
+                        ]
+                      ]
+                    },
+                    {
+                      "tone": "yellow",
+                      "rows": [
+                        [
+                          "dậy",
+                          "dạy",
+                          "dòng",
+                          "dưa",
+                          "dâu"
+                        ]
+                      ]
+                    },
+                    {
+                      "tone": "pink",
+                      "rows": [
+                        [
+                          "gi",
+                          "giá",
+                          "giỏ",
+                          "giờ",
+                          "giận"
+                        ]
+                      ]
+                    },
+                    {
+                      "tone": "pink",
+                      "rows": [
+                        [
+                          "giày",
+                          "giấy",
+                          "giang",
+                          "giống",
+                          "giàu"
                         ]
                       ]
                     }
                   ]
                 ],
                 "num": 3,
-                "audio": "audio/b9/{voice}/pron_t_{key}.mp3"
+                "audio": "audio/b9/{voice}/pron_dgi_{key}.mp3"
               },
               {
                 "type": "repeatSentences",
@@ -1278,28 +1059,24 @@
                 "instructionEn": "Listen and repeat the following sentences.",
                 "items": [
                   {
-                    "text": "Tiên thích táo.",
+                    "text": "Dì đưa Giang mua giày.",
                     "audio": "audio/b9/{voice}/ex4_01.mp3"
                   },
                   {
-                    "text": "Tâm tắm rồi.",
+                    "text": "Dũng đưa dì Giang đi chợ.",
                     "audio": "audio/b9/{voice}/ex4_02.mp3"
                   },
                   {
-                    "text": "Cho tôi tính tiền.",
+                    "text": "Danh giúp dì dọn đồ vô giỏ.",
                     "audio": "audio/b9/{voice}/ex4_03.mp3"
                   },
                   {
-                    "text": "Chú Tín tới rồi.",
+                    "text": "Duy dạy Dương đọc tiếng Việt.",
                     "audio": "audio/b9/{voice}/ex4_04.mp3"
                   },
                   {
-                    "text": "Buổi tối Tùng thường tập tạ.",
+                    "text": "Diệp đi dạo với Diễm rồi đi mua dừa.",
                     "audio": "audio/b9/{voice}/ex4_05.mp3"
-                  },
-                  {
-                    "text": "Tài ăn tôm vào buổi tối.",
-                    "audio": "audio/b9/{voice}/ex4_06.mp3"
                   }
                 ],
                 "num": 4
@@ -1314,229 +1091,241 @@
         "titleEn": "Vocabulary",
         "subtopics": [
           {
-            "id": "gia-dinh",
-            "label": "Gia đình",
+            "id": "gio",
+            "label": "Giờ",
             "exercises": [
               {
-                "type": "grammarNote",
-                "noNum": true,
-                "instructionVi": "Nhìn sơ đồ gia đình.",
-                "instructionEn": "Look at the family tree.",
-                "title": "GIA ĐÌNH · FAMILY",
-                "blocks": [
-                  {
-                    "type": "image",
-                    "src": "images/b9/gia-dinh/family_tree.svg",
-                    "alt": "Sơ đồ gia đình: ông bà; bác, ba, mẹ, cô, chú; anh, mình, chị, anh họ, chị họ, em họ",
-                    "maxWidth": 640
-                  }
-                ]
-              },
-              {
-                "type": "sounds",
-                "instructionVi": "Nghe và lặp lại các từ sau.",
-                "instructionEn": "Listen and repeat the following words.",
-                "audio": "audio/b9/{voice}/vocab_gd_{key}.mp3",
-                "layout": "rows",
-                "columns": [
-                  [
-                    {
-                      "tone": "yellow",
-                      "rows": [
-                        [
-                          "chồng",
-                          "vợ"
-                        ],
-                        [
-                          "con gái",
-                          "con trai"
-                        ],
-                        [
-                          "cháu gái",
-                          "cháu trai"
-                        ],
-                        [
-                          "em trai",
-                          "em gái"
-                        ]
-                      ]
-                    }
-                  ]
-                ]
-              },
-              {
-                "type": "bankSentences",
-                "num": 5,
-                "instructionVi": "Hoàn thành các câu theo sơ đồ gia đình.",
-                "instructionEn": "Complete the sentences according to the family tree.",
-                "image": "images/b9/gia-dinh/family_names.svg",
-                "imageAlt": "Sơ đồ gia đình: ông Sáu, bà Thơm; Phú và Chi, Mai và Thắng; Nam, Trà, Bình, Giang",
-                "imageMaxWidth": 560,
-                "words": [
-                  "ông",
-                  "bà",
-                  "bố",
-                  "mẹ",
-                  "cô",
-                  "chú",
-                  "anh",
-                  "chị"
+                "type": "photoVocab",
+                "columns": 3,
+                "highlight": [
+                  "giờ",
+                  "phút",
+                  "rưỡi",
+                  "sáng",
+                  "trưa",
+                  "chiều",
+                  "tối",
+                  "đêm"
                 ],
+                "instructionVi": "Nhìn vào hình và nghe từ vựng.",
+                "instructionEn": "Look at the photos and listen to the words.",
                 "items": [
                   {
-                    "template": "Sáu là {0} của Trà.",
-                    "answers": [
-                      [
-                        "ông"
-                      ]
-                    ],
-                    "example": true
+                    "img": "images/b9/gio/clock_0100.svg",
+                    "big": "01:00",
+                    "caption": "Một giờ sáng",
+                    "audio": "audio/b9/{voice}/vocab_gio_0100.mp3"
                   },
                   {
-                    "template": "Thơm là {0} của Bình.",
-                    "answers": [
-                      [
-                        "bà"
-                      ]
-                    ]
+                    "img": "images/b9/gio/clock_2330.svg",
+                    "big": "23:30",
+                    "caption": "Mười một giờ ba mươi phút đêm / mười một rưỡi đêm",
+                    "audio": "audio/b9/{voice}/vocab_gio_2330.mp3"
                   },
                   {
-                    "template": "Chi là {0} của Trà.",
-                    "answers": [
-                      [
-                        "mẹ"
-                      ]
-                    ]
+                    "img": "images/b9/gio/clock_0515.svg",
+                    "big": "05:15",
+                    "caption": "Năm giờ mười lăm phút sáng",
+                    "audio": "audio/b9/{voice}/vocab_gio_0515.mp3"
                   },
                   {
-                    "template": "Phú là {0} của Mai.",
-                    "answers": [
-                      [
-                        "anh"
-                      ]
-                    ]
+                    "img": "images/b9/gio/clock_0805.svg",
+                    "big": "08:05",
+                    "caption": "Tám giờ năm phút sáng",
+                    "audio": "audio/b9/{voice}/vocab_gio_0805.mp3"
                   },
                   {
-                    "template": "Mai là {0} của Nam.",
-                    "answers": [
-                      [
-                        "cô"
-                      ]
-                    ]
+                    "img": "images/b9/gio/clock_1027.svg",
+                    "big": "10:27",
+                    "caption": "Mười giờ hai bảy phút sáng",
+                    "audio": "audio/b9/{voice}/vocab_gio_1027.mp3"
                   },
                   {
-                    "template": "Thắng là {0} của Trà.",
-                    "answers": [
-                      [
-                        "chú"
-                      ]
-                    ]
+                    "img": "images/b9/gio/clock_1128.svg",
+                    "big": "11:28",
+                    "caption": "Mười một giờ hai tám phút trưa",
+                    "audio": "audio/b9/{voice}/vocab_gio_1128.mp3"
                   },
                   {
-                    "template": "Sáu là {0} của Mai.",
-                    "answers": [
-                      [
-                        "bố"
-                      ]
-                    ]
+                    "img": "images/b9/gio/clock_1230.svg",
+                    "big": "12:30",
+                    "caption": "Mười hai giờ ba mươi phút trưa / mười hai rưỡi trưa",
+                    "audio": "audio/b9/{voice}/vocab_gio_1230.mp3"
                   },
                   {
-                    "template": "Giang là {0} của Bình.",
-                    "answers": [
-                      [
-                        "chị"
-                      ]
-                    ]
+                    "img": "images/b9/gio/clock_1314.svg",
+                    "big": "13:14",
+                    "caption": "Một giờ mười bốn phút trưa",
+                    "audio": "audio/b9/{voice}/vocab_gio_1314.mp3"
+                  },
+                  {
+                    "img": "images/b9/gio/clock_1445.svg",
+                    "big": "14:45",
+                    "caption": "Hai giờ bốn lăm phút chiều",
+                    "audio": "audio/b9/{voice}/vocab_gio_1445.mp3"
+                  },
+                  {
+                    "img": "images/b9/gio/clock_1636.svg",
+                    "big": "16:36",
+                    "caption": "Bốn giờ ba sáu phút chiều",
+                    "audio": "audio/b9/{voice}/vocab_gio_1636.mp3"
+                  },
+                  {
+                    "img": "images/b9/gio/clock_1800.svg",
+                    "big": "18:00",
+                    "caption": "Sáu giờ tối",
+                    "audio": "audio/b9/{voice}/vocab_gio_1800.mp3"
+                  },
+                  {
+                    "img": "images/b9/gio/clock_2012.svg",
+                    "big": "20:12",
+                    "caption": "Tám giờ mười hai phút tối",
+                    "audio": "audio/b9/{voice}/vocab_gio_2012.mp3"
+                  },
+                  {
+                    "img": "images/b9/gio/clock_2253.svg",
+                    "big": "22:53",
+                    "caption": "Mười giờ năm ba phút tối",
+                    "audio": "audio/b9/{voice}/vocab_gio_2253.mp3"
+                  },
+                  {
+                    "img": "images/b9/gio/clock_2325.svg",
+                    "big": "23:25",
+                    "caption": "Mười một giờ hai lăm phút đêm",
+                    "audio": "audio/b9/{voice}/vocab_gio_2325.mp3"
+                  },
+                  {
+                    "img": "images/b9/gio/clock_0030.svg",
+                    "big": "00:30",
+                    "caption": "Mười hai rưỡi đêm",
+                    "audio": "audio/b9/{voice}/vocab_gio_0030.mp3"
                   }
                 ],
-                "layout": "side"
+                "num": 5
               },
               {
-                "type": "bankSentences",
-                "num": 6,
-                "instructionVi": "Hoàn thành các câu theo sơ đồ gia đình.",
-                "instructionEn": "Complete the sentences according to the family tree.",
-                "image": "images/b9/gia-dinh/family_names.svg",
-                "imageAlt": "Sơ đồ gia đình: ông Sáu, bà Thơm; Phú và Chi, Mai và Thắng; Nam, Trà, Bình, Giang",
-                "imageMaxWidth": 560,
-                "words": [
-                  "vợ",
-                  "chồng",
-                  "anh họ",
-                  "chị họ",
-                  "cháu trai",
-                  "cháu gái",
-                  "con gái",
-                  "con trai"
-                ],
+                "type": "audioFill",
+                "blankWidth": "30ch",
+                "instructionVi": "Đọc giờ bằng tiếng Việt.",
+                "instructionEn": "Read the time in Vietnamese.",
                 "items": [
                   {
-                    "template": "Chi là {0} của Phú.",
+                    "template": "06:00 → {0} sáng.",
                     "answers": [
                       [
-                        "vợ"
-                      ]
-                    ],
-                    "example": true
-                  },
-                  {
-                    "template": "Nam là {0} của Giang.",
-                    "answers": [
-                      [
-                        "anh họ"
+                        "sáu giờ"
                       ]
                     ]
                   },
                   {
-                    "template": "Phú là {0} của Thơm.",
+                    "template": "09:15 → {0} sáng.",
                     "answers": [
                       [
-                        "con trai"
+                        "chín giờ mười lăm",
+                        "chín giờ mười lăm phút"
                       ]
                     ]
                   },
                   {
-                    "template": "Bình là {0} của Phú.",
+                    "template": "11:30 → {0} trưa.",
                     "answers": [
                       [
-                        "cháu trai"
+                        "mười một giờ ba mươi",
+                        "mười một giờ ba mươi phút",
+                        "mười một rưỡi",
+                        "mười một giờ rưỡi"
                       ]
                     ]
                   },
                   {
-                    "template": "Thắng là {0} của Mai.",
+                    "template": "13:18 → {0} trưa.",
                     "answers": [
                       [
-                        "chồng"
+                        "một giờ mười tám",
+                        "một giờ mười tám phút"
                       ]
                     ]
                   },
                   {
-                    "template": "Giang là {0} của Thắng.",
+                    "template": "15:24 → {0} chiều.",
                     "answers": [
                       [
-                        "con gái"
+                        "ba giờ hai mươi tư",
+                        "ba giờ hai mươi tư phút",
+                        "ba giờ hai mươi bốn",
+                        "ba giờ hai mươi bốn phút",
+                        "ba giờ hai tư",
+                        "ba giờ hai tư phút",
+                        "ba giờ hai bốn",
+                        "ba giờ hai bốn phút"
                       ]
                     ]
                   },
                   {
-                    "template": "Trà là {0} của Bình.",
+                    "template": "17:43 → {0} chiều.",
                     "answers": [
                       [
-                        "chị họ"
+                        "năm giờ bốn mươi ba",
+                        "năm giờ bốn mươi ba phút",
+                        "năm giờ bốn ba",
+                        "năm giờ bốn ba phút"
                       ]
                     ]
                   },
                   {
-                    "template": "Giang là {0} của Sáu.",
+                    "template": "19:04 → {0} tối.",
                     "answers": [
                       [
-                        "cháu gái"
+                        "bảy giờ bốn",
+                        "bảy giờ bốn phút",
+                        "bảy giờ lẻ bốn",
+                        "bảy giờ lẻ bốn phút",
+                        "bảy giờ không bốn",
+                        "bảy giờ không bốn phút"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "21:51 → {0} tối.",
+                    "answers": [
+                      [
+                        "chín giờ năm mươi mốt",
+                        "chín giờ năm mươi mốt phút",
+                        "chín giờ năm mươi một",
+                        "chín giờ năm mươi một phút",
+                        "chín giờ năm mốt",
+                        "chín giờ năm mốt phút",
+                        "chín giờ năm một",
+                        "chín giờ năm một phút"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "23:09 → {0} đêm.",
+                    "answers": [
+                      [
+                        "mười một giờ chín",
+                        "mười một giờ chín phút",
+                        "mười một giờ lẻ chín",
+                        "mười một giờ lẻ chín phút",
+                        "mười một giờ không chín",
+                        "mười một giờ không chín phút"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "00:25 → {0} đêm.",
+                    "answers": [
+                      [
+                        "mười hai giờ hai mươi lăm",
+                        "mười hai giờ hai mươi lăm phút",
+                        "mười hai giờ hai lăm",
+                        "mười hai giờ hai lăm phút"
                       ]
                     ]
                   }
                 ],
-                "layout": "side"
+                "num": 6
               }
             ]
           }
@@ -1548,148 +1337,192 @@
         "titleEn": "Listening",
         "subtopics": [
           {
-            "id": "nghe-tuoi",
-            "label": "Nghe và hoàn thành câu",
+            "id": "gio",
+            "label": "Giờ",
             "exercises": [
               {
-                "type": "bankSentences",
-                "num": 7,
-                "instructionVi": "Hoàn thành các câu sau.",
-                "instructionEn": "Complete the following sentences.",
-                "words": [
-                  "chú",
-                  "cô",
-                  "ông",
-                  "bà",
-                  "ba",
-                  "mẹ",
-                  "anh",
-                  "chị",
-                  "em họ",
-                  "vợ"
-                ],
+                "type": "audioChoice",
+                "instructionVi": "Nghe và chọn đáp án chính xác.",
+                "instructionEn": "Listen and choose the correct answer.",
                 "items": [
                   {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "chú"
-                      ],
-                      [
-                        "46"
-                      ]
+                    "audio": "audio/b9/{voice}/nghe1_01.mp3",
+                    "options": [
+                      "07:10",
+                      "10:07",
+                      "07:17"
                     ],
-                    "example": true
+                    "answer": "a"
                   },
                   {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "vợ"
-                      ],
-                      [
-                        "27"
-                      ]
+                    "audio": "audio/b9/{voice}/nghe1_02.mp3",
+                    "options": [
+                      "12:45",
+                      "12:54",
+                      "04:12"
                     ],
-                    "audio": "audio/b9/{voice}/ex7_01.mp3"
+                    "answer": "b"
                   },
                   {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "bà"
-                      ],
-                      [
-                        "79"
-                      ]
+                    "audio": "audio/b9/{voice}/nghe1_03.mp3",
+                    "options": [
+                      "08:30",
+                      "05:30",
+                      "20:30"
                     ],
-                    "audio": "audio/b9/{voice}/ex7_02.mp3"
+                    "answer": "a"
                   },
                   {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "em họ"
-                      ],
-                      [
-                        "15"
-                      ]
+                    "audio": "audio/b9/{voice}/nghe1_04.mp3",
+                    "options": [
+                      "02:15",
+                      "02:25",
+                      "14:25"
                     ],
-                    "audio": "audio/b9/{voice}/ex7_03.mp3"
+                    "answer": "c"
                   },
                   {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "ông"
-                      ],
-                      [
-                        "68"
-                      ]
+                    "audio": "audio/b9/{voice}/nghe1_05.mp3",
+                    "options": [
+                      "12:25",
+                      "12:52",
+                      "00:25"
                     ],
-                    "audio": "audio/b9/{voice}/ex7_04.mp3"
-                  },
-                  {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "cô"
-                      ],
-                      [
-                        "43"
-                      ]
-                    ],
-                    "audio": "audio/b9/{voice}/ex7_05.mp3"
-                  },
-                  {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "chị"
-                      ],
-                      [
-                        "30"
-                      ]
-                    ],
-                    "audio": "audio/b9/{voice}/ex7_06.mp3"
-                  },
-                  {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "ba"
-                      ],
-                      [
-                        "55"
-                      ]
-                    ],
-                    "audio": "audio/b9/{voice}/ex7_07.mp3"
-                  },
-                  {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "anh"
-                      ],
-                      [
-                        "34"
-                      ]
-                    ],
-                    "audio": "audio/b9/{voice}/ex7_08.mp3"
-                  },
-                  {
-                    "template": "{0} của mình {1} tuổi.",
-                    "answers": [
-                      [
-                        "mẹ"
-                      ],
-                      [
-                        "51"
-                      ]
-                    ],
-                    "audio": "audio/b9/{voice}/ex7_09.mp3"
+                    "answer": "c"
                   }
-                ]
+                ],
+                "num": 7
+              },
+              {
+                "type": "audioFill",
+                "blankWidth": "34ch",
+                "instructionVi": "Nghe và viết giờ.",
+                "instructionEn": "Listen and write the time.",
+                "items": [
+                  {
+                    "audio": "audio/b9/{voice}/nghe2_01.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "tám giờ mười phút sáng",
+                        "tám giờ mười sáng"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b9/{voice}/nghe2_02.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "ba giờ hai lăm phút chiều",
+                        "ba giờ hai mươi lăm chiều",
+                        "ba giờ hai mươi lăm phút chiều",
+                        "ba giờ hai lăm chiều"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b9/{voice}/nghe2_03.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "mười hai giờ mười bốn phút trưa",
+                        "mười hai giờ mười bốn trưa"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b9/{voice}/nghe2_04.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "bốn rưỡi chiều",
+                        "bốn giờ ba mươi chiều",
+                        "bốn giờ ba mươi phút chiều",
+                        "bốn giờ rưỡi chiều"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b9/{voice}/nghe2_05.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "chín giờ bốn ba phút tối",
+                        "chín giờ bốn mươi ba tối",
+                        "chín giờ bốn mươi ba phút tối",
+                        "chín giờ bốn ba tối"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 8
+              },
+              {
+                "type": "audioFill",
+                "blankWidth": "16ch",
+                "instructionVi": "Nghe và trả lời câu hỏi.",
+                "instructionEn": "Listen and answer the questions.",
+                "items": [
+                  {
+                    "audio": "audio/b9/{voice}/nghe3_01.mp3",
+                    "template": "Bây giờ là mấy giờ? {0}",
+                    "answers": [
+                      [
+                        "10:42",
+                        "10h42",
+                        "10 giờ 42",
+                        "mười giờ bốn mươi hai",
+                        "mười giờ bốn mươi hai phút",
+                        "mười giờ bốn hai",
+                        "mười giờ bốn hai phút"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b9/{voice}/nghe3_02.mp3",
+                    "template": "Hiền đi làm lúc mấy giờ? {0}",
+                    "answers": [
+                      [
+                        "7:00",
+                        "07:00",
+                        "7h00",
+                        "07h00",
+                        "7 giờ 0",
+                        "07 giờ 00",
+                        "7h",
+                        "7 giờ",
+                        "07h",
+                        "bảy giờ",
+                        "bảy giờ sáng"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b9/{voice}/nghe3_03.mp3",
+                    "template": "Hôm qua cô Tư đi ngủ lúc mấy giờ? {0}",
+                    "answers": [
+                      [
+                        "23:30",
+                        "23h30",
+                        "23 giờ 30",
+                        "mười một giờ ba mươi",
+                        "mười một giờ ba mươi phút",
+                        "mười một rưỡi",
+                        "mười một giờ rưỡi",
+                        "mười một giờ ba mươi đêm",
+                        "mười một giờ ba mươi tối",
+                        "mười một giờ ba mươi phút đêm",
+                        "mười một giờ ba mươi phút tối",
+                        "mười một rưỡi đêm",
+                        "mười một rưỡi tối",
+                        "mười một giờ rưỡi đêm",
+                        "mười một giờ rưỡi tối"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 9
               }
             ]
           }
@@ -1701,268 +1534,294 @@
         "titleEn": "Grammar",
         "subtopics": [
           {
-            "id": "hoi-tuoi",
-            "label": "Hỏi và trả lời tuổi",
+            "id": "hoi-gio",
+            "label": "Hỏi và trả lời giờ giấc",
             "exercises": [
               {
                 "type": "grammarNote",
                 "noNum": true,
                 "instructionVi": "",
-                "title": "HỎI VÀ TRẢ LỜI TUỔI · ASKING AND TELLING THE AGE",
+                "title": "HỎI VÀ TRẢ LỜI GIỜ GIẤC · ASKING AND TELLING THE TIME",
                 "blocks": [
                   {
                     "type": "heading",
-                    "vi": "1. Hỏi tuổi",
-                    "en": "Asking about age",
+                    "vi": "1. Hỏi giờ hiện tại",
+                    "en": "Ask the current time",
                     "tone": "purple"
                   },
                   {
                     "type": "structure",
-                    "vi": "[Chủ ngữ] + {{bao nhiêu tuổi::pink}}?",
-                    "en": "[Subject] + {{bao nhiêu tuổi::pink}}?"
+                    "vi": "Bây giờ là {{mấy giờ::pink}}?",
+                    "en": "Bây giờ là {{mấy giờ::pink}}?"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "→ Bây giờ là + [X] giờ (+ [Y] phút)",
+                    "en": "→ Bây giờ là + [X] giờ (+ [Y] phút)"
                   },
                   {
                     "type": "examples",
                     "items": [
                       {
-                        "vi": "Bạn {{bao nhiêu tuổi::pink}}?",
-                        "en": "How old are you?"
+                        "vi": "Bây giờ là {{mấy giờ::pink}}?",
+                        "en": "What time is it?"
                       },
                       {
-                        "vi": "Chị {{bao nhiêu tuổi::pink}}?",
-                        "en": "How old are you?"
-                      },
-                      {
-                        "vi": "Lan {{bao nhiêu tuổi::pink}}?",
-                        "en": "How old is Lan?"
-                      },
-                      {
-                        "vi": "Chú Thanh {{bao nhiêu tuổi::pink}}?",
-                        "en": "How old is Thanh?"
-                      },
-                      {
-                        "vi": "Anh trai của bạn {{bao nhiêu tuổi::pink}}?",
-                        "en": "How old is your older brother?"
+                        "vi": "Bây giờ là tám rưỡi.",
+                        "en": "It's half past 8 now."
                       }
                     ]
                   },
                   {
                     "type": "heading",
-                    "vi": "2. Trả lời tuổi",
-                    "en": "Telling the age",
+                    "vi": "2. Hỏi giờ của một hoạt động",
+                    "en": "Ask the time of an activity",
                     "tone": "purple"
                   },
                   {
                     "type": "structure",
-                    "vi": "[Chủ ngữ] + [X] + {{tuổi::pink}}.",
-                    "en": "[Subject] + [X] + years old."
+                    "vi": "[Chủ ngữ] + [hành động] + {{lúc::lav}} {{mấy giờ::pink}}?",
+                    "en": "[Subject] + [action] + {{lúc::lav}} {{mấy giờ::pink}}?"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "→ [Chủ ngữ] + [hành động] + {{lúc::lav}} + [X] giờ (+ [Y] phút)",
+                    "en": "→ [Subject] + [action] + {{lúc::lav}} + [X] giờ (+ [Y] phút)"
                   },
                   {
                     "type": "examples",
                     "items": [
                       {
-                        "vi": "Mình 20 {{tuổi::pink}}.",
-                        "en": "I am 20 years old."
+                        "vi": "Bạn đi làm {{lúc::lav}} {{mấy giờ::pink}}?",
+                        "en": "What time do you go to work?"
                       },
                       {
-                        "vi": "Chị 35 {{tuổi::pink}}.",
-                        "en": "I am 35 years old."
+                        "vi": "Mình đi làm {{lúc::lav}} tám giờ sáng.",
+                        "en": "I go to work at eight in the morning."
                       },
                       {
-                        "vi": "Lan 24 {{tuổi::pink}}.",
-                        "en": "Lan is 24 years old."
+                        "vi": "Anh ăn sáng {{lúc::lav}} {{mấy giờ::pink}}?",
+                        "en": "What time do you eat breakfast?"
                       },
                       {
-                        "vi": "Chú Thanh 63 {{tuổi::pink}}.",
-                        "en": "Thanh is 63 years old."
+                        "vi": "Anh ăn sáng {{lúc::lav}} bảy rưỡi.",
+                        "en": "I eat breakfast at half past seven."
                       },
                       {
-                        "vi": "Anh trai của mình 38 {{tuổi::pink}}.",
-                        "en": "My brother is 38 years old."
-                      }
-                    ]
-                  },
-                  {
-                    "type": "paragraph",
-                    "vi": "Có thể trả lời ngắn:",
-                    "en": "You can answer in short:"
-                  },
-                  {
-                    "type": "examples",
-                    "items": [
-                      {
-                        "vi": "A: Bạn {{bao nhiêu tuổi::pink}}?",
-                        "en": "A: How old are you?"
+                        "vi": "Phong tới sân bay {{lúc::lav}} {{mấy giờ::pink}}?",
+                        "en": "What time did Phong go to the airport?"
                       },
                       {
-                        "vi": "B: 20 {{tuổi::pink}}.",
-                        "en": "B: 20."
+                        "vi": "Phong tới sân bay {{lúc::lav}} ba giờ mười lăm phút.",
+                        "en": "Phong went to the airport at 3:15."
                       }
                     ]
                   }
                 ]
               },
               {
-                "type": "grammarNote",
-                "noNum": true,
-                "instructionVi": "",
-                "title": "HỎI SỐ NGƯỜI TRONG GIA ĐÌNH · ASKING HOW MANY PEOPLE ARE IN A FAMILY",
-                "blocks": [
+                "type": "chooseWord",
+                "num": 10,
+                "instructionVi": "Điền “là” hoặc “lúc”.",
+                "instructionEn": "Fill in each blank with “là” or “lúc”.",
+                "items": [
                   {
-                    "type": "heading",
-                    "vi": "1. Cấu trúc câu hỏi",
-                    "en": "Question structure",
-                    "tone": "purple"
-                  },
-                  {
-                    "type": "structure",
-                    "vi": "Nhà / Gia đình của [chủ ngữ] {{có::lav}} {{mấy người::pink}}?",
-                    "en": "How many people are there in [subject]’s family?"
-                  },
-                  {
-                    "type": "examples",
-                    "items": [
+                    "template": "Bây giờ {0} mấy giờ?",
+                    "blanks": [
                       {
-                        "vi": "Nhà của bạn {{có::lav}} {{mấy người::pink}}?",
-                        "en": "How many people are there in your family?"
-                      },
-                      {
-                        "vi": "Gia đình của chị {{có::lav}} {{mấy người::pink}}?",
-                        "en": "How many people are there in your family?"
-                      },
-                      {
-                        "vi": "Gia đình Hiền {{có::lav}} {{mấy người::pink}}?",
-                        "en": "How many people are there in Hiền's family?"
-                      },
-                      {
-                        "vi": "Nhà chú Thắng {{có::lav}} {{mấy người::pink}}?",
-                        "en": "How many people are there in Thắng's family?"
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "là"
                       }
                     ]
                   },
                   {
-                    "type": "heading",
-                    "vi": "2. Cấu trúc câu trả lời",
-                    "en": "Answer structure",
-                    "tone": "purple"
+                    "template": "Bạn đi làm {0} mấy giờ?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "lúc"
+                      }
+                    ]
                   },
                   {
-                    "type": "structure",
-                    "vi": "Nhà / Gia đình của [chủ ngữ] {{có::lav}} {{[X] người::pink}}.",
-                    "en": "There are [X] people in [subject]’s family."
+                    "template": "Hôm nay {0} thứ mấy?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "là"
+                      }
+                    ]
                   },
                   {
-                    "type": "examples",
-                    "items": [
+                    "template": "Lan ăn sáng {0} bảy giờ.",
+                    "blanks": [
                       {
-                        "vi": "Nhà mình {{có::lav}} {{bốn người::pink}}.",
-                        "en": "There are four people in my family."
-                      },
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "lúc"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Bây giờ {0} tám giờ.",
+                    "blanks": [
                       {
-                        "vi": "Gia đình chị {{có::lav}} {{năm người::pink}}.",
-                        "en": "There are five people in my family."
-                      },
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "là"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Bạn về nhà {0} mấy giờ?",
+                    "blanks": [
                       {
-                        "vi": "Gia đình Hiền {{có::lav}} {{ba người::pink}}.",
-                        "en": "There are three people in Hiền’s family."
-                      },
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "lúc"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Mình đi học {0} bảy giờ.",
+                    "blanks": [
                       {
-                        "vi": "Nhà chú Thắng {{có::lav}} {{sáu người::pink}}.",
-                        "en": "There are six people in Thắng’s family."
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "lúc"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Bây giờ {0} mấy giờ rồi?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "là",
+                          "lúc"
+                        ],
+                        "answer": "là"
                       }
                     ]
                   }
                 ]
               },
               {
-                "type": "matchDrag",
-                "num": 8,
-                "instructionVi": "Nối câu hỏi với yêu cầu phù hợp.",
-                "instructionEn": "Match each question with the appropriate prompts.",
-                "questions": [
+                "type": "chooseSentence",
+                "num": 11,
+                "instructionVi": "Chọn câu hỏi phù hợp.",
+                "instructionEn": "Choose the appropriate question for each situation.",
+                "items": [
                   {
-                    "q": "You want to ask Mai's age.",
-                    "answer": "c"
+                    "prompt": "You want to know the current time.",
+                    "options": [
+                      "Bạn đi làm lúc mấy giờ?",
+                      "Bây giờ là mấy giờ?"
+                    ],
+                    "answer": "b"
                   },
                   {
-                    "q": "You want to ask one of your friends' age.",
-                    "answer": "e"
+                    "prompt": "You want to know what time Lan goes to school.",
+                    "options": [
+                      "Bây giờ là mấy giờ?",
+                      "Lan đi học lúc mấy giờ?"
+                    ],
+                    "answer": "b"
                   },
                   {
-                    "q": "You want to ask aunt Hiền's age.",
-                    "answer": "d"
-                  },
-                  {
-                    "q": "You want to ask how old your friend's father is.",
+                    "prompt": "You want to know what time Nam gets home.",
+                    "options": [
+                      "Nam về nhà lúc mấy giờ?",
+                      "Nam về nhà vào mấy phút?"
+                    ],
                     "answer": "a"
                   },
                   {
-                    "q": "You want to ask how old your friend's wife is.",
+                    "prompt": "You want to know what time your friend eats breakfast.",
+                    "options": [
+                      "Bạn ăn sáng lúc mấy ngày?",
+                      "Bạn ăn sáng lúc mấy giờ?"
+                    ],
                     "answer": "b"
-                  }
-                ],
-                "options": [
-                  {
-                    "key": "a",
-                    "text": "Ba của bạn bao nhiêu tuổi?"
-                  },
-                  {
-                    "key": "b",
-                    "text": "Vợ của bạn bao nhiêu tuổi?"
-                  },
-                  {
-                    "key": "c",
-                    "text": "Mai bao nhiêu tuổi?"
-                  },
-                  {
-                    "key": "d",
-                    "text": "Cô Hiền bao nhiêu tuổi?"
-                  },
-                  {
-                    "key": "e",
-                    "text": "Bạn bao nhiêu tuổi?"
                   }
                 ]
               },
               {
-                "type": "readingQA",
-                "num": 9,
-                "instructionVi": "Viết câu hỏi cho mỗi câu trả lời sau.",
-                "instructionEn": "Write a question for each answer.",
-                "questions": [
+                "type": "writeAnswer",
+                "num": 12,
+                "instructionVi": "Hoàn thành câu hỏi.",
+                "instructionEn": "Use the prompts to write complete questions.",
+                "questionMark": true,
+                "items": [
                   {
-                    "num": "Ví dụ",
-                    "q": "Mình 25 tuổi.",
-                    "a": "Bạn bao nhiêu tuổi?",
-                    "example": true
+                    "example": true,
+                    "question": "Em / về nhà",
+                    "answers": [
+                      "Em về nhà lúc mấy giờ"
+                    ],
+                    "model": "Em về nhà lúc mấy giờ?"
                   },
                   {
-                    "num": 1,
-                    "q": "→ Chị 32 tuổi.",
-                    "a": "Chị bao nhiêu tuổi?"
+                    "question": "bây giờ",
+                    "answers": [
+                      "Bây giờ là mấy giờ",
+                      "Bây giờ là mấy giờ rồi"
+                    ],
+                    "model": "Bây giờ là mấy giờ"
                   },
                   {
-                    "num": 2,
-                    "q": "→ Anh của em 34 tuổi.",
-                    "a": "Anh của em bao nhiêu tuổi?"
+                    "question": "anh Đăng / đi làm",
+                    "answers": [
+                      "Anh Đăng đi làm lúc mấy giờ"
+                    ],
+                    "model": "Anh Đăng đi làm lúc mấy giờ"
                   },
                   {
-                    "num": 3,
-                    "q": "→ Mẹ của chị 57 tuổi.",
-                    "a": "Mẹ của chị bao nhiêu tuổi?"
+                    "question": "Giang / tập thể dục",
+                    "answers": [
+                      "Giang tập thể dục lúc mấy giờ"
+                    ],
+                    "model": "Giang tập thể dục lúc mấy giờ"
                   },
                   {
-                    "num": 4,
-                    "q": "→ Ông của anh Hưng 84 tuổi.",
-                    "a": "Ông của anh Hưng bao nhiêu tuổi?"
+                    "question": "chú Kiên / ăn tối",
+                    "answers": [
+                      "Chú Kiên ăn tối lúc mấy giờ"
+                    ],
+                    "model": "Chú Kiên ăn tối lúc mấy giờ"
                   },
                   {
-                    "num": 5,
-                    "q": "→ Vợ của Phong 46 tuổi.",
-                    "a": "Vợ của Phong bao nhiêu tuổi?"
+                    "question": "chị Hân / đi ngủ",
+                    "answers": [
+                      "Chị Hân đi ngủ lúc mấy giờ"
+                    ],
+                    "model": "Chị Hân đi ngủ lúc mấy giờ"
+                  },
+                  {
+                    "question": "Minh / tới bệnh viện",
+                    "answers": [
+                      "Minh tới bệnh viện lúc mấy giờ"
+                    ],
+                    "model": "Minh tới bệnh viện lúc mấy giờ"
                   }
-                ],
-                "items": null
+                ]
               }
             ]
           }
@@ -1974,37 +1833,49 @@
         "titleEn": "Reading",
         "subtopics": [
           {
-            "id": "gia-dinh",
-            "label": "Gia đình",
+            "id": "gio",
+            "label": "Giờ",
             "exercises": [
               {
                 "type": "readingQA",
-                "num": 10,
-                "instructionVi": "Đọc nhật ký của Tiên và trả lời câu hỏi.",
-                "instructionEn": "Read Tiên's diary and answer the questions.",
-                "passage": "Mình tên là Tiên. Mình 22 tuổi. Mình sống với gia đình ở Sài Gòn. Gia đình mình có bốn người: ông, ba, mẹ, em gái và mình.\nÔng mình 88 tuổi. Ba mình 58 tuổi. Ba mình là công an. Mẹ mình 53 tuổi. Mẹ mình là nhân viên văn phòng. Em gái mình 20 tuổi. Em gái mình tên là Hoa. Hoa đang là sinh viên. Mình có một người bạn thân tên là Minh. Minh 22 tuổi. Mình đang sống một mình ở Sài Gòn.",
+                "instructionVi": "Đọc nhật ký của Lan và trả lời câu hỏi.",
+                "instructionEn": "Read Lan's diary and answer the questions.",
+                "passage": "Sáng hôm nay mình ngủ dậy và đánh răng lúc 7 giờ. Sau đó, mình ăn sáng lúc 7 rưỡi và đi làm lúc 8 giờ.\nMình ăn trưa lúc 12 giờ. Buổi chiều, mình về nhà lúc 5 rưỡi.\nBây giờ là 6 giờ 45 phút tối, mình đang đi ăn với Giang và Ngân. Mình thường tắm lúc 9 giờ tối và đi ngủ lúc 12 giờ đêm.",
                 "questions": [
                   {
-                    "q": "Tiên bao nhiêu tuổi?",
-                    "a": "Tiên 22 tuổi."
+                    "q": "Lan làm gì lúc 7 giờ sáng?",
+                    "a": "Lan ngủ dậy và đánh răng."
                   },
                   {
-                    "q": "Ông của Tiên bao nhiêu tuổi?",
-                    "a": "Ông của Tiên 88 tuổi."
+                    "q": "Lan ăn sáng và đi làm lúc mấy giờ?",
+                    "a": "Lan ăn sáng lúc 7 rưỡi và đi làm lúc 8 giờ."
                   },
                   {
-                    "q": "Ba mẹ của Tiên bao nhiêu tuổi? Ba mẹ của Tiên làm nghề gì?",
-                    "a": "Ba của Tiên 58 tuổi, mẹ của Tiên 53 tuổi. Ba của Tiên là công an, mẹ của Tiên là nhân viên văn phòng."
+                    "q": "Lan ăn trưa lúc mấy giờ?",
+                    "a": "Lan ăn trưa lúc 12 giờ."
                   },
                   {
-                    "q": "Em gái của Tiên tên là gì? Em gái của Tiên bao nhiêu tuổi và làm nghề gì?",
-                    "a": "Em gái của Tiên tên là Hoa. Hoa 20 tuổi và là sinh viên."
+                    "q": "Lan về nhà lúc mấy giờ?",
+                    "a": "Lan về nhà lúc 5 rưỡi."
                   },
                   {
-                    "q": "Minh bao nhiêu tuổi? Minh đang sống ở đâu?",
-                    "a": "Minh 22 tuổi. Minh đang sống ở Sài Gòn."
+                    "q": "Bây giờ là mấy giờ?",
+                    "a": "Bây giờ là 6 giờ 45 phút tối."
+                  },
+                  {
+                    "q": "Bây giờ Lan đang đi làm gì?",
+                    "a": "Bây giờ Lan đang đi ăn với Giang và Ngân."
+                  },
+                  {
+                    "q": "Lan thường tắm lúc mấy giờ?",
+                    "a": "Lan thường tắm lúc 9 giờ tối."
+                  },
+                  {
+                    "q": "Lan thường làm gì lúc 12 giờ đêm?",
+                    "a": "Lan thường đi ngủ lúc 12 giờ đêm."
                   }
-                ]
+                ],
+                "num": 13
               }
             ]
           }
@@ -2016,134 +1887,306 @@
         "titleEn": "Writing",
         "subtopics": [
           {
-            "id": "gia-dinh",
-            "label": "Gia đình",
+            "id": "gio",
+            "label": "Giờ",
             "exercises": [
               {
-                "type": "bankSentences",
-                "num": 11,
-                "instructionVi": "Hoàn thành các câu sau với từ cho sẵn.",
-                "instructionEn": "Complete the sentences using the words provided.",
-                "words": [
-                  "của",
-                  "tuổi",
-                  "người",
-                  "tuổi",
-                  "bao nhiêu",
-                  "nhà"
-                ],
+                "type": "chooseWord",
+                "num": 14,
+                "instructionVi": "Chọn từ đúng.",
+                "instructionEn": "Choose the correct words.",
                 "items": [
                   {
-                    "template": "Chị Mai {0} tuổi?",
-                    "answers": [
-                      [
-                        "bao nhiêu"
-                      ]
+                    "template": "Bây {0} là mấy giờ?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "giờ",
+                          "lúc",
+                          "là"
+                        ],
+                        "answer": "giờ"
+                      }
                     ]
                   },
                   {
-                    "template": "Anh Hưng hai tám {0}.",
-                    "answers": [
-                      [
-                        "tuổi"
-                      ]
+                    "template": "Hôm nay bạn đi làm {0} mấy giờ?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "lúc",
+                          "là",
+                          "giờ"
+                        ],
+                        "answer": "lúc"
+                      }
                     ]
                   },
                   {
-                    "template": "Minh là em trai {0} mình.",
-                    "answers": [
-                      [
-                        "của"
-                      ]
+                    "template": "Chị Minh thường đi chợ {0} 5 giờ chiều.",
+                    "blanks": [
+                      {
+                        "options": [
+                          "lúc",
+                          "là",
+                          "giờ"
+                        ],
+                        "answer": "lúc"
+                      }
                     ]
                   },
                   {
-                    "template": "Nhà anh có bốn {0}, ba mẹ, anh và em gái.",
-                    "answers": [
-                      [
-                        "người"
-                      ]
-                    ]
-                  },
-                  {
-                    "template": "Em gái của Nam bao nhiêu {0}?",
-                    "answers": [
-                      [
-                        "tuổi"
-                      ]
-                    ]
-                  },
-                  {
-                    "template": "{0} của chị có năm người.",
-                    "answers": [
-                      [
-                        "nhà"
-                      ]
+                    "template": "Chú Sáu thường đi ngủ {0} 12 giờ đêm.",
+                    "blanks": [
+                      {
+                        "options": [
+                          "lúc",
+                          "là",
+                          "giờ"
+                        ],
+                        "answer": "lúc"
+                      }
                     ]
                   }
                 ]
               },
               {
                 "type": "writeAnswer",
-                "num": 12,
-                "instructionVi": "Viết câu trả lời theo gợi ý cho sẵn.",
-                "instructionEn": "Write answers based on the information provided.",
+                "num": 15,
+                "instructionVi": "Hoàn thành đoạn hội thoại sau. Viết câu trả lời.",
+                "instructionEn": "Complete the following dialogue. Write answers based on the information provided.",
                 "items": [
                   {
-                    "example": true,
-                    "numbered": true,
-                    "redExample": true,
-                    "question": "A: Chị My bao nhiêu tuổi?\nB: 35",
+                    "question": "A: Bây giờ là mấy giờ?\nB: 11:00",
                     "answers": [
-                      "Chị My 35 tuổi"
+                      "Bây giờ là 11 giờ",
+                      "Bây giờ là mười một giờ",
+                      "Bây giờ là 11 giờ trưa",
+                      "Bây giờ là mười một giờ trưa"
                     ],
-                    "model": "Chị My 35 tuổi."
+                    "model": "Bây giờ là 11 giờ."
                   },
                   {
-                    "question": "A: Anh bao nhiêu tuổi?\nB: 42",
-                    "pronouns": [
-                      "mình",
-                      "tôi",
-                      "em",
-                      "anh",
-                      "chị"
-                    ],
+                    "question": "A: Bạn đi làm lúc mấy giờ?\nB: 8:00",
                     "answers": [
-                      "{p} 42 tuổi",
-                      "{p} bốn mươi hai tuổi"
+                      "Mình đi làm lúc 8 giờ",
+                      "Mình đi làm lúc tám giờ",
+                      "Mình đi làm lúc 8 giờ sáng",
+                      "Mình đi làm lúc tám giờ sáng",
+                      "Tôi đi làm lúc 8 giờ",
+                      "Tôi đi làm lúc tám giờ",
+                      "Tôi đi làm lúc 8 giờ sáng",
+                      "Tôi đi làm lúc tám giờ sáng",
+                      "Em đi làm lúc 8 giờ",
+                      "Em đi làm lúc tám giờ",
+                      "Em đi làm lúc 8 giờ sáng",
+                      "Em đi làm lúc tám giờ sáng",
+                      "Anh đi làm lúc 8 giờ",
+                      "Anh đi làm lúc tám giờ",
+                      "Anh đi làm lúc 8 giờ sáng",
+                      "Anh đi làm lúc tám giờ sáng",
+                      "Chị đi làm lúc 8 giờ",
+                      "Chị đi làm lúc tám giờ",
+                      "Chị đi làm lúc 8 giờ sáng",
+                      "Chị đi làm lúc tám giờ sáng",
+                      "Tớ đi làm lúc 8 giờ",
+                      "Tớ đi làm lúc tám giờ",
+                      "Tớ đi làm lúc 8 giờ sáng",
+                      "Tớ đi làm lúc tám giờ sáng"
                     ],
-                    "model": "{p} 42 tuổi."
+                    "model": "Mình đi làm lúc 8 giờ."
                   },
                   {
-                    "question": "A: Em gái của bạn bao nhiêu tuổi?\nB: 13",
-                    "pronouns": [
-                      "mình",
-                      "tôi",
-                      "em",
-                      "anh",
-                      "chị"
-                    ],
+                    "question": "A: Anh Phong tới sân bay lúc mấy giờ?\nB: 14:30",
                     "answers": [
-                      "Em gái của {p} 13 tuổi",
-                      "Em gái của {p} mười ba tuổi"
+                      "Anh Phong tới sân bay lúc 14 giờ 30 phút",
+                      "Anh Phong tới sân bay lúc 14 giờ 30 phút chiều",
+                      "Anh Phong tới sân bay lúc 14 giờ 30",
+                      "Anh Phong tới sân bay lúc 14 giờ 30 chiều",
+                      "Anh Phong tới sân bay lúc 14 giờ rưỡi",
+                      "Anh Phong tới sân bay lúc 14 giờ rưỡi chiều",
+                      "Anh Phong tới sân bay lúc 2 giờ 30 phút",
+                      "Anh Phong tới sân bay lúc 2 giờ 30 phút chiều",
+                      "Anh Phong tới sân bay lúc 2 giờ rưỡi",
+                      "Anh Phong tới sân bay lúc 2 giờ rưỡi chiều",
+                      "Anh Phong tới sân bay lúc 2 rưỡi",
+                      "Anh Phong tới sân bay lúc 2 rưỡi chiều",
+                      "Anh Phong tới sân bay lúc hai giờ rưỡi",
+                      "Anh Phong tới sân bay lúc hai giờ rưỡi chiều",
+                      "Anh Phong tới sân bay lúc hai rưỡi",
+                      "Anh Phong tới sân bay lúc hai rưỡi chiều",
+                      "Anh Phong tới sân bay lúc hai giờ ba mươi phút",
+                      "Anh Phong tới sân bay lúc hai giờ ba mươi phút chiều",
+                      "Anh Phong tới sân bay lúc mười bốn giờ ba mươi phút",
+                      "Anh Phong tới sân bay lúc mười bốn giờ ba mươi phút chiều",
+                      "Anh Phong tới sân bay lúc mười bốn giờ rưỡi",
+                      "Anh Phong tới sân bay lúc mười bốn giờ rưỡi chiều",
+                      "Anh ấy tới sân bay lúc 14 giờ 30 phút",
+                      "Anh ấy tới sân bay lúc 14 giờ 30 phút chiều",
+                      "Anh ấy tới sân bay lúc 14 giờ 30",
+                      "Anh ấy tới sân bay lúc 14 giờ 30 chiều",
+                      "Anh ấy tới sân bay lúc 14 giờ rưỡi",
+                      "Anh ấy tới sân bay lúc 14 giờ rưỡi chiều",
+                      "Anh ấy tới sân bay lúc 2 giờ 30 phút",
+                      "Anh ấy tới sân bay lúc 2 giờ 30 phút chiều",
+                      "Anh ấy tới sân bay lúc 2 giờ rưỡi",
+                      "Anh ấy tới sân bay lúc 2 giờ rưỡi chiều",
+                      "Anh ấy tới sân bay lúc 2 rưỡi",
+                      "Anh ấy tới sân bay lúc 2 rưỡi chiều",
+                      "Anh ấy tới sân bay lúc hai giờ rưỡi",
+                      "Anh ấy tới sân bay lúc hai giờ rưỡi chiều",
+                      "Anh ấy tới sân bay lúc hai rưỡi",
+                      "Anh ấy tới sân bay lúc hai rưỡi chiều",
+                      "Anh ấy tới sân bay lúc hai giờ ba mươi phút",
+                      "Anh ấy tới sân bay lúc hai giờ ba mươi phút chiều",
+                      "Anh ấy tới sân bay lúc mười bốn giờ ba mươi phút",
+                      "Anh ấy tới sân bay lúc mười bốn giờ ba mươi phút chiều",
+                      "Anh ấy tới sân bay lúc mười bốn giờ rưỡi",
+                      "Anh ấy tới sân bay lúc mười bốn giờ rưỡi chiều",
+                      "Anh tới sân bay lúc 14 giờ 30 phút",
+                      "Anh tới sân bay lúc 14 giờ 30 phút chiều",
+                      "Anh tới sân bay lúc 14 giờ 30",
+                      "Anh tới sân bay lúc 14 giờ 30 chiều",
+                      "Anh tới sân bay lúc 14 giờ rưỡi",
+                      "Anh tới sân bay lúc 14 giờ rưỡi chiều",
+                      "Anh tới sân bay lúc 2 giờ 30 phút",
+                      "Anh tới sân bay lúc 2 giờ 30 phút chiều",
+                      "Anh tới sân bay lúc 2 giờ rưỡi",
+                      "Anh tới sân bay lúc 2 giờ rưỡi chiều",
+                      "Anh tới sân bay lúc 2 rưỡi",
+                      "Anh tới sân bay lúc 2 rưỡi chiều",
+                      "Anh tới sân bay lúc hai giờ rưỡi",
+                      "Anh tới sân bay lúc hai giờ rưỡi chiều",
+                      "Anh tới sân bay lúc hai rưỡi",
+                      "Anh tới sân bay lúc hai rưỡi chiều",
+                      "Anh tới sân bay lúc hai giờ ba mươi phút",
+                      "Anh tới sân bay lúc hai giờ ba mươi phút chiều",
+                      "Anh tới sân bay lúc mười bốn giờ ba mươi phút",
+                      "Anh tới sân bay lúc mười bốn giờ ba mươi phút chiều",
+                      "Anh tới sân bay lúc mười bốn giờ rưỡi",
+                      "Anh tới sân bay lúc mười bốn giờ rưỡi chiều"
                     ],
-                    "model": "Em gái của {p} 13 tuổi."
+                    "model": "Anh Phong tới sân bay lúc 14 giờ 30 phút."
                   },
                   {
-                    "question": "A: Ông của Linh bao nhiêu tuổi?\nB: 76",
+                    "question": "A: Bây giờ là mấy giờ?\nB: 18:40",
                     "answers": [
-                      "Ông của Linh 76 tuổi",
-                      "Ông của Linh bảy mươi sáu tuổi"
+                      "Bây giờ là 18 giờ 40 phút",
+                      "Bây giờ là 18 giờ 40 phút tối",
+                      "Bây giờ là 18 giờ 40",
+                      "Bây giờ là 18 giờ 40 tối",
+                      "Bây giờ là 6 giờ 40 phút",
+                      "Bây giờ là 6 giờ 40 phút tối",
+                      "Bây giờ là 6 giờ 40",
+                      "Bây giờ là 6 giờ 40 tối",
+                      "Bây giờ là sáu giờ bốn mươi phút",
+                      "Bây giờ là sáu giờ bốn mươi phút tối",
+                      "Bây giờ là mười tám giờ bốn mươi phút",
+                      "Bây giờ là mười tám giờ bốn mươi phút tối"
                     ],
-                    "model": "Ông của Linh 76 tuổi."
+                    "model": "Bây giờ là 18 giờ 40 phút."
                   },
                   {
-                    "question": "A: Chồng của cô Hà bao nhiêu tuổi?\nB: 68",
+                    "question": "A: Bạn thường tắm lúc mấy giờ?\nB: 20:00",
                     "answers": [
-                      "Chồng của cô Hà 68 tuổi",
-                      "Chồng của cô Hà sáu mươi tám tuổi"
+                      "Mình tắm lúc 20 giờ",
+                      "Mình thường tắm lúc 20 giờ",
+                      "Mình tắm lúc 20 giờ tối",
+                      "Mình thường tắm lúc 20 giờ tối",
+                      "Mình tắm lúc 8 giờ",
+                      "Mình thường tắm lúc 8 giờ",
+                      "Mình tắm lúc 8 giờ tối",
+                      "Mình thường tắm lúc 8 giờ tối",
+                      "Mình tắm lúc tám giờ",
+                      "Mình thường tắm lúc tám giờ",
+                      "Mình tắm lúc tám giờ tối",
+                      "Mình thường tắm lúc tám giờ tối",
+                      "Mình tắm lúc hai mươi giờ",
+                      "Mình thường tắm lúc hai mươi giờ",
+                      "Mình tắm lúc hai mươi giờ tối",
+                      "Mình thường tắm lúc hai mươi giờ tối",
+                      "Tôi tắm lúc 20 giờ",
+                      "Tôi thường tắm lúc 20 giờ",
+                      "Tôi tắm lúc 20 giờ tối",
+                      "Tôi thường tắm lúc 20 giờ tối",
+                      "Tôi tắm lúc 8 giờ",
+                      "Tôi thường tắm lúc 8 giờ",
+                      "Tôi tắm lúc 8 giờ tối",
+                      "Tôi thường tắm lúc 8 giờ tối",
+                      "Tôi tắm lúc tám giờ",
+                      "Tôi thường tắm lúc tám giờ",
+                      "Tôi tắm lúc tám giờ tối",
+                      "Tôi thường tắm lúc tám giờ tối",
+                      "Tôi tắm lúc hai mươi giờ",
+                      "Tôi thường tắm lúc hai mươi giờ",
+                      "Tôi tắm lúc hai mươi giờ tối",
+                      "Tôi thường tắm lúc hai mươi giờ tối",
+                      "Em tắm lúc 20 giờ",
+                      "Em thường tắm lúc 20 giờ",
+                      "Em tắm lúc 20 giờ tối",
+                      "Em thường tắm lúc 20 giờ tối",
+                      "Em tắm lúc 8 giờ",
+                      "Em thường tắm lúc 8 giờ",
+                      "Em tắm lúc 8 giờ tối",
+                      "Em thường tắm lúc 8 giờ tối",
+                      "Em tắm lúc tám giờ",
+                      "Em thường tắm lúc tám giờ",
+                      "Em tắm lúc tám giờ tối",
+                      "Em thường tắm lúc tám giờ tối",
+                      "Em tắm lúc hai mươi giờ",
+                      "Em thường tắm lúc hai mươi giờ",
+                      "Em tắm lúc hai mươi giờ tối",
+                      "Em thường tắm lúc hai mươi giờ tối",
+                      "Anh tắm lúc 20 giờ",
+                      "Anh thường tắm lúc 20 giờ",
+                      "Anh tắm lúc 20 giờ tối",
+                      "Anh thường tắm lúc 20 giờ tối",
+                      "Anh tắm lúc 8 giờ",
+                      "Anh thường tắm lúc 8 giờ",
+                      "Anh tắm lúc 8 giờ tối",
+                      "Anh thường tắm lúc 8 giờ tối",
+                      "Anh tắm lúc tám giờ",
+                      "Anh thường tắm lúc tám giờ",
+                      "Anh tắm lúc tám giờ tối",
+                      "Anh thường tắm lúc tám giờ tối",
+                      "Anh tắm lúc hai mươi giờ",
+                      "Anh thường tắm lúc hai mươi giờ",
+                      "Anh tắm lúc hai mươi giờ tối",
+                      "Anh thường tắm lúc hai mươi giờ tối",
+                      "Chị tắm lúc 20 giờ",
+                      "Chị thường tắm lúc 20 giờ",
+                      "Chị tắm lúc 20 giờ tối",
+                      "Chị thường tắm lúc 20 giờ tối",
+                      "Chị tắm lúc 8 giờ",
+                      "Chị thường tắm lúc 8 giờ",
+                      "Chị tắm lúc 8 giờ tối",
+                      "Chị thường tắm lúc 8 giờ tối",
+                      "Chị tắm lúc tám giờ",
+                      "Chị thường tắm lúc tám giờ",
+                      "Chị tắm lúc tám giờ tối",
+                      "Chị thường tắm lúc tám giờ tối",
+                      "Chị tắm lúc hai mươi giờ",
+                      "Chị thường tắm lúc hai mươi giờ",
+                      "Chị tắm lúc hai mươi giờ tối",
+                      "Chị thường tắm lúc hai mươi giờ tối",
+                      "Tớ tắm lúc 20 giờ",
+                      "Tớ thường tắm lúc 20 giờ",
+                      "Tớ tắm lúc 20 giờ tối",
+                      "Tớ thường tắm lúc 20 giờ tối",
+                      "Tớ tắm lúc 8 giờ",
+                      "Tớ thường tắm lúc 8 giờ",
+                      "Tớ tắm lúc 8 giờ tối",
+                      "Tớ thường tắm lúc 8 giờ tối",
+                      "Tớ tắm lúc tám giờ",
+                      "Tớ thường tắm lúc tám giờ",
+                      "Tớ tắm lúc tám giờ tối",
+                      "Tớ thường tắm lúc tám giờ tối",
+                      "Tớ tắm lúc hai mươi giờ",
+                      "Tớ thường tắm lúc hai mươi giờ",
+                      "Tớ tắm lúc hai mươi giờ tối",
+                      "Tớ thường tắm lúc hai mươi giờ tối"
                     ],
-                    "model": "Chồng của cô Hà 68 tuổi."
+                    "model": "Mình thường tắm lúc 20 giờ."
                   }
                 ]
               }
@@ -2157,31 +2200,43 @@
         "titleEn": "Speaking",
         "subtopics": [
           {
-            "id": "gia-dinh",
-            "label": "Gia đình",
+            "id": "gio",
+            "label": "Giờ",
             "exercises": [
               {
                 "type": "openAnswer",
-                "num": 13,
-                "instructionVi": "Trả lời câu hỏi.",
-                "instructionEn": "Answer the questions.",
+                "instructionVi": "Trả lời câu hỏi sau.",
+                "instructionEn": "Answer the following questions.",
                 "items": [
                   {
-                    "question": "Bạn bao nhiêu tuổi?"
+                    "question": "Sáng nay bạn thức dậy lúc mấy giờ?"
                   },
                   {
-                    "question": "Mẹ bạn bao nhiêu tuổi?"
+                    "question": "Bạn ăn sáng lúc mấy giờ?"
                   },
                   {
-                    "question": "Bố bạn bao nhiêu tuổi?"
+                    "question": "Bạn thường đi làm / đi học lúc mấy giờ?"
                   },
                   {
-                    "question": "Bạn có anh, chị hay em không?"
+                    "question": "Bạn ăn trưa lúc mấy giờ?"
                   },
                   {
-                    "question": "Anh, chị hay em của bạn bao nhiêu tuổi?"
+                    "question": "Bạn về nhà lúc mấy giờ?"
+                  },
+                  {
+                    "question": "Bạn thường đi chợ lúc mấy giờ?"
+                  },
+                  {
+                    "question": "Bạn thường tập thể dục lúc mấy giờ?"
+                  },
+                  {
+                    "question": "Bạn thường ăn tối lúc mấy giờ?"
+                  },
+                  {
+                    "question": "Bạn thường đi ngủ lúc mấy giờ?"
                   }
-                ]
+                ],
+                "num": 16
               }
             ]
           }

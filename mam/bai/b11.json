@@ -1,626 +1,742 @@
 {
   "id": "b11",
   "num": 11,
-  "title": "Anh ấy là người Pháp đúng không?",
+  "title": "Khi nào bạn đi Việt Nam?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "removed": "Bai 11 doi sang kieu bai 9/10 (flow + flat sidebar). Bo Phat am, Nghe, Doc, Noi, bai tap sau Ngu phap; noi dung cu luu o _archive.",
-    "todo_audio": "audio/b11/nam: Tong hop = sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_anh, sum_phap, sum_duc, sum_my, sum_tay_ban_nha, sum_uc, sum_thai_lan, sum_trung_quoc, sum_han_quoc, sum_nhat_ban, sum_lao, sum_viet_nam, sum_toi_tu, sum_ca_si, sum_dien_vien, sum_noi_tieng, sum_truoc, sum_dung_roi, sum_minh_la_nguoi_my, sum_adele_la_ca_si_nguoi_anh, sum_minh_di_du_lich_duc_5_thang_truoc, sum_nam_khong_phai_la_nguoi_han, sum_henry_la_nguoi_anh_dung_khong_khong_henry_la_nguoi_uc. Cac trang 'teach' khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_nuoc_*, listen_ex7_*, listen_ex8_* khong con dung. Phan Nghe: audio/b11/nam/listen_01.mp3 den listen_04.mp3 (doc ca cau: Anna la nguoi Anh / Anh ho cua Linh la nguoi Han Quoc / Helen la nguoi My / An la nguoi Trung Quoc)."
+    "todo_audio": "audio/b11/nam: pron_<van/tu>.mp3 (uâ, uê, uy, qu va cac tu trong bang; ten file theo Telex, xem audioKey trong bai.html), listen_ex2_01..04.mp3, ex4_01..05.mp3 - chua thu am. Them (phan Nghe): listen_ex7_01..05.mp3 (chon dap an), listen_ex8_01..05.mp3 (hoan thanh cau) - chua thu am. TODO: dien 'answer' (a/b) cho 5 cau bai 7 (hien de null = khong cham). Phan Tong hop: audio/b11/<voice>/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_tuan_truoc, sum_tuan_nay, sum_tuan_sau, sum_thang_truoc, sum_thang_nay, sum_thang_sau, sum_nam_truoc, sum_nam_nay, sum_nam_sau, sum_dau, sum_cuoi, sum_dau_tuan_nay, sum_cuoi_nam_nay, sum_se, sum_khi_nao, sum_ve_que, sum_di_cong_tac, sum_tieng_viet, sum_dong_nghiep, sum_an_tet, sum_di_kham_benh, sum_nghi_lam, sum_tuan_truoc_minh_ve_nha, sum_nam_sau_minh_se_hoc_tieng_viet, sum_dau_tuan_nay_minh_an_voi_dong_nghiep, sum_khi_nao_ban_ve_que_cuoi_nam_nay_minh_se_ve_que."
   },
   "flow": true,
   "flat": true,
   "sections": [
     {
-      "id": "ten-nuoc",
-      "titleVi": "Tên nước",
-      "titleEn": "Country",
+      "id": "truoc-sau",
+      "titleVi": "Trước - Sau",
+      "titleEn": "Before - After",
       "subtopics": [
         {
-          "id": "ten-nuoc",
-          "label": "Tên nước",
+          "id": "truoc-sau",
+          "label": "Trước - Sau",
           "hideLabel": true,
           "exercises": [
             {
               "type": "teach",
               "noNum": true,
-              "terms": [
-                {
-                  "vi": "Anh",
-                  "en": "England",
-                  "tone": "pink"
+              "diagram": {
+                "kind": "timeline",
+                "title": {
+                  "vi": "Tuần",
+                  "en": "Week"
                 },
-                {
-                  "vi": "Pháp",
-                  "en": "France",
-                  "tone": "blue"
+                "cols": [
+                  {
+                    "vi": "tuần trước",
+                    "en": "last week",
+                    "tone": "pink"
+                  },
+                  {
+                    "vi": "tuần này",
+                    "en": "this week",
+                    "tone": "lav"
+                  },
+                  {
+                    "vi": "tuần sau",
+                    "en": "next week",
+                    "tone": "blue"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Last week, I went home.",
+              "vi": "{{Tuần trước::pink}} mình về nhà."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This week, I don't go to work.",
+              "vi": "{{Tuần này::lav}} mình {{không::blue}} đi làm."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "term": {
+                "vi": "sẽ",
+                "en": "modal verb for future tense",
+                "tone": "lav"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Next week, I will go traveling.",
+              "vi": "{{Tuần sau::blue}} mình {{sẽ::lav}} đi du lịch."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "timeline",
+                "title": {
+                  "vi": "Tháng",
+                  "en": "Month"
                 },
-                {
-                  "vi": "Đức",
-                  "en": "Germany",
-                  "tone": "lav"
+                "cols": [
+                  {
+                    "vi": "tháng trước",
+                    "en": "last month",
+                    "tone": "pink"
+                  },
+                  {
+                    "vi": "tháng này",
+                    "en": "this month",
+                    "tone": "lav"
+                  },
+                  {
+                    "vi": "tháng sau",
+                    "en": "next month",
+                    "tone": "blue"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Last month, I went to the hospital.",
+              "vi": "{{Tháng trước::pink}} mình tới bệnh viện."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "term": {
+                "vi": "Về quê",
+                "en": "Go back to the hometown",
+                "tone": "lav"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This month, I go back to the hometown.",
+              "vi": "{{Tháng này::lav}} mình về quê."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Next month, I will stay at home.",
+              "vi": "{{Tháng sau::blue}} mình {{sẽ::lav}} ở nhà."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "timeline",
+                "title": {
+                  "vi": "Năm",
+                  "en": "Year"
                 },
-                {
-                  "vi": "Mỹ",
-                  "en": "America",
-                  "tone": "green"
-                }
-              ]
+                "cols": [
+                  {
+                    "vi": "năm trước",
+                    "en": "last year",
+                    "tone": "pink"
+                  },
+                  {
+                    "vi": "năm nay",
+                    "en": "this year",
+                    "tone": "lav"
+                  },
+                  {
+                    "vi": "năm sau",
+                    "en": "next year",
+                    "tone": "blue"
+                  }
+                ],
+                "note": "With “năm” (year), we say {{năm nay::lav}} instead of “năm này”."
+              }
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I like America.",
-              "vi": "Mình thích {{Mỹ::green}}."
+              "term": {
+                "vi": "Đi công tác",
+                "en": "Go on a business trip",
+                "tone": "lav"
+              }
             },
             {
               "type": "teach",
               "noNum": true,
-              "terms": [
-                {
-                  "vi": "tới từ",
-                  "en": "Come from",
-                  "tone": "lav"
-                }
-              ]
+              "en": "Last year, I went on a business trip.",
+              "vi": "{{Năm trước::pink}} mình đi công tác."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I come from France.",
-              "vi": "Mình {{tới từ::lav}} {{Pháp::blue}}."
+              "en": "This year, I don't go traveling.",
+              "vi": "{{Năm nay::lav}} mình {{không::blue}} đi du lịch."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "My younger cousin doesn't come from England.",
-              "vi": "Em họ của mình {{không::blue}} {{tới từ::lav}} {{Anh::pink}}."
+              "term": {
+                "vi": "Tiếng Việt",
+                "en": "Vietnamese language",
+                "tone": "lav"
+              }
             },
             {
               "type": "teach",
               "noNum": true,
-              "terms": [
-                {
-                  "vi": "Tây Ban Nha",
-                  "en": "Spain",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Úc",
-                  "en": "Australia",
-                  "tone": "blue"
-                },
-                {
-                  "vi": "Thái Lan",
-                  "en": "Thailand",
-                  "tone": "lav"
-                },
-                {
-                  "vi": "Trung Quốc",
-                  "en": "China",
-                  "tone": "green"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Last week, I went to China.",
-              "vi": "Tuần trước mình đi {{Trung Quốc::green}}. / Tuần trước mình tới {{Trung Quốc::green}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "The beginning of this year, I went to Australia.",
-              "vi": "Đầu năm nay mình đi {{Úc::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My friend comes from Spain",
-              "vi": "Bạn của mình {{tới từ::lav}} {{Tây Ban Nha::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "The end of next year, I will go traveling to Thailand",
-              "vi": "Cuối năm sau, mình sẽ đi du lịch {{Thái Lan::lav}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "Hàn Quốc",
-                  "en": "Korea",
-                  "tone": "pink"
-                },
-                {
-                  "vi": "Nhật Bản",
-                  "en": "Japan",
-                  "tone": "blue"
-                },
-                {
-                  "vi": "Lào",
-                  "en": "Laos",
-                  "tone": "lav"
-                },
-                {
-                  "vi": "Việt Nam",
-                  "en": "Vietnam",
-                  "tone": "green"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I don't come from Korea. I come from Vietnam.",
-              "vi": "Mình {{không::blue}} {{tới từ::lav}} {{Hàn Quốc::pink}}. Mình {{tới từ::lav}} {{Việt Nam::green}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "The beginning of last week, my older brother went to Japan.",
-              "vi": "Đầu tuần trước, anh của mình đi {{Nhật Bản::blue}}."
+              "en": "Next year, I will study Vietnamese.",
+              "vi": "{{Năm sau::blue}} mình {{sẽ::lav}} học tiếng Việt."
             }
           ]
         }
       ]
     },
     {
-      "id": "truoc",
-      "titleVi": "... trước",
-      "titleEn": "... ago",
-      "enOnly": true,
+      "id": "dau-cuoi",
+      "titleVi": "Đầu - Cuối",
+      "titleEn": "Beginning - End",
       "subtopics": [
         {
-          "id": "truoc",
-          "label": "... trước",
+          "id": "dau-cuoi",
+          "label": "Đầu - Cuối",
           "hideLabel": true,
           "exercises": [
             {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "CÁCH ĐÂY BAO LÂU · A PERIOD OF TIME AGO",
-              "blocks": [
-                {
-                  "type": "structure",
-                  "vi": "[X] + [Time unit] + {{trước::pink}}",
-                  "en": "[X] + [Time unit] + {{trước::pink}} = a period of time ago"
-                }
-              ]
-            },
-            {
               "type": "teach",
               "noNum": true,
-              "en": "2 days ago",
-              "vi": "2 ngày {{trước::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "40 minutes ago",
-              "vi": "40 phút {{trước::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My aunt and uncle went to Laos 3 years ago.",
-              "vi": "Cô và chú của mình đi Lào 3 năm {{trước::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I went traveling to Germany 5 months ago.",
-              "vi": "Mình đi du lịch Đức 5 tháng {{trước::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I went to the hospital a week ago.",
-              "vi": "Mình đi bệnh viện một tuần {{trước::pink}}."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "quoc-tich",
-      "titleVi": "Quốc tịch",
-      "titleEn": "Nationality",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "quoc-tich",
-          "label": "Quốc tịch",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "",
-              "blocks": [
-                {
-                  "type": "structure",
-                  "vi": "{{Người::pink}} + {{[Country name]::blue}}"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I am American",
-              "vi": "Mình là {{người::pink}} {{Mỹ::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "My aunt's husband is a Chinese person",
-              "vi": "Chồng của cô của mình là {{người::pink}} {{Trung Quốc::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "ca sĩ",
-                  "en": "Singer",
-                  "tone": "pink"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Adele is an English singer",
-              "vi": "Adele là {{ca sĩ::pink}} {{người::lav}} {{Anh::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "She is a French singer",
-              "vi": "Cô ấy là {{ca sĩ::pink}} {{người::lav}} {{Pháp::blue}}. / Chị ấy là {{ca sĩ::pink}} {{người::lav}} {{Pháp::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "diễn viên",
-                  "en": "Actor / Actress",
-                  "tone": "pink"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "He is a Japanese actor.",
-              "vi": "Anh ấy là {{diễn viên::pink}} {{người::lav}} {{Nhật Bản::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "nổi tiếng",
-                  "en": "Famous",
-                  "tone": "pink"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "She is famous",
-              "vi": "Cô ấy {{nổi tiếng::pink}}. / Chị ấy {{nổi tiếng::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Lan Ngọc is a famous Vietnamese actress.",
-              "vi": "Lan Ngọc là diễn viên {{người::lav}} {{Việt Nam::blue}} {{nổi tiếng::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "This is a famous Australian actor",
-              "vi": "Đây là diễn viên {{người::lav}} {{Úc::blue}} {{nổi tiếng::pink}}."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "khong-phai-la",
-      "titleVi": "Không phải là",
-      "titleEn": "Not to be",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "khong-phai-la",
-          "label": "Không phải là",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "PHỦ ĐỊNH DANH TÍNH – NEGATING IDENTITY",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "“Không phải là” được dùng để phủ định danh tính, nghề nghiệp, quốc tịch hoặc đặc điểm nhận dạng của một người hay một sự vật. Cấu trúc này thường được sử dụng khi muốn nói ai đó hoặc cái gì đó không phải là người hoặc vật được nhắc đến.",
-                  "en": "“{{Không phải là::pink}}” is used to deny the identity, occupation, nationality, or classification of a person or thing. It is commonly used to say that someone or something is not the person or thing being referred to."
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "Đầu – Cuối",
+                  "en": "Beginning – End"
                 },
-                {
-                  "type": "heading",
-                  "vi": "Cấu trúc",
-                  "en": "Structure",
-                  "tone": "purple"
-                },
-                {
-                  "type": "structure",
-                  "vi": "S + {{không phải là::pink}} + [danh từ].",
-                  "en": "Subject + {{không phải là::pink}} + [noun]."
-                },
-                {
-                  "type": "heading",
-                  "vi": "Ví dụ",
-                  "en": "Examples",
-                  "tone": "purple"
-                },
-                {
-                  "type": "examplePairs",
-                  "tone": "blue",
-                  "pairs": [
-                    [
-                      {
-                        "label": "Khẳng định – Positive sentence",
-                        "vi": "Mình {{là::green}} giáo viên.",
-                        "en": "I am a teacher."
-                      },
-                      {
-                        "label": "Phủ định – Negative sentence",
-                        "vi": "Mình {{không phải là::pink}} giáo viên.",
-                        "en": "I am not a teacher."
-                      }
-                    ],
-                    [
-                      {
-                        "label": "Khẳng định – Positive sentence",
-                        "vi": "Chị ấy {{là::green}} người Hàn Quốc.",
-                        "en": "She is a Korean."
-                      },
-                      {
-                        "label": "Phủ định – Negative sentence",
-                        "vi": "Chị ấy {{không phải là::pink}} người Hàn Quốc.",
-                        "en": "She is not a Korean."
-                      }
-                    ],
-                    [
-                      {
-                        "label": "Khẳng định – Positive sentence",
-                        "vi": "Đây {{là::green}} sách của Mai.",
-                        "en": "This is Mai's book."
-                      },
-                      {
-                        "label": "Phủ định – Negative sentence",
-                        "vi": "Đây {{không phải là::pink}} sách của Mai.",
-                        "en": "This is not Mai's book."
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "vi": "Phân biệt KHÔNG và KHÔNG PHẢI",
-                  "en": "Difference between KHÔNG and KHÔNG PHẢI",
-                  "tone": "purple"
-                },
-                {
-                  "type": "table",
-                  "columns": [
-                    "KHÔNG",
-                    "KHÔNG PHẢI"
+                "rows": [
+                  [
+                    {
+                      "vi": "đầu",
+                      "en": "the beginning of",
+                      "tone": "pink"
+                    },
+                    {
+                      "vi": "cuối",
+                      "en": "the end of",
+                      "tone": "blue"
+                    }
                   ],
-                  "rows": [
-                    [
-                      "Dùng để phủ định một hành động, trạng thái, tính chất hoặc đặc điểm.\nUsed to negate an action, state, quality, or characteristic.",
-                      "Dùng để phủ định hoặc đính chính danh tính, nghề nghiệp, sự vật hoặc thông tin được xác định bằng danh từ.\nUsed to deny or correct an identity, profession, object, or information expressed by a noun."
-                    ],
-                    [
-                      "Ví dụ: Mình không thích cá.\nI don't like fish.",
-                      "Ví dụ: Mình không phải là giáo viên.\nI'm not a teacher."
-                    ],
-                    [
-                      "Ví dụ: Chị Hương không thường dậy sớm.\nHương doesn't usually wake up early.",
-                      "Ví dụ: Chị ấy không phải là người Nhật.\nShe's not Japanese."
-                    ],
-                    [
-                      "Ví dụ: Hải không mệt.\nHải isn't tired.",
-                      "Ví dụ: Hôm nay không phải là Chủ Nhật.\nToday isn't Sunday."
-                    ]
+                  [
+                    {
+                      "vi": "tuần",
+                      "en": "week",
+                      "tone": "lav"
+                    },
+                    {
+                      "vi": "tháng",
+                      "en": "month",
+                      "tone": "lav"
+                    },
+                    {
+                      "vi": "năm",
+                      "en": "year",
+                      "tone": "lav"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "trước",
+                      "en": "last",
+                      "tone": "green"
+                    },
+                    {
+                      "vi": "này / nay",
+                      "en": "this",
+                      "tone": "green"
+                    },
+                    {
+                      "vi": "sau",
+                      "en": "next",
+                      "tone": "green"
+                    }
                   ]
+                ],
+                "note": "With “năm” (year), we say năm nay instead of “năm này”."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "term": {
+                "vi": "Đầu",
+                "en": "The beginning of",
+                "tone": "pink"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The beginning of this week",
+              "vi": "{{Đầu::pink}} tuần này"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "term": {
+                "vi": "Đồng nghiệp",
+                "en": "Colleagues",
+                "tone": "lav"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The beginning of this week, I ate with the colleagues.",
+              "vi": "{{Đầu::pink}} tuần này, mình ăn với đồng nghiệp."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "term": {
+                "vi": "Ăn Tết",
+                "en": "Celebrate Tet holiday",
+                "tone": "lav"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The beginning of next year",
+              "vi": "{{Đầu::pink}} năm sau"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The beginning of next year, I will celebrate Tet holiday with my family.",
+              "vi": "{{Đầu::pink}} năm sau, mình {{sẽ::lav}} ăn Tết với gia đình."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The beginning of last month",
+              "vi": "{{Đầu::pink}} tháng trước"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The beginning of last month, I went on a business trip.",
+              "vi": "{{Đầu::pink}} tháng trước, mình đi công tác."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "term": {
+                "vi": "Cuối",
+                "en": "The end of",
+                "tone": "blue"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The end of last week",
+              "vi": "{{Cuối::blue}} tuần trước"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The end of last week, I had dinner with friends.",
+              "vi": "{{Cuối::blue}} tuần trước, mình ăn tối với bạn."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The end of this year",
+              "vi": "{{Cuối::blue}} năm nay"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The end of this year, I will go back to the hometown.",
+              "vi": "{{Cuối::blue}} năm nay, mình {{sẽ::lav}} về quê."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The end of next month",
+              "vi": "{{Cuối::blue}} tháng sau"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "The end of next month, I will celebrate Tet at home.",
+              "vi": "{{Cuối::blue}} tháng sau, mình {{sẽ::lav}} ăn Tết ở nhà."
+            },
+            {
+              "type": "matchDrag",
+              "num": 5,
+              "instructionVi": "Nối cụm từ với nghĩa phù hợp.",
+              "instructionEn": "Match each Vietnamese time expression with its English meaning.",
+              "questions": [
+                {
+                  "q": "Tuần này",
+                  "answer": "f"
+                },
+                {
+                  "q": "Tuần sau",
+                  "answer": "h"
+                },
+                {
+                  "q": "Năm sau",
+                  "answer": "d"
+                },
+                {
+                  "q": "Tháng này",
+                  "answer": "c"
+                },
+                {
+                  "q": "Cuối tuần này",
+                  "answer": "g"
+                },
+                {
+                  "q": "Đầu tuần sau",
+                  "answer": "j"
+                },
+                {
+                  "q": "Đầu tháng sau",
+                  "answer": "e"
+                },
+                {
+                  "q": "Cuối tháng này",
+                  "answer": "i"
+                },
+                {
+                  "q": "Đầu năm sau",
+                  "answer": "b"
+                },
+                {
+                  "q": "Cuối năm sau",
+                  "answer": "a"
+                },
+                {
+                  "q": "Cuối tuần sau",
+                  "answer": "k"
+                },
+                {
+                  "q": "Đầu tháng này",
+                  "answer": "l"
+                },
+                {
+                  "q": "Cuối năm nay",
+                  "answer": "m"
                 }
               ],
-              "explain": true
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Nam is not Korean.",
-              "vi": "Nam {{không phải là::pink}} người Hàn."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "He doesn't come from Spain",
-              "vi": "Anh ấy {{không::pink}} tới từ Tây Ban Nha."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Phương is not an actress.",
-              "vi": "Phương {{không phải là::pink}} diễn viên."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Trấn Thành is not a singer",
-              "vi": "Trấn Thành {{không phải là::pink}} ca sĩ."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "This year I won't go to Laos",
-              "vi": "Năm nay mình sẽ {{không::pink}} đi Lào."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "She is not a French actor.",
-              "vi": "Cô ấy {{không phải là::pink}} diễn viên người Pháp. / Chị ấy {{không phải là::pink}} diễn viên người Pháp."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dung-khong",
-      "titleVi": "Phải không? / Đúng không?",
-      "titleEn": "Asking for confirmation",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "dung-khong",
-          "label": "Phải không? / Đúng không?",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "ĐÚNG KHÔNG? / PHẢI KHÔNG? – ASKING FOR CONFIRMATION",
-              "blocks": [
+              "options": [
                 {
-                  "type": "paragraph",
-                  "vi": "“Phải không?” và “Đúng không?” được dùng ở cuối câu để hỏi và xác nhận một thông tin mà người nói đã biết hoặc đang dự đoán. Người nói sử dụng hai cấu trúc này khi muốn biết thông tin mình nói có chính xác hay không.",
-                  "en": "“{{Phải không::pink}}?” and “{{Đúng không::pink}}?” are placed at the end of a sentence to ask for confirmation of information that the speaker already knows or assumes to be true. They are used when the speaker wants to check whether the information is correct."
+                  "key": "a",
+                  "text": "The end of next year"
                 },
                 {
-                  "type": "heading",
-                  "vi": "Cấu trúc",
-                  "en": "Structure",
-                  "tone": "purple"
+                  "key": "b",
+                  "text": "The beginning of next year"
                 },
                 {
-                  "type": "structure",
-                  "vi": "Câu trần thuật + {{phải không::pink}}/{{đúng không::pink}}?",
-                  "en": "Statement + {{phải không::pink}}/{{đúng không::pink}}?"
+                  "key": "c",
+                  "text": "This month"
                 },
                 {
-                  "type": "examples",
-                  "items": [
+                  "key": "d",
+                  "text": "Next year"
+                },
+                {
+                  "key": "e",
+                  "text": "The beginning of next month"
+                },
+                {
+                  "key": "f",
+                  "text": "This week"
+                },
+                {
+                  "key": "g",
+                  "text": "The end of this week"
+                },
+                {
+                  "key": "h",
+                  "text": "Next week"
+                },
+                {
+                  "key": "i",
+                  "text": "The end of this month"
+                },
+                {
+                  "key": "j",
+                  "text": "The beginning of next week"
+                },
+                {
+                  "key": "k",
+                  "text": "The end of next week"
+                },
+                {
+                  "key": "l",
+                  "text": "The beginning of this month"
+                },
+                {
+                  "key": "m",
+                  "text": "The end of this year"
+                }
+              ],
+              "noNum": true
+            },
+            {
+              "type": "chooseWord",
+              "num": 6,
+              "instructionVi": "Hoàn thành câu theo thông tin cho sẵn.",
+              "instructionEn": "Complete each sentence using the information provided.",
+              "items": [
+                {
+                  "template": "Bây giờ là tháng 6. Tháng {0} là tháng 7.",
+                  "blanks": [
                     {
-                      "vi": "Bạn là sinh viên {{phải không::pink}}?",
-                      "en": "You are a student, right?"
-                    },
+                      "options": [
+                        "trước",
+                        "này",
+                        "sau"
+                      ],
+                      "answer": "sau"
+                    }
+                  ],
+                  "example": true
+                },
+                {
+                  "template": "Bây giờ là tháng 3. Tháng {0} là tháng 2.",
+                  "blanks": [
                     {
-                      "vi": "Anh ấy là người Việt Nam, {{đúng không::pink}}?",
-                      "en": "He is Vietnamese, right?"
-                    },
-                    {
-                      "vi": "Bạn thích cà phê {{phải không::pink}}?",
-                      "en": "You like coffee, right?"
-                    },
-                    {
-                      "vi": "Hôm nay là thứ Hai {{đúng không::pink}}?",
-                      "en": "Today is Monday, right?"
+                      "options": [
+                        "trước",
+                        "này",
+                        "sau"
+                      ],
+                      "answer": "trước"
                     }
                   ]
                 },
                 {
-                  "type": "heading",
-                  "vi": "Cách dùng",
-                  "en": "Usage",
-                  "tone": "purple"
+                  "template": "Tháng {0} là tháng 10. Tháng sau là tháng 11.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "trước",
+                        "này",
+                        "sau"
+                      ],
+                      "answer": "này"
+                    }
+                  ]
                 },
                 {
-                  "type": "paragraph",
-                  "vi": "Khi trả lời câu hỏi với “Phải không?” hoặc “Đúng không?”, chúng ta có thể trả lời bằng cách xác nhận hoặc phủ nhận thông tin.",
-                  "en": "When answering questions with “{{Phải không::pink}}?” or “{{Đúng không::pink}}?”, we can either confirm or deny the information."
+                  "template": "{0} tuần là thứ Hai. {1} tuần là thứ Bảy và Chủ Nhật.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "Đầu",
+                        "Cuối"
+                      ],
+                      "answer": "Đầu"
+                    },
+                    {
+                      "options": [
+                        "Đầu",
+                        "Cuối"
+                      ],
+                      "answer": "Cuối"
+                    }
+                  ]
+                },
+                {
+                  "template": "Năm nay là năm 2026. Năm {0} là năm 2025.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "trước",
+                        "nay",
+                        "sau"
+                      ],
+                      "answer": "trước"
+                    }
+                  ]
+                },
+                {
+                  "template": "Năm {0} là năm 2026. Năm sau là năm 2027.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "trước",
+                        "nay",
+                        "sau"
+                      ],
+                      "answer": "nay"
+                    }
+                  ]
+                },
+                {
+                  "template": "Tháng {0} năm là tháng Một.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "đầu",
+                        "cuối"
+                      ],
+                      "answer": "đầu"
+                    }
+                  ]
+                },
+                {
+                  "template": "Tháng {0} năm là tháng Mười Hai.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "đầu",
+                        "cuối"
+                      ],
+                      "answer": "cuối"
+                    }
+                  ]
+                },
+                {
+                  "template": "Hôm nay là thứ Ba ngày 20. Cuối tuần {0} là thứ Bảy ngày 24.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "trước",
+                        "này",
+                        "sau"
+                      ],
+                      "answer": "này"
+                    }
+                  ]
+                },
+                {
+                  "template": "Hôm nay là thứ Hai ngày 15. {0} tuần trước là ngày 8.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "Đầu",
+                        "Cuối"
+                      ],
+                      "answer": "Đầu"
+                    }
+                  ]
+                },
+                {
+                  "template": "Hôm nay là thứ Sáu ngày 1. {0} tuần sau là ngày 9.",
+                  "blanks": [
+                    {
+                      "options": [
+                        "Đầu",
+                        "Cuối"
+                      ],
+                      "answer": "Cuối"
+                    }
+                  ]
                 }
               ],
-              "explain": true
+              "noNum": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khi-nao",
+      "titleVi": "Khi nào...?",
+      "titleEn": "When...?",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "khi-nao",
+          "label": "Khi nào...?",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "KHI NÀO? · WHEN?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "Trong tiếng Việt, “khi nào” nghĩa là “when” và dùng để hỏi về thời gian.",
+                  "en": "In Vietnamese, “{{khi nào::pink}}” means “when” and is used to ask about time."
+                },
+                {
+                  "type": "structure",
+                  "vi": "{{Khi nào::pink}} + [Subject] + [Verb]"
+                }
+              ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Ann is American, right?",
-              "vi": "Ann là người Mỹ {{đúng không::pink}}? / Ann là người Mỹ {{phải không::pink}}?"
+              "en": "When do you study Vietnamese?",
+              "vi": "{{Khi nào::pink}} bạn học tiếng Việt?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "note": {
-                "title": "Confirming information",
-                "tone": "green",
-                "text": "Use “{{Đúng rồi::blue}}” when the information in the question is correct."
-              }
+              "en": "The beginning of last month",
+              "vi": "{{Đầu::pink}} tháng trước"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "That's right. Millie is an American teacher.",
-              "vi": "{{Đúng rồi::blue}}. Millie là giáo viên người Mỹ."
+              "en": "When will you go traveling?",
+              "vi": "{{Khi nào::pink}} bạn đi du lịch?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Yang is Chinese, right?",
-              "vi": "Yang là người Trung Quốc {{đúng không::pink}}? / Yang là người Trung Quốc {{phải không::pink}}?"
+              "en": "The beginning of next year",
+              "vi": "{{Đầu::pink}} năm sau"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "That's right. Yang is a doctor.",
-              "vi": "{{Đúng rồi::blue}}. Yang là bác sĩ."
+              "en": "When do you go back to the hometown?",
+              "vi": "{{Khi nào::pink}} bạn về quê?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "note": {
-                "title": "Denying information",
-                "tone": "pink",
-                "text": "Use “{{Không::blue}}” when the information in the question is incorrect. You can then provide the correct information."
-              }
+              "en": "The end of this week",
+              "vi": "{{Cuối::blue}} tuần này"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Brian is English, right?",
-              "vi": "Brian là người Anh {{đúng không::pink}}? / Brian là người Anh {{phải không::pink}}?"
+              "en": "When does your colleague go back home?",
+              "vi": "{{Khi nào::pink}} đồng nghiệp của bạn về nhà?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "No. Brian is Australian.",
-              "vi": "{{Không::blue}}. Brian là người Úc."
+              "en": "The end of today",
+              "vi": "{{Cuối::blue}} hôm nay"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "He is Thai, right?",
-              "vi": "Anh ấy là người Thái {{đúng không::pink}}? / Anh ấy là người Thái {{phải không::pink}}?"
+              "en": "When will uncle Tân go on a business trip?",
+              "vi": "{{Khi nào::pink}} chú Tân {{sẽ::lav}} đi công tác?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "No. He comes from Laos",
-              "vi": "{{Không::blue}}. Anh ấy tới từ Lào."
+              "en": "The beginning of next week",
+              "vi": "{{Đầu::pink}} tuần sau"
             }
           ]
         }
@@ -637,86 +753,239 @@
           "hideLabel": true,
           "exercises": [
             {
-              "type": "audioFill",
-              "num": 1,
-              "noNum": true,
-              "plainNum": true,
+              "type": "audioChoice",
+              "num": 7,
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "startAt": 0,
-              "instructionVi": "Nghe và hoàn thành các câu sau.",
-              "instructionEn": "Listen and complete the following sentences.",
               "items": [
                 {
-                  "template": "Anna là người {0}.",
-                  "answers": [
-                    [
-                      "Anh"
-                    ]
+                  "audio": "audio/b11/{voice}/listen_ex7_01.mp3",
+                  "text": "Giang đi Mỹ ___.",
+                  "options": [
+                    "cuối năm sau",
+                    "cuối tháng sau"
                   ],
-                  "audio": "audio/b11/{voice}/listen_01.mp3"
+                  "answer": "a"
                 }
-              ]
+              ],
+              "noNum": true,
+              "plainNum": true
             },
             {
-              "type": "audioFill",
-              "num": 1,
-              "noNum": true,
-              "plainNum": true,
+              "type": "audioChoice",
+              "num": 7,
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "startAt": 1,
-              "instructionVi": "Nghe và hoàn thành các câu sau.",
-              "instructionEn": "Listen and complete the following sentences.",
               "items": [
                 {
-                  "template": "Anh họ của Linh là người {0}.",
-                  "answers": [
-                    [
-                      "Hàn Quốc",
-                      "Hàn"
-                    ]
+                  "audio": "audio/b11/{voice}/listen_ex7_02.mp3",
+                  "text": "Chị Luyến về quê ___.",
+                  "options": [
+                    "tháng trước",
+                    "tuần trước"
                   ],
-                  "audio": "audio/b11/{voice}/listen_02.mp3"
+                  "answer": "b"
                 }
-              ]
+              ],
+              "noNum": true,
+              "plainNum": true
             },
             {
-              "type": "audioFill",
-              "num": 1,
-              "noNum": true,
-              "plainNum": true,
+              "type": "audioChoice",
+              "num": 7,
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "startAt": 2,
-              "instructionVi": "Nghe và hoàn thành các câu sau.",
-              "instructionEn": "Listen and complete the following sentences.",
               "items": [
                 {
-                  "template": "Helen là người {0}.",
-                  "answers": [
-                    [
-                      "Mỹ"
-                    ]
+                  "audio": "audio/b11/{voice}/listen_ex7_03.mp3",
+                  "text": "___, ông của Phú đi khám bệnh.",
+                  "options": [
+                    "Cuối năm sau",
+                    "Đầu năm sau"
                   ],
-                  "audio": "audio/b11/{voice}/listen_03.mp3"
+                  "answer": "b"
                 }
-              ]
+              ],
+              "noNum": true,
+              "plainNum": true
             },
             {
-              "type": "audioFill",
-              "num": 1,
-              "noNum": true,
-              "plainNum": true,
+              "type": "audioChoice",
+              "num": 7,
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
               "startAt": 3,
-              "instructionVi": "Nghe và hoàn thành các câu sau.",
-              "instructionEn": "Listen and complete the following sentences.",
               "items": [
                 {
-                  "template": "An là người {0}.",
+                  "audio": "audio/b11/{voice}/listen_ex7_04.mp3",
+                  "text": "Em trai của Uyên đi du lịch ___.",
+                  "options": [
+                    "cuối tuần sau",
+                    "đầu tháng trước"
+                  ],
+                  "answer": "a"
+                }
+              ],
+              "noNum": true,
+              "plainNum": true
+            },
+            {
+              "type": "audioChoice",
+              "num": 7,
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "startAt": 4,
+              "items": [
+                {
+                  "audio": "audio/b11/{voice}/listen_ex7_05.mp3",
+                  "text": "Chú của Vy nghỉ làm ___.",
+                  "options": [
+                    "đầu năm trước",
+                    "cuối tháng trước"
+                  ],
+                  "answer": "b"
+                }
+              ],
+              "noNum": true,
+              "plainNum": true
+            },
+            {
+              "type": "bankSentences",
+              "num": 8,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "words": [
+                "tuần trước",
+                "đầu tuần sau",
+                "cuối tháng này",
+                "tháng sau",
+                "đầu năm sau"
+              ],
+              "startAt": 0,
+              "items": [
+                {
+                  "template": "{0} Mai về nhà.",
                   "answers": [
                     [
-                      "Trung Quốc",
-                      "Trung"
+                      "tháng sau"
                     ]
                   ],
-                  "audio": "audio/b11/{voice}/listen_04.mp3"
+                  "audio": "audio/b11/{voice}/listen_ex8_01.mp3"
                 }
-              ]
+              ],
+              "noNum": true,
+              "plainNum": true
+            },
+            {
+              "type": "bankSentences",
+              "num": 8,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "words": [
+                "tuần trước",
+                "đầu tuần sau",
+                "cuối tháng này",
+                "tháng sau",
+                "đầu năm sau"
+              ],
+              "startAt": 1,
+              "items": [
+                {
+                  "template": "Anh Nam tới bệnh viện {0}.",
+                  "answers": [
+                    [
+                      "tuần trước"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_ex8_02.mp3"
+                }
+              ],
+              "noNum": true,
+              "plainNum": true
+            },
+            {
+              "type": "bankSentences",
+              "num": 8,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "words": [
+                "tuần trước",
+                "đầu tuần sau",
+                "cuối tháng này",
+                "tháng sau",
+                "đầu năm sau"
+              ],
+              "startAt": 2,
+              "items": [
+                {
+                  "template": "{0}, chú Sáu về Việt Nam.",
+                  "answers": [
+                    [
+                      "đầu năm sau"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_ex8_03.mp3"
+                }
+              ],
+              "noNum": true,
+              "plainNum": true
+            },
+            {
+              "type": "bankSentences",
+              "num": 8,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "words": [
+                "tuần trước",
+                "đầu tuần sau",
+                "cuối tháng này",
+                "tháng sau",
+                "đầu năm sau"
+              ],
+              "startAt": 3,
+              "items": [
+                {
+                  "template": "{0}, cô Huyền đi chợ.",
+                  "answers": [
+                    [
+                      "đầu tuần sau"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_ex8_04.mp3"
+                }
+              ],
+              "noNum": true,
+              "plainNum": true
+            },
+            {
+              "type": "bankSentences",
+              "num": 8,
+              "instructionVi": "Nghe và hoàn thành các câu sau.",
+              "instructionEn": "Listen and complete the following sentences.",
+              "words": [
+                "tuần trước",
+                "đầu tuần sau",
+                "cuối tháng này",
+                "tháng sau",
+                "đầu năm sau"
+              ],
+              "startAt": 4,
+              "items": [
+                {
+                  "template": "{0} em gái của Phong đi du lịch.",
+                  "answers": [
+                    [
+                      "cuối tháng này"
+                    ]
+                  ],
+                  "audio": "audio/b11/{voice}/listen_ex8_05.mp3"
+                }
+              ],
+              "noNum": true,
+              "plainNum": true
             }
           ]
         }
@@ -730,96 +999,114 @@
         {
           "id": "tong-hop",
           "label": "Từ vựng & ngữ pháp",
-          "hideLabel": true,
           "exercises": [
             {
               "type": "summary",
               "noNum": true,
-              "title": "Anh ấy là người Pháp đúng không?",
+              "title": "Khi nào bạn đi Việt Nam?",
               "titleEm": "tổng hợp",
-              "desc": "Name countries and nationalities, say how long ago something happened, deny an identity, and check information.",
+              "desc": "Talk about last, this and next week, month and year, say the beginning or the end of a period, and ask “when”.",
               "audio": "audio/b11/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
                   "kind": "table",
                   "rows": [
                     {
-                      "group": "Tên nước · Countries"
+                      "group": "Thời gian · Time"
                     },
                     {
-                      "vi": "Anh",
-                      "en": "England"
+                      "vi": "tuần trước",
+                      "en": "last week"
                     },
                     {
-                      "vi": "Pháp",
-                      "en": "France"
+                      "vi": "tuần này",
+                      "en": "this week"
                     },
                     {
-                      "vi": "Đức",
-                      "en": "Germany"
+                      "vi": "tuần sau",
+                      "en": "next week"
                     },
                     {
-                      "vi": "Mỹ",
-                      "en": "America"
+                      "vi": "tháng trước",
+                      "en": "last month"
                     },
                     {
-                      "vi": "Tây Ban Nha",
-                      "en": "Spain"
+                      "vi": "tháng này",
+                      "en": "this month"
                     },
                     {
-                      "vi": "Úc",
-                      "en": "Australia"
+                      "vi": "tháng sau",
+                      "en": "next month"
                     },
                     {
-                      "vi": "Thái Lan",
-                      "en": "Thailand"
+                      "vi": "năm trước",
+                      "en": "last year"
                     },
                     {
-                      "vi": "Trung Quốc",
-                      "en": "China"
+                      "vi": "năm nay",
+                      "en": "this year"
                     },
                     {
-                      "vi": "Hàn Quốc",
-                      "en": "Korea"
+                      "vi": "năm sau",
+                      "en": "next year"
                     },
                     {
-                      "vi": "Nhật Bản",
-                      "en": "Japan"
+                      "group": "Đầu – Cuối · Beginning – End"
                     },
                     {
-                      "vi": "Lào",
-                      "en": "Laos"
+                      "vi": "đầu",
+                      "en": "the beginning of"
                     },
                     {
-                      "vi": "Việt Nam",
-                      "en": "Vietnam"
+                      "vi": "cuối",
+                      "en": "the end of"
+                    },
+                    {
+                      "vi": "đầu tuần này",
+                      "en": "the beginning of this week"
+                    },
+                    {
+                      "vi": "cuối năm nay",
+                      "en": "the end of this year"
                     },
                     {
                       "group": "Từ mới · New words"
                     },
                     {
-                      "vi": "tới từ",
-                      "en": "come from"
+                      "vi": "sẽ",
+                      "en": "will (modal verb for future tense)"
                     },
                     {
-                      "vi": "ca sĩ",
-                      "en": "singer"
+                      "vi": "khi nào",
+                      "en": "when"
                     },
                     {
-                      "vi": "diễn viên",
-                      "en": "actor / actress"
+                      "vi": "về quê",
+                      "en": "go back to the hometown"
                     },
                     {
-                      "vi": "nổi tiếng",
-                      "en": "famous"
+                      "vi": "đi công tác",
+                      "en": "go on a business trip"
                     },
                     {
-                      "vi": "trước",
-                      "en": "ago"
+                      "vi": "tiếng Việt",
+                      "en": "Vietnamese language"
                     },
                     {
-                      "vi": "đúng rồi",
-                      "en": "That's right"
+                      "vi": "đồng nghiệp",
+                      "en": "colleagues"
+                    },
+                    {
+                      "vi": "ăn Tết",
+                      "en": "celebrate Tet holiday"
+                    },
+                    {
+                      "vi": "đi khám bệnh",
+                      "en": "go to see a doctor"
+                    },
+                    {
+                      "vi": "nghỉ làm",
+                      "en": "take time off work"
                     }
                   ]
                 },
@@ -828,28 +1115,28 @@
                   "label": "Ngữ pháp · Grammar",
                   "rows": [
                     {
-                      "vi": "{{Người::pink}} + [Country name]",
-                      "en": "Nationality. “I am American.”",
+                      "vi": "[Time] + [Subject] + [Verb]",
+                      "en": "Put the time first, then the sentence. “Last week, I went home.”",
                       "play": false
                     },
                     {
-                      "vi": "[X] + [Time unit] + {{trước::pink}}",
-                      "en": "A period of time ago. “2 days ago.”",
+                      "vi": "[Time] + [Subject] + {{không::blue}} + [Verb]",
+                      "en": "Negative: add không before the verb. “This week, I don't go to work.”",
                       "play": false
                     },
                     {
-                      "vi": "S + {{không phải là::pink}} + [noun]",
-                      "en": "Deny an identity, occupation, or nationality. “Nam is not Korean.”",
+                      "vi": "[Time] + [Subject] + {{sẽ::lav}} + [Verb]",
+                      "en": "Future: add sẽ before the verb. “Next week, I will go traveling.”",
                       "play": false
                     },
                     {
-                      "vi": "Statement + {{đúng không::pink}} / {{phải không::pink}}?",
-                      "en": "Ask for confirmation. “Ann is American, right?”",
+                      "vi": "{{Đầu::pink}} / {{Cuối::blue}} + tuần / tháng / năm + trước / này / sau",
+                      "en": "The beginning / the end of a week, a month or a year.",
                       "play": false
                     },
                     {
-                      "vi": "{{đúng rồi::blue}}. / {{Không::blue}}.",
-                      "en": "Confirm or deny the answer. “That's right.” / “No.”",
+                      "vi": "{{Khi nào::pink}} + [Subject] + [Verb]?",
+                      "en": "Ask “when”: khi nào goes at the start of the question.",
                       "play": false
                     }
                   ],
@@ -860,36 +1147,33 @@
                   "label": "Ví dụ · Examples",
                   "items": [
                     {
-                      "vi": "Mình là người Mỹ.",
-                      "en": "I am American."
+                      "vi": "Tuần trước mình về nhà.",
+                      "en": "Last week, I went home."
                     },
                     {
-                      "vi": "Adele là ca sĩ người Anh.",
-                      "en": "Adele is an English singer."
+                      "vi": "Năm sau mình sẽ học tiếng Việt.",
+                      "en": "Next year, I will study Vietnamese."
                     },
                     {
-                      "vi": "Mình đi du lịch Đức 5 tháng trước.",
-                      "en": "I went traveling to Germany 5 months ago."
+                      "vi": "Đầu tuần này, mình ăn với đồng nghiệp.",
+                      "en": "The beginning of this week, I ate with the colleagues."
                     },
                     {
-                      "vi": "Nam không phải là người Hàn.",
-                      "en": "Nam is not Korean."
-                    },
-                    {
-                      "vi": "Henry là người Anh đúng không? — Không. Henry là người Úc.",
-                      "en": "Henry is English, right? — No. Henry is Australian."
+                      "vi": "Khi nào bạn về quê? — Cuối năm nay, mình sẽ về quê.",
+                      "en": "When do you go back to the hometown? — The end of this year, I will go back to the hometown."
                     }
                   ]
                 },
                 {
                   "kind": "tip",
-                  "label": "Mẹo · Tip",
-                  "text": "Put {{đúng không}} or {{phải không}} at the end of a statement to check it. Answer {{đúng rồi}} if it is right, or {{Không}} and then give the correct information."
+                  "text": "Say {{năm nay}}, not “năm này”. The word {{sẽ}} marks the future, and {{khi nào}} always starts the question.",
+                  "label": "Mẹo · Tip"
                 }
               ],
               "pdf": "pdf/b11-tong-hop.pdf"
             }
-          ]
+          ],
+          "hideLabel": true
         }
       ]
     },
@@ -904,1353 +1188,39 @@
           "hideLabel": true,
           "exercises": [
             {
-              "type": "writeParagraph",
-              "num": 14,
-              "instructionVi": "Viết một đoạn văn nói về bản thân bằng cách trả lời những câu hỏi sau:",
-              "instructionEn": "Write a paragraph about yourself, answering the following questions:",
-              "questions": [
-                "Bạn là người nước nào?",
-                "Bạn bây giờ đang làm nghề gì? Bạn đang ở thành phố nào?",
-                "Bạn thích đi nước nào?"
-              ],
-              "example": {
-                "label": "Mẫu",
-                "text": "Mình là người Việt Nam. Mình bây giờ đang làm giáo viên ở Sài Gòn. Mình thích đi Anh và Nhật Bản."
-              },
-              "rows": 6,
-              "noNum": true
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "_archive": {
-    "note": "Noi dung cu cua bai 11 (truoc khi doi cau truc). App bo qua.",
-    "phat-am": {
-      "id": "phat-am",
-      "titleVi": "Phát âm",
-      "titleEn": "Pronunciation",
-      "subtopics": [
-        {
-          "id": "ap",
-          "label": "Âm \"ap\", \"ăp\", \"âp\", \"ep\", \"êp\", \"op\", \"ôp\", \"ơp\", \"up\", \"ươp\", \"uyp\"",
-          "exercises": [
-            {
-              "type": "sounds",
-              "num": 1,
-              "instructionVi": "Nghe và lặp lại các vần sau.",
-              "instructionEn": "Listen and repeat the following sounds.",
-              "layout": "rows",
-              "split": 2,
-              "columns": [
-                [
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "ap",
-                        "pháp",
-                        "chạp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "ăp",
-                        "lặp",
-                        "tắp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "âp",
-                        "tập",
-                        "gấp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "ep",
-                        "kẹp",
-                        "dép"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "êp",
-                        "tệp",
-                        "xếp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "op",
-                        "hóp",
-                        "cọp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "ôp",
-                        "lốp",
-                        "hộp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "ơp",
-                        "lớp",
-                        "hợp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "up",
-                        "cúp",
-                        "chụp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "ươp",
-                        "mướp",
-                        "nượp"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "uyp",
-                        "tuýp"
-                      ]
-                    ]
-                  }
-                ]
-              ],
-              "audio": "audio/b11/{voice}/pron_{key}.mp3"
-            },
-            {
-              "type": "bankSentences",
-              "num": 2,
-              "instructionVi": "Nghe và điền từ cho sẵn vào chỗ trống.",
-              "instructionEn": "Listen and fill out the blank with the given words.",
-              "words": [
-                "xếp",
-                "lớp",
-                "tập",
-                "hộp",
-                "gấp",
-                "dép"
-              ],
+              "type": "openAnswer",
+              "num": 12,
+              "instructionVi": "Nói về những việc bạn đã làm, sử dụng những mốc thời gian đã học (đầu/cuối + tuần, tháng, năm + trước/này/nay/sau).",
+              "instructionEn": "Talk about the things you did, using the time expressions you have learned (đầu/cuối + week, month, year + trước/này/nay/sau).",
               "items": [
                 {
-                  "template": "Em bé {0} đi.",
-                  "answers": [
-                    [
-                      "tập"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex2_01.mp3"
+                  "question": "Đầu tuần này, bạn làm gì?"
                 },
                 {
-                  "template": "Hiệp đang xếp {0}.",
-                  "answers": [
-                    [
-                      "dép"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex2_02.mp3"
+                  "question": "Cuối tuần trước, bạn làm gì?"
                 },
                 {
-                  "template": "Tuần trước mình đi họp {0}.",
-                  "answers": [
-                    [
-                      "lớp"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex2_03.mp3"
+                  "question": "Đầu tháng trước, bạn làm gì?"
                 },
                 {
-                  "template": "Mẹ đang {0} quần áo và {1} đồ.",
-                  "answers": [
-                    [
-                      "gấp"
-                    ],
-                    [
-                      "xếp"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex2_04.mp3"
+                  "question": "Cuối tháng này, bạn làm gì?"
                 },
                 {
-                  "template": "Cô Phụng đang chụp hình {0} quà.",
-                  "answers": [
-                    [
-                      "hộp"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex2_05.mp3"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "p-ph",
-          "label": "Phụ âm \"p\" và \"ph\"",
-          "exercises": [
-            {
-              "type": "sounds",
-              "num": 3,
-              "instructionVi": "Nghe và lặp lại các âm sau.",
-              "instructionEn": "Listen and repeat the following sounds.",
-              "layout": "rows",
-              "columns": [
-                [
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "p",
-                        "pin",
-                        "pa-tê"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "lav",
-                    "rows": [
-                      [
-                        "ph",
-                        "pha",
-                        "phở",
-                        "phí",
-                        "phim",
-                        "phụ"
-                      ],
-                      [
-                        "phải",
-                        "phơi",
-                        "phòng",
-                        "phường"
-                      ]
-                    ]
-                  }
-                ]
-              ],
-              "audio": "audio/b11/{voice}/pron_{key}.mp3"
-            },
-            {
-              "type": "repeatSentences",
-              "num": 4,
-              "instructionVi": "Nghe và đọc lại các câu sau.",
-              "instructionEn": "Listen and repeat the following sentences.",
-              "items": [
-                {
-                  "text": "Phương đi mua pin rồi.",
-                  "audio": "audio/b11/{voice}/ex4_01.mp3"
+                  "question": "Đầu năm nay, bạn làm gì?"
                 },
                 {
-                  "text": "Chú Phước thích ăn pa-tê.",
-                  "audio": "audio/b11/{voice}/ex4_02.mp3"
-                },
-                {
-                  "text": "Cô Phụng đang pha cà phê.",
-                  "audio": "audio/b11/{voice}/ex4_03.mp3"
-                },
-                {
-                  "text": "Phong phụ mẹ phơi quần áo.",
-                  "audio": "audio/b11/{voice}/ex4_04.mp3"
-                },
-                {
-                  "text": "Tiếng Pháp không phổ biến ở Việt Nam.",
-                  "audio": "audio/b11/{voice}/ex4_05.mp3"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "ten-nuoc-cu": {
-      "id": "ten-nuoc",
-      "label": "Tên nước",
-      "exercises": [
-        {
-          "type": "photoVocab",
-          "num": 5,
-          "columns": 4,
-          "instructionVi": "Nhìn vào hình và nghe từ vựng.",
-          "instructionEn": "Look at the photos and listen to the words.",
-          "items": [
-            {
-              "img": "images/b11/quoc-gia/flag_01_anh.svg",
-              "caption": "Anh",
-              "audio": "audio/b11/{voice}/vocab_nuoc_01.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_02_my.svg",
-              "caption": "Mỹ",
-              "audio": "audio/b11/{voice}/vocab_nuoc_02.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_03_phap.svg",
-              "caption": "Pháp",
-              "audio": "audio/b11/{voice}/vocab_nuoc_03.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_04_duc.svg",
-              "caption": "Đức",
-              "audio": "audio/b11/{voice}/vocab_nuoc_04.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_05_tay-ban-nha.svg",
-              "caption": "Tây Ban Nha",
-              "audio": "audio/b11/{voice}/vocab_nuoc_05.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_06_uc.svg",
-              "caption": "Úc",
-              "audio": "audio/b11/{voice}/vocab_nuoc_06.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_07_thai.svg",
-              "caption": "Thái / Thái Lan",
-              "audio": "audio/b11/{voice}/vocab_nuoc_07.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_08_trung.svg",
-              "caption": "Trung / Trung Quốc",
-              "audio": "audio/b11/{voice}/vocab_nuoc_08.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_09_han.svg",
-              "caption": "Hàn / Hàn Quốc",
-              "audio": "audio/b11/{voice}/vocab_nuoc_09.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_10_nhat.svg",
-              "caption": "Nhật / Nhật Bản",
-              "audio": "audio/b11/{voice}/vocab_nuoc_10.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_11_lao.svg",
-              "caption": "Lào",
-              "audio": "audio/b11/{voice}/vocab_nuoc_11.mp3"
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_12_viet.svg",
-              "caption": "Việt / Việt Nam",
-              "audio": "audio/b11/{voice}/vocab_nuoc_12.mp3"
-            }
-          ]
-        },
-        {
-          "type": "photoFill",
-          "num": 6,
-          "columns": 3,
-          "instructionVi": "Nhìn vào hình và hoàn thành các câu sau.",
-          "instructionEn": "Look at the pictures and complete the following sentences.",
-          "words": [
-            "Pháp",
-            "Thái Lan",
-            "Hàn Quốc",
-            "Đức",
-            "Nhật Bản",
-            "Tây Ban Nha",
-            "Trung Quốc",
-            "Mỹ",
-            "Lào",
-            "Úc",
-            "Việt Nam",
-            "Anh"
-          ],
-          "items": [
-            {
-              "img": "images/b11/quoc-gia/flag_03_phap.svg",
-              "name": "Hình 1",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Pháp"
-                ]
-              ],
-              "example": true
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_07_thai.svg",
-              "name": "Hình 2",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Thái Lan",
-                  "Thái"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_09_han.svg",
-              "name": "Hình 3",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Hàn Quốc",
-                  "Hàn"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_04_duc.svg",
-              "name": "Hình 4",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Đức"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_10_nhat.svg",
-              "name": "Hình 5",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Nhật Bản",
-                  "Nhật"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_05_tay-ban-nha.svg",
-              "name": "Hình 6",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Tây Ban Nha"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_08_trung.svg",
-              "name": "Hình 7",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Trung Quốc",
-                  "Trung"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_02_my.svg",
-              "name": "Hình 8",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Mỹ"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_11_lao.svg",
-              "name": "Hình 9",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Lào"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_06_uc.svg",
-              "name": "Hình 10",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Úc"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_12_viet.svg",
-              "name": "Hình 11",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Việt Nam",
-                  "Việt"
-                ]
-              ]
-            },
-            {
-              "img": "images/b11/quoc-gia/flag_01_anh.svg",
-              "name": "Hình 12",
-              "template": "Đây là nước {0}.",
-              "answers": [
-                [
-                  "Anh"
-                ]
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "quoc-tich-cu": {
-      "id": "tu-vung",
-      "titleVi": "Từ vựng",
-      "titleEn": "Vocabulary",
-      "subtopics": [
-        {
-          "id": "quoc-tich",
-          "label": "Quốc tịch",
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "blocks": [
-                {
-                  "type": "heading",
-                  "vi": "Quốc tịch",
-                  "en": "Nationality",
-                  "tone": "purple"
-                },
-                {
-                  "type": "paragraph",
-                  "vi": "Dùng để nói một người đến từ đâu hoặc thuộc quốc gia nào.",
-                  "en": "Used to say where a person is from or which country they belong to."
-                },
-                {
-                  "type": "structure",
-                  "vi": "{{Người::pink}} + {{tên nước::blue}}",
-                  "en": "{{Người::pink}} + {{country name::blue}}"
-                },
-                {
-                  "type": "exampleGroup",
-                  "tone": "blue",
-                  "groups": [
-                    {
-                      "vi": "Phúc là {{người::pink}} {{Việt Nam::blue}}."
-                    },
-                    {
-                      "vi": "Mike là {{người::pink}} {{Anh::blue}}."
-                    },
-                    {
-                      "vi": "Lee là {{người::pink}} {{Hàn::blue}}."
-                    },
-                    {
-                      "vi": "Mẹ của anh Lộc là {{người::pink}} {{Trung::blue}}."
-                    }
-                  ]
+                  "question": "Cuối năm trước, bạn làm gì?"
                 }
               ],
               "noNum": true,
-              "instructionVi": ""
-            },
-            {
-              "type": "photoSpeak",
-              "num": 7,
-              "instructionVi": "Luyện nói về tên, nghề nghiệp và quốc tịch của những người sau.",
-              "instructionEn": "Practice introducing names, jobs, and nationalities of the following people.",
-              "items": [
-                {
-                  "img": "images/b11/quoc-tich/adele.jpg",
-                  "name": "Adele",
-                  "job": "ca sĩ",
-                  "pronoun": "Cô ấy",
-                  "country": "Anh",
-                  "example": true
-                },
-                {
-                  "img": "images/b11/quoc-tich/michael.jpg",
-                  "name": "Michael",
-                  "job": "cầu thủ bóng rổ",
-                  "pronoun": "Anh ấy",
-                  "country": "Mỹ"
-                },
-                {
-                  "img": "images/b11/quoc-tich/my-linh.jpg",
-                  "name": "Mỹ Linh",
-                  "job": "ca sĩ",
-                  "pronoun": "Cô ấy",
-                  "country": "Việt Nam"
-                },
-                {
-                  "img": "images/b11/quoc-tich/kommasith.jpg",
-                  "name": "Kommasith",
-                  "job": "thủ tướng",
-                  "pronoun": "Ông ấy",
-                  "country": "Lào"
-                },
-                {
-                  "img": "images/b11/quoc-tich/akina.jpg",
-                  "name": "Akina",
-                  "job": "diễn viên",
-                  "pronoun": "Cô ấy",
-                  "country": "Nhật"
-                },
-                {
-                  "img": "images/b11/quoc-tich/jae-suk.jpg",
-                  "name": "Jae-suk",
-                  "job": "MC",
-                  "pronoun": "Anh ấy",
-                  "country": "Hàn"
-                },
-                {
-                  "img": "images/b11/quoc-tich/ton-van.jpg",
-                  "name": "Tôn Văn",
-                  "job": "cầu thủ bóng đá",
-                  "pronoun": "Chị ấy",
-                  "country": "Trung"
-                },
-                {
-                  "img": "images/b11/quoc-tich/kanchai.jpg",
-                  "name": "Kanchai",
-                  "job": "MC",
-                  "pronoun": "Anh ấy",
-                  "country": "Thái"
-                },
-                {
-                  "img": "images/b11/quoc-tich/nicole.jpg",
-                  "name": "Nicole",
-                  "job": "diễn viên",
-                  "pronoun": "Cô ấy",
-                  "country": "Úc"
-                },
-                {
-                  "img": "images/b11/quoc-tich/xavi.jpg",
-                  "name": "Xavi",
-                  "job": "cầu thủ bóng đá",
-                  "pronoun": "Anh ấy",
-                  "country": "Tây Ban Nha"
-                },
-                {
-                  "img": "images/b11/quoc-tich/merz.jpg",
-                  "name": "Merz",
-                  "job": "thủ tướng",
-                  "pronoun": "Ông ấy",
-                  "country": "Đức"
-                },
-                {
-                  "img": "images/b11/quoc-tich/camille.jpg",
-                  "name": "Camille",
-                  "job": "ca sĩ",
-                  "pronoun": "Cô ấy",
-                  "country": "Pháp"
-                }
-              ],
-              "dialogue": {
-                "q": "Bạn có biết {name} là ai không?",
-                "a": "{name} là {job}. {pronoun} là người {country}."
+              "example": {
+                "question": "Cuối tuần trước, bạn làm gì?",
+                "answer": "Cuối tuần trước, mình ăn tối với bạn."
               }
             }
           ]
         }
       ]
-    },
-    "nghe-cu": {
-      "id": "nghe",
-      "titleVi": "Nghe",
-      "titleEn": "Listening",
-      "subtopics": [
-        {
-          "id": "quoc-tich",
-          "label": "Quốc tịch",
-          "exercises": [
-            {
-              "type": "audioFill",
-              "num": 8,
-              "instructionVi": "Nghe và hoàn thành các câu sau.",
-              "instructionEn": "Listen and complete the following sentences.",
-              "items": [
-                {
-                  "template": "Anh Phong là người {0}.",
-                  "answers": [
-                    [
-                      "Việt Nam",
-                      "Việt"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_01.mp3"
-                },
-                {
-                  "template": "Chị ấy là người {0}.",
-                  "answers": [
-                    [
-                      "Anh"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_02.mp3"
-                },
-                {
-                  "template": "Cô ấy là người {0}.",
-                  "answers": [
-                    [
-                      "Pháp"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_03.mp3"
-                },
-                {
-                  "template": "Chú ấy là người {0}.",
-                  "answers": [
-                    [
-                      "Nhật",
-                      "Nhật Bản"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_04.mp3"
-                },
-                {
-                  "template": "Bạn ấy là người {0}.",
-                  "answers": [
-                    [
-                      "Trung",
-                      "Trung Quốc"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_05.mp3"
-                },
-                {
-                  "template": "Ông ấy là người {0}.",
-                  "answers": [
-                    [
-                      "Tây Ban Nha"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_06.mp3"
-                },
-                {
-                  "template": "Bà ấy là người {0}.",
-                  "answers": [
-                    [
-                      "Úc"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_07.mp3"
-                },
-                {
-                  "template": "Em ấy là người {0}.",
-                  "answers": [
-                    [
-                      "Mỹ"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_08.mp3"
-                },
-                {
-                  "template": "Diễn viên đó là người {0}.",
-                  "answers": [
-                    [
-                      "Thái",
-                      "Thái Lan"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_09.mp3"
-                },
-                {
-                  "template": "Mấy người đó là người {0}.",
-                  "answers": [
-                    [
-                      "Đức"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_10.mp3"
-                },
-                {
-                  "template": "Bố của Mai là người {0}.",
-                  "answers": [
-                    [
-                      "Lào"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_11.mp3"
-                },
-                {
-                  "template": "Ca sĩ đó là người {0}.",
-                  "answers": [
-                    [
-                      "Hàn",
-                      "Hàn Quốc"
-                    ]
-                  ],
-                  "audio": "audio/b11/{voice}/listen_ex7_12.mp3"
-                }
-              ]
-            },
-            {
-              "type": "audioChoice",
-              "num": 9,
-              "instructionVi": "Nghe và chọn câu trả lời đúng.",
-              "instructionEn": "Listen and choose the correct answer.",
-              "items": [
-                {
-                  "text": "Anh ấy là người ____.",
-                  "options": [
-                    "Pháp",
-                    "Đức",
-                    "Anh"
-                  ],
-                  "answer": "a",
-                  "audio": "audio/b11/{voice}/listen_ex8_01.mp3"
-                },
-                {
-                  "text": "Cô ấy là người ____.",
-                  "options": [
-                    "Trung",
-                    "Hàn",
-                    "Nhật"
-                  ],
-                  "answer": "c",
-                  "audio": "audio/b11/{voice}/listen_ex8_02.mp3"
-                },
-                {
-                  "text": "Chị ấy là người ____.",
-                  "options": [
-                    "Úc",
-                    "Đức",
-                    "Thái"
-                  ],
-                  "answer": "a",
-                  "audio": "audio/b11/{voice}/listen_ex8_03.mp3"
-                },
-                {
-                  "text": "Diễn viên đó là người ____.",
-                  "options": [
-                    "Lào",
-                    "Mỹ",
-                    "Nhật"
-                  ],
-                  "answer": "b",
-                  "audio": "audio/b11/{voice}/listen_ex8_04.mp3"
-                },
-                {
-                  "text": "Mẹ của Linh là người ____.",
-                  "options": [
-                    "Anh",
-                    "Trung",
-                    "Hàn"
-                  ],
-                  "answer": "b",
-                  "audio": "audio/b11/{voice}/listen_ex8_05.mp3"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "ngu-phap-cu": {
-      "id": "ngu-phap",
-      "titleVi": "Ngữ pháp",
-      "titleEn": "Grammar",
-      "subtopics": [
-        {
-          "id": "khong-phai-la",
-          "label": "Không phải là",
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "PHỦ ĐỊNH DANH TÍNH – NEGATING IDENTITY",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "“Không phải là” được dùng để phủ định danh tính, nghề nghiệp, quốc tịch hoặc đặc điểm nhận dạng của một người hay một sự vật. Cấu trúc này thường được sử dụng khi muốn nói ai đó hoặc cái gì đó không phải là người hoặc vật được nhắc đến.",
-                  "en": "“{{Không phải là::pink}}” is used to deny the identity, occupation, nationality, or classification of a person or thing. It is commonly used to say that someone or something is not the person or thing being referred to."
-                },
-                {
-                  "type": "heading",
-                  "vi": "Cấu trúc",
-                  "en": "Structure",
-                  "tone": "purple"
-                },
-                {
-                  "type": "structure",
-                  "vi": "S + {{không phải là::pink}} + [danh từ].",
-                  "en": "Subject + {{không phải là::pink}} + [noun]."
-                },
-                {
-                  "type": "heading",
-                  "vi": "Ví dụ",
-                  "en": "Examples",
-                  "tone": "purple"
-                },
-                {
-                  "type": "examplePairs",
-                  "tone": "blue",
-                  "pairs": [
-                    [
-                      {
-                        "label": "Khẳng định – Positive sentence",
-                        "vi": "Mình {{là::green}} giáo viên.",
-                        "en": "I am a teacher."
-                      },
-                      {
-                        "label": "Phủ định – Negative sentence",
-                        "vi": "Mình {{không phải là::pink}} giáo viên.",
-                        "en": "I am not a teacher."
-                      }
-                    ],
-                    [
-                      {
-                        "label": "Khẳng định – Positive sentence",
-                        "vi": "Chị ấy {{là::green}} người Hàn Quốc.",
-                        "en": "She is a Korean."
-                      },
-                      {
-                        "label": "Phủ định – Negative sentence",
-                        "vi": "Chị ấy {{không phải là::pink}} người Hàn Quốc.",
-                        "en": "She is not a Korean."
-                      }
-                    ],
-                    [
-                      {
-                        "label": "Khẳng định – Positive sentence",
-                        "vi": "Đây {{là::green}} sách của Mai.",
-                        "en": "This is Mai's book."
-                      },
-                      {
-                        "label": "Phủ định – Negative sentence",
-                        "vi": "Đây {{không phải là::pink}} sách của Mai.",
-                        "en": "This is not Mai's book."
-                      }
-                    ]
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "vi": "Phân biệt KHÔNG và KHÔNG PHẢI",
-                  "en": "Difference between KHÔNG and KHÔNG PHẢI",
-                  "tone": "purple"
-                },
-                {
-                  "type": "table",
-                  "columns": [
-                    "KHÔNG",
-                    "KHÔNG PHẢI"
-                  ],
-                  "rows": [
-                    [
-                      "Dùng để phủ định một hành động, trạng thái, tính chất hoặc đặc điểm.\nUsed to negate an action, state, quality, or characteristic.",
-                      "Dùng để phủ định hoặc đính chính danh tính, nghề nghiệp, sự vật hoặc thông tin được xác định bằng danh từ.\nUsed to deny or correct an identity, profession, object, or information expressed by a noun."
-                    ],
-                    [
-                      "Ví dụ: Mình không thích cá.\nI don't like fish.",
-                      "Ví dụ: Mình không phải là giáo viên.\nI'm not a teacher."
-                    ],
-                    [
-                      "Ví dụ: Chị Hương không thường dậy sớm.\nHương doesn't usually wake up early.",
-                      "Ví dụ: Chị ấy không phải là người Nhật.\nShe's not Japanese."
-                    ],
-                    [
-                      "Ví dụ: Hải không mệt.\nHải isn't tired.",
-                      "Ví dụ: Hôm nay không phải là Chủ Nhật.\nToday isn't Sunday."
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "dung-khong",
-          "label": "Đúng không?/Phải không?",
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "ĐÚNG KHÔNG? / PHẢI KHÔNG? – ASKING FOR CONFIRMATION",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "“Phải không?” và “Đúng không?” được dùng ở cuối câu để hỏi và xác nhận một thông tin mà người nói đã biết hoặc đang dự đoán. Người nói sử dụng hai cấu trúc này khi muốn biết thông tin mình nói có chính xác hay không.",
-                  "en": "“{{Phải không::pink}}?” and “{{Đúng không::pink}}?” are placed at the end of a sentence to ask for confirmation of information that the speaker already knows or assumes to be true. They are used when the speaker wants to check whether the information is correct."
-                },
-                {
-                  "type": "heading",
-                  "vi": "Cấu trúc",
-                  "en": "Structure",
-                  "tone": "purple"
-                },
-                {
-                  "type": "structure",
-                  "vi": "Câu trần thuật + {{phải không::pink}}/{{đúng không::pink}}?",
-                  "en": "Statement + {{phải không::pink}}/{{đúng không::pink}}?"
-                },
-                {
-                  "type": "examples",
-                  "items": [
-                    {
-                      "vi": "Bạn là sinh viên {{phải không::pink}}?",
-                      "en": "You are a student, right?"
-                    },
-                    {
-                      "vi": "Anh ấy là người Việt Nam, {{đúng không::pink}}?",
-                      "en": "He is Vietnamese, right?"
-                    },
-                    {
-                      "vi": "Bạn thích cà phê {{phải không::pink}}?",
-                      "en": "You like coffee, right?"
-                    },
-                    {
-                      "vi": "Hôm nay là thứ Hai {{đúng không::pink}}?",
-                      "en": "Today is Monday, right?"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "vi": "Cách dùng",
-                  "en": "Usage",
-                  "tone": "purple"
-                },
-                {
-                  "type": "paragraph",
-                  "vi": "Khi trả lời câu hỏi với “Phải không?” hoặc “Đúng không?”, chúng ta có thể trả lời bằng cách xác nhận hoặc phủ nhận thông tin.",
-                  "en": "When answering questions with “{{Phải không::pink}}?” or “{{Đúng không::pink}}?”, we can either confirm or deny the information."
-                },
-                {
-                  "type": "heading",
-                  "vi": "1. Xác nhận thông tin",
-                  "en": "Confirming information",
-                  "tone": "purple"
-                },
-                {
-                  "type": "paragraph",
-                  "vi": "Dùng “Đúng rồi” khi thông tin trong câu hỏi chính xác.",
-                  "en": "Use “{{Đúng rồi::blue}}” when the information in the question is correct."
-                },
-                {
-                  "type": "examples",
-                  "items": [
-                    {
-                      "vi": "A: Bạn là giáo viên {{phải không::pink}}?",
-                      "en": "A: You're a teacher, right?"
-                    },
-                    {
-                      "vi": "B: {{Đúng rồi::blue}}. Mình là giáo viên.",
-                      "en": "B: That's right. I am a teacher."
-                    },
-                    {
-                      "vi": "A: Phong thích cà phê {{đúng không::pink}}?",
-                      "en": "A: Phong likes coffee, right?"
-                    },
-                    {
-                      "vi": "B: {{Đúng rồi::blue}}.",
-                      "en": "B: That's right."
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "vi": "2. Phủ nhận thông tin",
-                  "en": "Denying information",
-                  "tone": "purple"
-                },
-                {
-                  "type": "paragraph",
-                  "vi": "Dùng “Không” khi thông tin trong câu hỏi không chính xác. Sau đó, có thể đưa ra thông tin chính xác.",
-                  "en": "Use “{{Không::blue}}” when the information in the question is incorrect. You can then provide the correct information."
-                },
-                {
-                  "type": "examples",
-                  "items": [
-                    {
-                      "vi": "A: Bây giờ là 7 giờ {{đúng không::pink}}?",
-                      "en": "A: It's 7 o'clock now, right?"
-                    },
-                    {
-                      "vi": "B: {{Không::blue}}. Bây giờ là 7 rưỡi.",
-                      "en": "B: No. It's half past 7."
-                    },
-                    {
-                      "vi": "A: Hôm qua anh ở nhà {{phải không::pink}}?",
-                      "en": "A: You were at home yesterday, right?"
-                    },
-                    {
-                      "vi": "B: {{Không::blue}}. Hôm qua anh tới văn phòng.",
-                      "en": "B: No. I went to the office yesterday."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "wordOrder",
-              "num": 10,
-              "instructionVi": "Sắp xếp từ thành câu hoàn chỉnh.",
-              "instructionEn": "Put the words in the correct order to make complete sentences.",
-              "items": [
-                {
-                  "words": [
-                    "đúng không",
-                    "là",
-                    "Bạn",
-                    "người Mỹ"
-                  ],
-                  "answers": [
-                    "Bạn là người Mỹ, đúng không?"
-                  ]
-                },
-                {
-                  "words": [
-                    "người Nhật Bản",
-                    "Anh ấy",
-                    "đúng không",
-                    "là"
-                  ],
-                  "answers": [
-                    "Anh ấy là người Nhật Bản, đúng không?"
-                  ]
-                },
-                {
-                  "words": [
-                    "đúng không",
-                    "Cô ấy",
-                    "người Pháp",
-                    "là"
-                  ],
-                  "answers": [
-                    "Cô ấy là người Pháp, đúng không?"
-                  ]
-                },
-                {
-                  "words": [
-                    "người Tây Ban Nha",
-                    "Họ",
-                    "đúng không",
-                    "là"
-                  ],
-                  "answers": [
-                    "Họ là người Tây Ban Nha, đúng không?"
-                  ]
-                },
-                {
-                  "words": [
-                    "người Anh",
-                    "Bạn",
-                    "đúng không",
-                    "là"
-                  ],
-                  "answers": [
-                    "Bạn là người Anh, đúng không?"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "writeAnswer",
-              "num": 11,
-              "instructionVi": "Đặt câu hỏi với “Đúng không?”",
-              "instructionEn": "Make confirmation questions using “Đúng không?”",
-              "items": [
-                {
-                  "example": true,
-                  "question": "Thông tin: Bạn – người Hàn Quốc",
-                  "model": "Bạn là người Hàn Quốc, đúng không?",
-                  "answers": [
-                    "Bạn là người Hàn Quốc, đúng không?"
-                  ]
-                },
-                {
-                  "question": "Anh ấy – người Trung Quốc",
-                  "answers": [
-                    "Anh ấy là người Trung Quốc, đúng không?"
-                  ],
-                  "model": "Anh ấy là người Trung Quốc, đúng không?"
-                },
-                {
-                  "question": "Cô ấy – người Pháp",
-                  "answers": [
-                    "Cô ấy là người Pháp, đúng không?"
-                  ],
-                  "model": "Cô ấy là người Pháp, đúng không?"
-                },
-                {
-                  "question": "Bạn – người Canada",
-                  "answers": [
-                    "Bạn là người Canada, đúng không?"
-                  ],
-                  "model": "Bạn là người Canada, đúng không?"
-                },
-                {
-                  "question": "Chú ấy – người Mỹ",
-                  "answers": [
-                    "Chú ấy là người Mỹ, đúng không?"
-                  ],
-                  "model": "Chú ấy là người Mỹ, đúng không?"
-                },
-                {
-                  "question": "Chị ấy – người Anh",
-                  "answers": [
-                    "Chị ấy là người Anh, đúng không?"
-                  ],
-                  "model": "Chị ấy là người Anh, đúng không?"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "doc-cu": {
-      "id": "doc",
-      "titleVi": "Đọc",
-      "titleEn": "Reading",
-      "subtopics": [
-        {
-          "id": "quoc-tich",
-          "label": "Quốc tịch",
-          "exercises": [
-            {
-              "type": "readingQA",
-              "num": 12,
-              "instructionVi": "Đọc nhật ký của Phương và trả lời câu hỏi.",
-              "instructionEn": "Read Phương's diary and answer the questions.",
-              "passage": "Lớp học tiếng Việt của mình có nhiều học sinh tới từ nhiều nước khác nhau. Anna là người Mỹ và làm ở bệnh viện. David là người Anh. Anh ấy tới từ Luân Đôn và bây giờ đang là giáo viên tiếng Anh ở Sài Gòn. Minji là người Hàn Quốc. Minji là sinh viên đại học và thích học tiếng Việt. Còn Ken là người Nhật Bản. Anh ấy ở Tokyo và làm việc ở nhà hàng.\nMình chơi thân với Lisa. Lisa tới từ Úc. Lisa biết nói tiếng Anh và tiếng Pháp. Cô ấy rất thích Việt Nam và muốn đi Hà Nội vào năm sau.",
-              "questions": [
-                {
-                  "q": "Anna là người nước nào?",
-                  "a": "Anna là người Mỹ."
-                },
-                {
-                  "q": "David đang làm nghề gì?",
-                  "a": "David đang là giáo viên tiếng Anh."
-                },
-                {
-                  "q": "Minji là người nước nào?",
-                  "a": "Minji là người Hàn Quốc."
-                },
-                {
-                  "q": "Ken làm việc ở đâu?",
-                  "a": "Ken làm việc ở nhà hàng."
-                },
-                {
-                  "q": "Lisa nói những ngôn ngữ nào?",
-                  "a": "Lisa nói tiếng Anh và tiếng Pháp."
-                },
-                {
-                  "q": "Lisa muốn đi đâu vào năm sau?",
-                  "a": "Lisa muốn đi Hà Nội vào năm sau."
-                }
-              ]
-            },
-            {
-              "type": "chooseSentence",
-              "num": 13,
-              "instructionVi": "Đúng hay sai?",
-              "instructionEn": "True or false?",
-              "passage": "Lớp học tiếng Việt của mình có nhiều học sinh tới từ nhiều nước khác nhau. Anna là người Mỹ và làm ở bệnh viện. David là người Anh. Anh ấy tới từ Luân Đôn và bây giờ đang là giáo viên tiếng Anh ở Sài Gòn. Minji là người Hàn Quốc. Minji là sinh viên đại học và thích học tiếng Việt. Còn Ken là người Nhật Bản. Anh ấy ở Tokyo và làm việc ở nhà hàng.\nMình chơi thân với Lisa. Lisa tới từ Úc. Lisa biết nói tiếng Anh và tiếng Pháp. Cô ấy rất thích Việt Nam và muốn đi Hà Nội vào năm sau.",
-              "items": [
-                {
-                  "prompt": "Anna làm việc ở siêu thị.",
-                  "options": [
-                    "Đúng",
-                    "Sai"
-                  ],
-                  "answer": "b"
-                },
-                {
-                  "prompt": "David bây giờ đang ở Luân Đôn.",
-                  "options": [
-                    "Đúng",
-                    "Sai"
-                  ],
-                  "answer": "b"
-                },
-                {
-                  "prompt": "Minji là giáo viên đại học.",
-                  "options": [
-                    "Đúng",
-                    "Sai"
-                  ],
-                  "answer": "b"
-                },
-                {
-                  "prompt": "Ken không phải là người Nhật Bản.",
-                  "options": [
-                    "Đúng",
-                    "Sai"
-                  ],
-                  "answer": "b"
-                },
-                {
-                  "prompt": "Lisa là bạn thân của Phương.",
-                  "options": [
-                    "Đúng",
-                    "Sai"
-                  ],
-                  "answer": "a"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "noi-cu": {
-      "id": "noi",
-      "titleVi": "Nói",
-      "titleEn": "Speaking",
-      "subtopics": [
-        {
-          "id": "quoc-tich",
-          "label": "Quốc tịch",
-          "exercises": [
-            {
-              "type": "openAnswer",
-              "num": 15,
-              "instructionVi": "Trả lời câu hỏi về bản thân.",
-              "instructionEn": "Answer the questions about yourself.",
-              "items": [
-                {
-                  "question": "Bạn đang ở nước nào?"
-                },
-                {
-                  "question": "Bạn thích những nước nào?"
-                },
-                {
-                  "question": "Bạn thích những ngôn ngữ nào?"
-                },
-                {
-                  "question": "Bạn có người thân hay bạn bè là người nước ngoài không? Họ là người Việt Nam đúng không?"
-                }
-              ]
-            }
-          ]
-        }
-      ]
     }
-  }
+  ]
 }

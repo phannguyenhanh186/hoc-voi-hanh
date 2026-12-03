@@ -1,349 +1,32 @@
 {
   "id": "b8",
   "num": 8,
-  "title": "Bây giờ là mấy giờ?",
+  "title": "Sinh nhật của bạn là ngày mấy?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo": "Bai 8 lam lai theo kieu flow (teach). Nghe giu tu bai cu. Tong hop da co. Chua co Luyen tap (se bo sung sau).",
-    "todo_audio": "Giu: nghe1_01..05, nghe2_01..05, nghe3_01..03 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_gio, sum_bay_gio, sum_luc, sum_may_gio, sum_phut, sum_ruoi, sum_sang, sum_trua, sum_chieu, sum_toi, sum_dem, sum_co_hen_voi, sum_bay_gio_la_may_gio, sum_bay_gio_la_6_gio, sum_ban_di_lam_luc_may_gio, sum_minh_di_lam_luc_9_gio, sum_minh_toi_san_bay_luc_7_gio_40, sum_hom_nay_minh_di_lam_luc_8_gio_15_phut_sang, sum_minh_thuong_tap_the_duc_luc_3_gio_ruoi_chieu, sum_trang_thuong_di_ngu_luc_12_gio_dem. Cac trang teach khong dung audio. Audio cu pron_*, ex2_*, ex4_*, vocab_gio_* khong con dung."
+    "todo_audio": "Giu: nghe1_01..08, nghe2_01..05 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_ngay, sum_thang, sum_nam, sum_vao, sum_tinh, sum_mua, sum_dien_thoai, sum_may_tinh, sum_sinh, sum_ngan, sum_ngan_le, sum_may, sum_minh_di_du_lich_vao_ngay_muoi_bon, sum_minh_tinh_di_sai_gon_vao_thang_bay, sum_co_bay_mua_nha_vao_nam_2015, sum_hom_nay_la_ngay_may, sum_ban_sinh_vao_ngay_may_thang_may_minh_sinh_vao_ngay_hai_muoi_thang_nam, sum_minh_sinh_vao_nam_hai_ngan_le_nam. Cac trang teach khong dung audio. Audio cu pron_*, vocab_*, ex2_*, ex5_*, nghe3_* khong con dung."
   },
   "flow": true,
   "flat": true,
   "sections": [
     {
-      "id": "gio",
-      "titleVi": "Giờ",
-      "titleEn": "Hour",
+      "id": "ngay-thang-nam",
+      "titleVi": "Ngày - Tháng - Năm",
+      "titleEn": "Day - Month - Year",
       "enOnly": true,
       "subtopics": [
         {
-          "id": "gio",
-          "label": "Giờ",
+          "id": "ngay-thang-nam",
+          "label": "Ngày - Tháng - Năm",
           "hideLabel": true,
           "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "TELLING THE HOUR",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "To identify the hour on a clock we use the word “{{Giờ::pink}}”.",
-                  "en": "To identify the hour on a clock we use the word “{{Giờ::pink}}”."
-                },
-                {
-                  "type": "heading",
-                  "vi": "Cấu trúc",
-                  "en": "Structure",
-                  "tone": "purple"
-                },
-                {
-                  "type": "structure",
-                  "vi": "[Number] + {{giờ::pink}}"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "8 o'clock",
-              "vi": "8 {{giờ::pink}}"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "12 o'clock",
-              "vi": "12 {{giờ::pink}}"
-            },
             {
               "type": "teach",
               "noNum": true,
               "terms": [
                 {
-                  "vi": "bây giờ",
-                  "en": "Now",
-                  "tone": "lav"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Now it is 6 o'clock",
-              "vi": "{{Bây giờ::lav}} là 6 {{giờ::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Now it is 2 o'clock",
-              "vi": "{{Bây giờ::lav}} là 2 {{giờ::pink}}."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "luc",
-      "titleVi": "Lúc",
-      "titleEn": "At",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "luc",
-          "label": "Lúc",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "AT A SPECIFIC TIME",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "When talking about time, “{{Lúc::pink}}” is used to identify the specific time when an action happens. “{{Lúc::pink}}” means at.",
-                  "en": "When talking about time, “{{Lúc::pink}}” is used to identify the specific time when an action happens. “{{Lúc::pink}}” means at."
-                },
-                {
-                  "type": "heading",
-                  "vi": "Cấu trúc",
-                  "en": "Structure",
-                  "tone": "purple"
-                },
-                {
-                  "type": "structure",
-                  "vi": "[Verb] + {{lúc::pink}} + [Time]"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I eat breakfast at 7 o'clock.",
-              "vi": "Mình ăn sáng {{lúc::pink}} 7 giờ."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I usually go to work at 9 o'clock.",
-              "vi": "Mình thường đi làm {{lúc::pink}} 9 giờ."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I take a shower at 11 o'clock",
-              "vi": "Mình tắm {{lúc::pink}} 11 giờ."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I don't usually sleep at 10 o'clock.",
-              "vi": "Mình không thường ngủ {{lúc::pink}} 10 giờ."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "may-gio",
-      "titleVi": "Mấy giờ",
-      "titleEn": "What time?",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "may-gio",
-          "label": "Mấy giờ",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "ASKING WHAT TIME",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "We use “{{Mấy giờ::pink}}” to ask “What time?” “{{Mấy::pink}}” acts as a placeholder for the specific time. In other words, when answering, we simply replace “{{Mấy::pink}}” with a number.",
-                  "en": "We use “{{Mấy giờ::pink}}” to ask “What time?” “{{Mấy::pink}}” acts as a placeholder for the specific time. In other words, when answering, we simply replace “{{Mấy::pink}}” with a number."
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Now it is 6 o'clock",
-              "vi": "Bây giờ là 6 giờ."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "What time is it now?",
-              "vi": "Bây giờ là {{mấy giờ::pink}}?"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I go to work at 9 o'clock.",
-              "vi": "Mình đi làm lúc 9 giờ."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "What time do you go to work?",
-              "vi": "Bạn đi làm lúc {{mấy giờ::pink}}?"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "What time do you often eat breakfast?",
-              "vi": "Bạn thường ăn sáng lúc {{mấy giờ::pink}}?"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I often eat breakfast at half past 8",
-              "vi": "Mình thường ăn sáng lúc 8 rưỡi."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Yesterday, what time did you sleep?",
-              "vi": "Hôm qua bạn ngủ lúc {{mấy giờ::pink}}?"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Yesterday, I slept at 11:20 night",
-              "vi": "Hôm qua mình ngủ lúc 11 giờ 20 đêm."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "phut",
-      "titleVi": "Phút",
-      "titleEn": "Minute",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "phut",
-          "label": "Phút",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "MINUTES",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "“{{Phút::lav}}” literally means minute. When telling time, “{{phút::lav}}” is optional, meaning you can omit “{{phút::lav}}” in everyday conversations.",
-                  "en": "“{{Phút::lav}}” literally means minute. When telling time, “{{phút::lav}}” is optional, meaning you can omit “{{phút::lav}}” in everyday conversations."
-                },
-                {
-                  "type": "heading",
-                  "vi": "Cấu trúc",
-                  "en": "Structure",
-                  "tone": "purple"
-                },
-                {
-                  "type": "structure",
-                  "vi": "[Number] + {{giờ::pink}} + [Number] + {{phút::lav}}"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "4:15",
-              "vi": "4 {{giờ::pink}} 15 / 4 {{giờ::pink}} 15 {{phút::lav}}"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "9:36",
-              "vi": "9 {{giờ::pink}} 36 / 9 {{giờ::pink}} 36 {{phút::lav}}"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "8:27",
-              "vi": "8 {{giờ::pink}} 27 / 8 {{giờ::pink}} 27 {{phút::lav}}"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "I arrived at the airport at 7:40",
-              "vi": "Mình tới sân bay lúc 7 {{giờ::pink}} 40 ({{phút::lav}})."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "buoi",
-      "titleVi": "Sáng - Trưa - Chiều - Tối - Đêm",
-      "titleEn": "Morning - Noon - Afternoon - Evening - Night",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "buoi",
-          "label": "Sáng - Trưa - Chiều - Tối - Đêm",
-          "hideLabel": true,
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "title": "PARTS OF THE DAY",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "vi": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening), “{{đêm::yellow}}” (night) to indicate different parts of the day.",
-                  "en": "We use “{{sáng::pink}}” (morning), “{{trưa::blue}}” (noon), “{{chiều::lav}}” (afternoon), “{{tối::green}}” (evening), “{{đêm::yellow}}” (night) to indicate different parts of the day."
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "7 AM",
-              "vi": "7 giờ {{sáng::pink}}"
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Today I went to work at 8:15 AM",
-              "vi": "Hôm nay mình đi làm lúc 8 giờ 15 {{sáng::pink}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Yesterday I had lunch at 11 AM",
-              "vi": "Hôm qua mình ăn {{trưa::blue}} lúc 11 giờ {{trưa::blue}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Today I went home at 4:45 PM",
-              "vi": "Hôm nay mình về nhà lúc 4 giờ 45 {{chiều::lav}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "Today I went to the market at 6:15 PM",
-              "vi": "Hôm nay mình đi chợ lúc 6 giờ 15 {{tối::green}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
-                  "vi": "có hẹn với",
-                  "en": "To have an appointment with someone",
+                  "vi": "ngày",
+                  "en": "Day",
                   "tone": "pink"
                 }
               ]
@@ -351,78 +34,427 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "Tomorrow I have an appointment with Linh at 7:45 PM.",
-              "vi": "Ngày mai mình có hẹn với Linh lúc 7 giờ 45 {{tối::green}}."
+              "note": {
+                "title": "Ngày + [Number]",
+                "tone": "pink",
+                "text": "To say the day of the month."
+              }
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Yesterday, I finished working at 11 night",
-              "vi": "Hôm qua mình làm việc xong lúc 11 giờ {{đêm::yellow}}."
+              "en": "The 1st",
+              "vi": "{{Ngày::pink}} một"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Trang often goes to sleep at 12 night",
-              "vi": "Trang thường đi ngủ lúc 12 giờ {{đêm::yellow}}."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ruoi",
-      "titleVi": "Rưỡi",
-      "titleEn": "Half past",
-      "enOnly": true,
-      "subtopics": [
-        {
-          "id": "ruoi",
-          "label": "Rưỡi",
-          "hideLabel": true,
-          "exercises": [
+              "en": "The 2nd",
+              "vi": "{{Ngày::pink}} hai"
+            },
             {
-              "type": "grammarNote",
+              "type": "teach",
               "noNum": true,
-              "instructionVi": "",
-              "title": "HALF PAST",
-              "blocks": [
+              "en": "The 13th",
+              "vi": "{{Ngày::pink}} mười ba"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
                 {
-                  "type": "paragraph",
-                  "vi": "“{{Rưỡi::pink}}” means half (30 minutes) when telling time. In English, we say half past, but in Vietnamese, we simply add “{{rưỡi::pink}}” after “giờ” (hour).",
-                  "en": "“{{Rưỡi::pink}}” means half (30 minutes) when telling time. In English, we say half past, but in Vietnamese, we simply add “{{rưỡi::pink}}” after “giờ” (hour)."
+                  "vi": "vào",
+                  "en": "On, at a time",
+                  "tone": "lav"
                 }
               ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Half past 5",
-              "vi": "5 giờ {{rưỡi::pink}}"
+              "en": "I went traveling on the 14th",
+              "vi": "Mình đi du lịch vào {{ngày::pink}} mười bốn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "10:30 AM",
-              "vi": "10 giờ {{rưỡi::pink}} sáng"
+              "en": "Minh went to Vietnam on the 24th",
+              "vi": "Minh đi Việt Nam vào {{ngày::pink}} hai mươi bốn / {{ngày::pink}} hai mươi tư."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I often exercise at 3:30 PM",
-              "vi": "Mình thường tập thể dục lúc 3 {{rưỡi::pink}} chiều."
+              "terms": [
+                {
+                  "vi": "tính + [Action]",
+                  "en": "Plan to do something",
+                  "tone": "green"
+                }
+              ]
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Yesterday I slept at 10:30 PM",
-              "vi": "Hôm qua mình ngủ lúc 10 giờ {{rưỡi::pink}} tối."
+              "en": "I plan to go to Hà Nội on the 25th",
+              "vi": "Mình tính đi Hà Nội vào {{ngày::pink}} hai mươi lăm."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Tomorrow I go to work at 9:30 AM",
-              "vi": "Ngày mai mình đi làm lúc 9 {{rưỡi::pink}} sáng."
+              "en": "Sister Hoa plans to go to Singapore on the 30th.",
+              "vi": "Chị Hoa tính đi Singapore vào {{ngày::pink}} ba mươi."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Brother Phong plans to go to Canada on the 31st.",
+              "vi": "Anh Phong tính đi Canada vào {{ngày::pink}} ba mươi mốt."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "tháng",
+                  "en": "Month",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Tháng + [Number]",
+                "tone": "blue",
+                "text": "To say the month of the year."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "January",
+              "vi": "{{Tháng::blue}} Một"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "February",
+              "vi": "{{Tháng::blue}} Hai"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "March",
+              "vi": "{{Tháng::blue}} Ba"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "April",
+              "vi": "{{Tháng::blue}} Tư"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "May",
+              "vi": "{{Tháng::blue}} Năm"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I plan to go to Sài Gòn in July",
+              "vi": "Mình tính đi Sài Gòn vào {{tháng::blue}} Bảy."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "mua",
+                  "en": "To buy",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Uncle Hùng plans to buy a house in Hà Nội in August.",
+              "vi": "Chú Hùng tính mua nhà ở Hà Nội vào {{tháng::blue}} Tám."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "điện thoại mới",
+                  "en": "new phone",
+                  "viHl": "{{điện thoại::pink}} {{mới::blue}}",
+                  "enHl": "{{new::blue}} {{phone::pink}}"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I plan to buy a new phone in October.",
+              "vi": "Mình tính mua điện thoại mới vào {{tháng::blue}} Mười."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "máy tính",
+                  "en": "Computer",
+                  "tone": "lav"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Sister Linh plans to buy a new computer in November",
+              "vi": "Chị Linh tính mua máy tính mới vào {{tháng::blue}} Mười Một."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "năm",
+                  "en": "Year",
+                  "tone": "lav"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Năm + [Number]",
+                "tone": "lav",
+                "text": "To say the year."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Aunt Bảy bought a house in 2015.",
+              "vi": "Cô Bảy mua nhà vào {{năm::lav}} 2015."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Ann went to Sài Gòn in 2018",
+              "vi": "Ann đi Sài Gòn vào {{năm::lav}} 2018."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "sinh",
+                  "en": "To bear, to be born",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I was born in 1998.",
+              "vi": "Mình sinh vào {{năm::lav}} 1998."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ngàn",
+                  "en": "Thousand",
+                  "tone": "yellow"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Nam was born on the 21st of April, 2000.",
+              "vi": "Nam sinh vào {{ngày::pink}} hai mươi mốt {{tháng::blue}} Tư, {{năm::lav}} hai {{ngàn::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Ngàn lẻ",
+                "tone": "yellow",
+                "text": "To read numbers just over 1,000 where the tens digit is zero (such as 1,001 or 2005), we use “Ngàn lẻ” (which means “a thousand and...”)"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "2001",
+              "vi": "Hai {{ngàn lẻ::yellow}} một"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "2004",
+              "vi": "Hai {{ngàn lẻ::yellow}} tư / Hai {{ngàn lẻ::yellow}} bốn"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I was born in 2005.",
+              "vi": "Mình sinh vào {{năm::lav}} hai {{ngàn lẻ::yellow}} năm."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Thanh was born in September, 2003.",
+              "vi": "Thanh sinh vào {{tháng::blue}} Chín, {{năm::lav}} hai {{ngàn lẻ::yellow}} ba."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Giang was born on the 17th of June, 2009",
+              "vi": "Giang sinh vào {{ngày::pink}} mười bảy {{tháng::blue}} Sáu, {{năm::lav}} hai {{ngàn lẻ::yellow}} chín."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "may",
+      "titleVi": "Ngày/Tháng/Năm mấy?",
+      "titleEn": "Asking with “mấy”",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "may",
+          "label": "Ngày/Tháng/Năm mấy?",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "ASKING ABOUT AN UNKNOWN NUMBER",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "“{{Mấy::pink}}” is used to ask about an unknown number or ordinal number.",
+                  "en": "“{{Mấy::pink}}” is used to ask about an unknown number or ordinal number."
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ngày mấy?",
+                  "en": "What date?",
+                  "tone": "pink"
+                },
+                {
+                  "vi": "tháng mấy?",
+                  "en": "What month?",
+                  "tone": "blue"
+                },
+                {
+                  "vi": "năm mấy?",
+                  "en": "What year?",
+                  "tone": "lav"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What date is today?",
+              "vi": "Hôm nay là {{ngày mấy::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What date was yesterday?",
+              "vi": "Hôm qua là {{ngày mấy::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What date did you go to Canada?",
+              "vi": "Bạn đi Canada vào {{ngày mấy::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I went to Canada on the 5th.",
+              "vi": "Mình đi Canada vào ngày năm."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What date is tomorrow?",
+              "vi": "Ngày mai là {{ngày mấy::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Tomorrow is the 19th.",
+              "vi": "Ngày mai là ngày mười chín."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What month did you buy the computer?",
+              "vi": "Bạn mua máy tính vào {{tháng mấy::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I bought the computer in April.",
+              "vi": "Mình mua máy tính vào tháng Tư."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What month do you plan to go traveling?",
+              "vi": "Bạn tính đi du lịch vào {{tháng mấy::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I plan to go traveling in December.",
+              "vi": "Mình tính đi du lịch vào tháng Mười Hai."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What year did uncle Quang buy the house?",
+              "vi": "Chú Quang mua nhà vào {{năm mấy::lav}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Uncle Quang bought the house in 2024.",
+              "vi": "Chú Quang mua nhà vào năm 2024."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "What date and what month were you born?",
+              "vi": "Bạn sinh vào {{ngày mấy::pink}} {{tháng mấy::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I was born on the 20th of May.",
+              "vi": "Mình sinh vào ngày hai mươi tháng Năm."
             }
           ]
         }
@@ -439,21 +471,176 @@
           "hideLabel": true,
           "exercises": [
             {
-              "type": "audioChoice",
-              "instructionVi": "Nghe và chọn đáp án chính xác.",
-              "instructionEn": "Listen and choose the correct answer.",
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
               "noNum": true,
               "plainNum": true,
               "startAt": 0,
               "items": [
                 {
                   "audio": "audio/b8/{voice}/nghe1_01.mp3",
-                  "options": [
-                    "07:10",
-                    "10:07",
-                    "07:17"
-                  ],
-                  "answer": "a"
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "ngày 5 tháng 10",
+                      "5 tháng 10"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_02.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "ngày 15 tháng 1",
+                      "15 tháng 1"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_03.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "ngày 9 tháng 4",
+                      "9 tháng 4"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_04.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "ngày 31 tháng 12",
+                      "31 tháng 12"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 4,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_05.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "ngày 20 tháng 2",
+                      "20 tháng 2"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 5,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_06.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "ngày 14 tháng 8",
+                      "14 tháng 8"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 6,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_07.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "tháng 3 năm 2024"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "26ch",
+              "instructionVi": "Nghe và viết ngày tháng.",
+              "instructionEn": "Listen and write the date.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 7,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe1_08.mp3",
+                  "template": "{0}",
+                  "answers": [
+                    [
+                      "tháng 6 năm 2025"
+                    ]
+                  ]
                 }
               ]
             },
@@ -461,16 +648,17 @@
               "type": "audioChoice",
               "instructionVi": "Nghe và chọn đáp án chính xác.",
               "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
               "noNum": true,
               "plainNum": true,
-              "startAt": 1,
+              "startAt": 0,
               "items": [
                 {
-                  "audio": "audio/b8/{voice}/nghe1_02.mp3",
+                  "audio": "audio/b8/{voice}/nghe2_01.mp3",
                   "options": [
-                    "12:45",
-                    "12:54",
-                    "04:12"
+                    "12/6",
+                    "21/6",
+                    "21/7"
                   ],
                   "answer": "b"
                 }
@@ -480,16 +668,57 @@
               "type": "audioChoice",
               "instructionVi": "Nghe và chọn đáp án chính xác.",
               "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe2_02.mp3",
+                  "options": [
+                    "15/8/2010",
+                    "15/8/2000",
+                    "15/9/2000"
+                  ],
+                  "answer": "b"
+                }
+              ]
+            },
+            {
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
               "noNum": true,
               "plainNum": true,
               "startAt": 2,
               "items": [
                 {
-                  "audio": "audio/b8/{voice}/nghe1_03.mp3",
+                  "audio": "audio/b8/{voice}/nghe2_03.mp3",
                   "options": [
-                    "08:30",
-                    "05:30",
-                    "20:30"
+                    "24/4/2001",
+                    "14/4/2001",
+                    "14/4/2011"
+                  ],
+                  "answer": "c"
+                }
+              ]
+            },
+            {
+              "type": "audioChoice",
+              "instructionVi": "Nghe và chọn đáp án chính xác.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "items": [
+                {
+                  "audio": "audio/b8/{voice}/nghe2_04.mp3",
+                  "options": [
+                    "31/12/2020",
+                    "30/12/2021",
+                    "31/11/2020"
                   ],
                   "answer": "a"
                 }
@@ -499,238 +728,19 @@
               "type": "audioChoice",
               "instructionVi": "Nghe và chọn đáp án chính xác.",
               "instructionEn": "Listen and choose the correct answer.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 3,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe1_04.mp3",
-                  "options": [
-                    "02:15",
-                    "02:25",
-                    "14:25"
-                  ],
-                  "answer": "c"
-                }
-              ]
-            },
-            {
-              "type": "audioChoice",
-              "instructionVi": "Nghe và chọn đáp án chính xác.",
-              "instructionEn": "Listen and choose the correct answer.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 4,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe1_05.mp3",
-                  "options": [
-                    "12:25",
-                    "12:52",
-                    "00:25"
-                  ],
-                  "answer": "c"
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "34ch",
-              "instructionVi": "Nghe và viết giờ.",
-              "instructionEn": "Listen and write the time.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 0,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe2_01.mp3",
-                  "template": "{0}",
-                  "answers": [
-                    [
-                      "tám giờ mười phút sáng",
-                      "tám giờ mười sáng"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "34ch",
-              "instructionVi": "Nghe và viết giờ.",
-              "instructionEn": "Listen and write the time.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 1,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe2_02.mp3",
-                  "template": "{0}",
-                  "answers": [
-                    [
-                      "ba giờ hai lăm phút chiều",
-                      "ba giờ hai mươi lăm chiều",
-                      "ba giờ hai mươi lăm phút chiều",
-                      "ba giờ hai lăm chiều"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "34ch",
-              "instructionVi": "Nghe và viết giờ.",
-              "instructionEn": "Listen and write the time.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 2,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe2_03.mp3",
-                  "template": "{0}",
-                  "answers": [
-                    [
-                      "mười hai giờ mười bốn phút trưa",
-                      "mười hai giờ mười bốn trưa"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "34ch",
-              "instructionVi": "Nghe và viết giờ.",
-              "instructionEn": "Listen and write the time.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 3,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe2_04.mp3",
-                  "template": "{0}",
-                  "answers": [
-                    [
-                      "bốn rưỡi chiều",
-                      "bốn giờ ba mươi chiều",
-                      "bốn giờ ba mươi phút chiều",
-                      "bốn giờ rưỡi chiều"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "34ch",
-              "instructionVi": "Nghe và viết giờ.",
-              "instructionEn": "Listen and write the time.",
+              "num": 1,
               "noNum": true,
               "plainNum": true,
               "startAt": 4,
               "items": [
                 {
                   "audio": "audio/b8/{voice}/nghe2_05.mp3",
-                  "template": "{0}",
-                  "answers": [
-                    [
-                      "chín giờ bốn ba phút tối",
-                      "chín giờ bốn mươi ba tối",
-                      "chín giờ bốn mươi ba phút tối",
-                      "chín giờ bốn ba tối"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "16ch",
-              "instructionVi": "Nghe và trả lời câu hỏi.",
-              "instructionEn": "Listen and answer the questions.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 0,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe3_01.mp3",
-                  "template": "Bây giờ là mấy giờ? {0}",
-                  "answers": [
-                    [
-                      "10:42",
-                      "10h42",
-                      "10 giờ 42",
-                      "mười giờ bốn mươi hai",
-                      "mười giờ bốn mươi hai phút",
-                      "mười giờ bốn hai",
-                      "mười giờ bốn hai phút"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "16ch",
-              "instructionVi": "Nghe và trả lời câu hỏi.",
-              "instructionEn": "Listen and answer the questions.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 1,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe3_02.mp3",
-                  "template": "Hiền đi làm lúc mấy giờ? {0}",
-                  "answers": [
-                    [
-                      "7:00",
-                      "07:00",
-                      "7h00",
-                      "07h00",
-                      "7 giờ 0",
-                      "07 giờ 00",
-                      "7h",
-                      "7 giờ",
-                      "07h",
-                      "bảy giờ",
-                      "bảy giờ sáng"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "audioFill",
-              "blankWidth": "16ch",
-              "instructionVi": "Nghe và trả lời câu hỏi.",
-              "instructionEn": "Listen and answer the questions.",
-              "noNum": true,
-              "plainNum": true,
-              "startAt": 2,
-              "items": [
-                {
-                  "audio": "audio/b8/{voice}/nghe3_03.mp3",
-                  "template": "Hôm qua cô Tư đi ngủ lúc mấy giờ? {0}",
-                  "answers": [
-                    [
-                      "23:30",
-                      "23h30",
-                      "23 giờ 30",
-                      "mười một giờ ba mươi",
-                      "mười một giờ ba mươi phút",
-                      "mười một rưỡi",
-                      "mười một giờ rưỡi",
-                      "mười một giờ ba mươi đêm",
-                      "mười một giờ ba mươi tối",
-                      "mười một giờ ba mươi phút đêm",
-                      "mười một giờ ba mươi phút tối",
-                      "mười một rưỡi đêm",
-                      "mười một rưỡi tối",
-                      "mười một giờ rưỡi đêm",
-                      "mười một giờ rưỡi tối"
-                    ]
-                  ]
+                  "options": [
+                    "5/10/2026",
+                    "15/10/2026",
+                    "5/11/2026"
+                  ],
+                  "answer": "c"
                 }
               ]
             }
@@ -751,9 +761,9 @@
             {
               "type": "summary",
               "noNum": true,
-              "title": "Bây giờ là mấy giờ?",
+              "title": "Sinh nhật của bạn là ngày mấy?",
               "titleEm": "tổng hợp",
-              "desc": "Tell the time, ask what time, say when an action happens, and name the parts of the day.",
+              "desc": "Say the day, month, and year, talk about plans and birthdays, and ask about dates.",
               "audio": "audio/b8/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
@@ -763,52 +773,52 @@
                       "group": "Từ vựng · Vocabulary"
                     },
                     {
-                      "vi": "giờ",
-                      "en": "hour, o'clock"
+                      "vi": "ngày",
+                      "en": "day"
                     },
                     {
-                      "vi": "bây giờ",
-                      "en": "now"
+                      "vi": "tháng",
+                      "en": "month"
                     },
                     {
-                      "vi": "lúc",
-                      "en": "at"
+                      "vi": "năm",
+                      "en": "year"
                     },
                     {
-                      "vi": "mấy giờ",
-                      "en": "what time"
+                      "vi": "vào",
+                      "en": "on, at a time"
                     },
                     {
-                      "vi": "phút",
-                      "en": "minute"
+                      "vi": "tính",
+                      "en": "to plan to do something"
                     },
                     {
-                      "vi": "rưỡi",
-                      "en": "half past"
+                      "vi": "mua",
+                      "en": "to buy"
                     },
                     {
-                      "vi": "sáng",
-                      "en": "morning"
+                      "vi": "điện thoại",
+                      "en": "phone"
                     },
                     {
-                      "vi": "trưa",
-                      "en": "noon"
+                      "vi": "máy tính",
+                      "en": "computer"
                     },
                     {
-                      "vi": "chiều",
-                      "en": "afternoon"
+                      "vi": "sinh",
+                      "en": "to be born"
                     },
                     {
-                      "vi": "tối",
-                      "en": "evening"
+                      "vi": "ngàn",
+                      "en": "thousand"
                     },
                     {
-                      "vi": "đêm",
-                      "en": "night"
+                      "vi": "ngàn lẻ",
+                      "en": "a thousand and ..."
                     },
                     {
-                      "vi": "có hẹn với",
-                      "en": "to have an appointment with someone"
+                      "vi": "mấy",
+                      "en": "how many, which (unknown number)"
                     }
                   ]
                 },
@@ -817,33 +827,33 @@
                   "label": "Ngữ pháp · Grammar",
                   "rows": [
                     {
-                      "vi": "[Number] + {{giờ::pink}} (+ [Number] + {{phút::lav}}) + {{sáng::pink}} / {{trưa::blue}} / {{chiều::lav}} / {{tối::green}}",
-                      "en": "Tell the time and the part of the day. “7 AM” = 7 giờ sáng.",
+                      "vi": "{{Ngày::pink}} + [Number]",
+                      "en": "The day of the month. “the 2nd” = ngày hai.",
                       "play": false
                     },
                     {
-                      "vi": "[Number] {{giờ::pink}} + {{rưỡi::pink}}",
-                      "en": "Half past the hour. “Half past 5” = 5 giờ rưỡi.",
+                      "vi": "{{Tháng::blue}} + [Number]",
+                      "en": "The month of the year. “March” = tháng Ba.",
                       "play": false
                     },
                     {
-                      "vi": "Bây giờ là {{mấy giờ::pink}}?",
-                      "en": "Ask what time it is now.",
+                      "vi": "{{Năm::lav}} + [Number]",
+                      "en": "The year. “2015” = năm 2015.",
                       "play": false
                     },
                     {
-                      "vi": "Bây giờ là + [Time]",
-                      "en": "Say what time it is now. “Now it is 6 o'clock.”",
+                      "vi": "[Subject] + {{tính::green}} + [Action]",
+                      "en": "Plan to do something. “I plan to go to Hà Nội.”",
                       "play": false
                     },
                     {
-                      "vi": "[Verb] + {{lúc::pink}} {{mấy giờ::pink}}?",
-                      "en": "Ask what time an action happens. “What time do you go to work?”",
+                      "vi": "{{Ngày mấy::pink}}? / {{Tháng mấy::blue}}? / {{Năm mấy::lav}}?",
+                      "en": "Ask what date / month / year. “What date is today?”",
                       "play": false
                     },
                     {
-                      "vi": "[Verb] + {{lúc::pink}} + [Time]",
-                      "en": "Say what time an action happens. “I eat breakfast at 7 o'clock.”",
+                      "vi": "{{hai ngàn lẻ::yellow}} + [Number]",
+                      "en": "Years just over 2000. “2005” = hai ngàn lẻ năm.",
                       "play": false
                     }
                   ],
@@ -854,43 +864,35 @@
                   "label": "Ví dụ · Examples",
                   "items": [
                     {
-                      "vi": "Bây giờ là mấy giờ?",
-                      "en": "What time is it now?"
+                      "vi": "Mình đi du lịch vào ngày mười bốn.",
+                      "en": "I went traveling on the 14th."
                     },
                     {
-                      "vi": "Bây giờ là 6 giờ.",
-                      "en": "Now it is 6 o'clock."
+                      "vi": "Mình tính đi Sài Gòn vào tháng Bảy.",
+                      "en": "I plan to go to Sài Gòn in July."
                     },
                     {
-                      "vi": "Bạn đi làm lúc mấy giờ?",
-                      "en": "What time do you go to work?"
+                      "vi": "Cô Bảy mua nhà vào năm 2015.",
+                      "en": "Aunt Bảy bought a house in 2015."
                     },
                     {
-                      "vi": "Mình đi làm lúc 9 giờ.",
-                      "en": "I go to work at 9 o'clock."
+                      "vi": "Hôm nay là ngày mấy?",
+                      "en": "What date is today?"
                     },
                     {
-                      "vi": "Mình tới sân bay lúc 7 giờ 40.",
-                      "en": "I arrived at the airport at 7:40."
+                      "vi": "Bạn sinh vào ngày mấy tháng mấy? — Mình sinh vào ngày hai mươi tháng Năm.",
+                      "en": "What date and what month were you born? — I was born on the 20th of May."
                     },
                     {
-                      "vi": "Hôm nay mình đi làm lúc 8 giờ 15 phút sáng.",
-                      "en": "Today I went to work at 8:15 AM."
-                    },
-                    {
-                      "vi": "Mình thường tập thể dục lúc 3 giờ rưỡi chiều.",
-                      "en": "I often exercise at 3:30 PM."
-                    },
-                    {
-                      "vi": "Trang thường đi ngủ lúc 12 giờ đêm.",
-                      "en": "Trang often goes to sleep at 12 night."
+                      "vi": "Mình sinh vào năm hai ngàn lẻ năm.",
+                      "en": "I was born in 2005."
                     }
                   ]
                 },
                 {
                   "kind": "tip",
                   "label": "Mẹo · Tip",
-                  "text": "“{{phút}}” is optional when telling time: {{4 giờ 15}} = {{4 giờ 15 phút}}. After {{giờ}}, add {{rưỡi}} for half past: {{5 giờ rưỡi}}."
+                  "text": "April is {{tháng Tư}} (not tháng Bốn). Years just over 2000 use {{ngàn lẻ}}: {{hai ngàn lẻ năm}} = 2005."
                 }
               ],
               "pdf": "pdf/b8-tong-hop.pdf"
@@ -898,10 +900,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "noi",
+      "titleVi": "Luyện tập",
+      "titleEn": "Practice",
+      "subtopics": [
+        {
+          "id": "noi",
+          "label": "Luyện tập",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "openAnswer",
+              "instructionVi": "Trả lời các câu hỏi sau:",
+              "instructionEn": "Answer the following questions:",
+              "items": [
+                {
+                  "question": "Bạn sinh vào ngày mấy tháng mấy?"
+                },
+                {
+                  "question": "Bạn sinh vào năm mấy?"
+                },
+                {
+                  "question": "Bạn tính đi du lịch vào tháng mấy?"
+                }
+              ],
+              "num": 1,
+              "noNum": true
+            }
+          ]
+        }
+      ]
     }
   ],
   "_archive": {
-    "note": "Noi dung cu cua bai 8 (truoc khi lam lai). App bo qua.",
+    "note": "Noi dung cu cua bai 7 (truoc khi lam lai). App bo qua.",
     "sections": [
       {
         "id": "phat-am",
@@ -909,11 +943,12 @@
         "titleEn": "Pronunciation",
         "subtopics": [
           {
-            "id": "ay",
-            "label": "Âm \"ay\", \"ây\"",
+            "id": "anh",
+            "label": "Âm \"anh\", \"ênh\", \"inh\"",
             "exercises": [
               {
                 "type": "sounds",
+                "num": 1,
                 "instructionVi": "Nghe và lặp lại các vần sau.",
                 "instructionEn": "Listen and repeat the following sounds.",
                 "layout": "rows",
@@ -923,13 +958,13 @@
                       "tone": "yellow",
                       "rows": [
                         [
-                          "ay",
-                          "bay",
-                          "máy",
-                          "này",
-                          "nhảy",
-                          "nãy",
-                          "dạy"
+                          "anh",
+                          "canh",
+                          "bánh",
+                          "hành",
+                          "rảnh",
+                          "mãnh",
+                          "lạnh"
                         ]
                       ]
                     },
@@ -937,64 +972,67 @@
                       "tone": "pink",
                       "rows": [
                         [
-                          "ây",
-                          "mây",
-                          "ấy",
-                          "thầy",
-                          "tẩy",
-                          "dậy"
+                          "ênh",
+                          "chênh",
+                          "bệnh"
+                        ]
+                      ]
+                    },
+                    {
+                      "tone": "blue",
+                      "rows": [
+                        [
+                          "inh",
+                          "xinh",
+                          "tính",
+                          "mình",
+                          "nhỉnh",
+                          "lĩnh",
+                          "định"
                         ]
                       ]
                     }
                   ]
                 ],
-                "num": 1,
                 "audio": "audio/b8/{voice}/pron_{key}.mp3"
               },
               {
                 "type": "repeatSentences",
+                "num": 2,
                 "instructionVi": "Nghe và đọc lại các câu sau.",
                 "instructionEn": "Listen and repeat the following sentences.",
                 "items": [
                   {
-                    "text": "Cây này rất cao.",
+                    "text": "Anh Minh ăn bánh.",
                     "audio": "audio/b8/{voice}/ex2_01.mp3"
                   },
                   {
-                    "text": "Hãy chạy thật nhanh.",
+                    "text": "Hình như trời lạnh hơn.",
                     "audio": "audio/b8/{voice}/ex2_02.mp3"
                   },
                   {
-                    "text": "Thầy Châu dạy rất hay.",
+                    "text": "Trinh đi nhanh tới bệnh viện.",
                     "audio": "audio/b8/{voice}/ex2_03.mp3"
                   },
                   {
-                    "text": "Hôm nay mây bay đầy trời.",
+                    "text": "Sáng mình thường ăn bánh canh.",
                     "audio": "audio/b8/{voice}/ex2_04.mp3"
                   },
                   {
-                    "text": "Hôm nay mình ngủ dậy lúc bảy giờ.",
+                    "text": "Linh thích uống nước chanh lạnh.",
                     "audio": "audio/b8/{voice}/ex2_05.mp3"
-                  },
-                  {
-                    "text": "Mấy ngày nay thay đổi rất nhiều.",
-                    "audio": "audio/b8/{voice}/ex2_06.mp3"
-                  },
-                  {
-                    "text": "Cô Bảy may váy mới cho bé Mây.",
-                    "audio": "audio/b8/{voice}/ex2_07.mp3"
                   }
-                ],
-                "num": 2
+                ]
               }
             ]
           },
           {
-            "id": "d-gi",
-            "label": "Phụ âm \"d\", \"gi\"",
+            "id": "nh",
+            "label": "Phụ âm \"nh\"",
             "exercises": [
               {
                 "type": "sounds",
+                "num": 3,
                 "instructionVi": "Nghe và lặp lại các âm sau.",
                 "instructionEn": "Listen and repeat the following sounds.",
                 "layout": "rows",
@@ -1004,82 +1042,87 @@
                       "tone": "yellow",
                       "rows": [
                         [
-                          "d",
-                          "da",
-                          "dân",
-                          "dặn",
-                          "dư"
-                        ]
-                      ]
-                    },
-                    {
-                      "tone": "yellow",
-                      "rows": [
+                          "nhà",
+                          "nhẹ",
+                          "nhỏ",
+                          "nhô",
+                          "nhú"
+                        ],
                         [
-                          "dậy",
-                          "dạy",
-                          "dòng",
-                          "dưa",
-                          "dâu"
-                        ]
-                      ]
-                    },
-                    {
-                      "tone": "pink",
-                      "rows": [
+                          "như",
+                          "nhân",
+                          "nhắn",
+                          "nhện",
+                          "nhịn"
+                        ],
                         [
-                          "gi",
-                          "giá",
-                          "giỏ",
-                          "giờ",
-                          "giận"
-                        ]
-                      ]
-                    },
-                    {
-                      "tone": "pink",
-                      "rows": [
-                        [
-                          "giày",
-                          "giấy",
-                          "giang",
-                          "giống",
-                          "giàu"
+                          "nhón",
+                          "nhún",
+                          "nhàng",
+                          "nhung",
+                          "nhưng"
                         ]
                       ]
                     }
                   ]
                 ],
-                "num": 3,
-                "audio": "audio/b8/{voice}/pron_dgi_{key}.mp3"
+                "audio": "audio/b8/{voice}/pron_nh_{key}.mp3"
               },
               {
                 "type": "repeatSentences",
+                "num": 4,
                 "instructionVi": "Nghe và đọc lại các câu sau.",
                 "instructionEn": "Listen and repeat the following sentences.",
                 "items": [
                   {
-                    "text": "Dì đưa Giang mua giày.",
-                    "audio": "audio/b8/{voice}/ex4_01.mp3"
+                    "text": "Anh Minh ăn bánh.",
+                    "audio": "audio/b8/{voice}/ex2_01.mp3"
                   },
                   {
-                    "text": "Dũng đưa dì Giang đi chợ.",
-                    "audio": "audio/b8/{voice}/ex4_02.mp3"
+                    "text": "Hình như trời lạnh hơn.",
+                    "audio": "audio/b8/{voice}/ex2_02.mp3"
                   },
                   {
-                    "text": "Danh giúp dì dọn đồ vô giỏ.",
-                    "audio": "audio/b8/{voice}/ex4_03.mp3"
+                    "text": "Trinh đi nhanh tới bệnh viện.",
+                    "audio": "audio/b8/{voice}/ex2_03.mp3"
                   },
                   {
-                    "text": "Duy dạy Dương đọc tiếng Việt.",
-                    "audio": "audio/b8/{voice}/ex4_04.mp3"
+                    "text": "Sáng mình thường ăn bánh canh.",
+                    "audio": "audio/b8/{voice}/ex2_04.mp3"
                   },
                   {
-                    "text": "Diệp đi dạo với Diễm rồi đi mua dừa.",
-                    "audio": "audio/b8/{voice}/ex4_05.mp3"
+                    "text": "Linh thích uống nước chanh lạnh.",
+                    "audio": "audio/b8/{voice}/ex2_05.mp3"
                   }
-                ],
-                "num": 4
+                ]
+              },
+              {
+                "type": "repeatSentences",
+                "num": 5,
+                "instructionVi": "Nghe và đọc lại các câu sau.",
+                "instructionEn": "Listen and repeat the following sentences.",
+                "items": [
+                  {
+                    "text": "Nhi thường nhớ nhà.",
+                    "audio": "audio/b8/{voice}/ex5_01.mp3"
+                  },
+                  {
+                    "text": "Nhà này hơi nhiều nhện.",
+                    "audio": "audio/b8/{voice}/ex5_02.mp3"
+                  },
+                  {
+                    "text": "Nhà của Nhung hơi nhỏ.",
+                    "audio": "audio/b8/{voice}/ex5_03.mp3"
+                  },
+                  {
+                    "text": "Bước nhảy của nhân vật rất nhịp nhàng.",
+                    "audio": "audio/b8/{voice}/ex5_04.mp3"
+                  },
+                  {
+                    "text": "Công việc nhân viên nhà hàng không nhẹ nhàng.",
+                    "audio": "audio/b8/{voice}/ex5_05.mp3"
+                  }
+                ]
               }
             ]
           }
@@ -1091,241 +1134,671 @@
         "titleEn": "Vocabulary",
         "subtopics": [
           {
-            "id": "gio",
-            "label": "Giờ",
+            "id": "ngay",
+            "label": "Ngày",
             "exercises": [
               {
                 "type": "photoVocab",
-                "columns": 3,
-                "highlight": [
-                  "giờ",
-                  "phút",
-                  "rưỡi",
-                  "sáng",
-                  "trưa",
-                  "chiều",
-                  "tối",
-                  "đêm"
-                ],
+                "num": 6,
                 "instructionVi": "Nhìn vào hình và nghe từ vựng.",
                 "instructionEn": "Look at the photos and listen to the words.",
+                "columns": 4,
                 "items": [
                   {
-                    "img": "images/b8/gio/clock_0100.svg",
-                    "big": "01:00",
-                    "caption": "Một giờ sáng",
-                    "audio": "audio/b8/{voice}/vocab_gio_0100.mp3"
+                    "big": "1",
+                    "caption": "Ngày một",
+                    "audio": "audio/b8/{voice}/vocab_ngay_01.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_2330.svg",
-                    "big": "23:30",
-                    "caption": "Mười một giờ ba mươi phút đêm / mười một rưỡi đêm",
-                    "audio": "audio/b8/{voice}/vocab_gio_2330.mp3"
+                    "big": "2",
+                    "caption": "Ngày hai",
+                    "audio": "audio/b8/{voice}/vocab_ngay_02.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_0515.svg",
-                    "big": "05:15",
-                    "caption": "Năm giờ mười lăm phút sáng",
-                    "audio": "audio/b8/{voice}/vocab_gio_0515.mp3"
+                    "big": "3",
+                    "caption": "Ngày ba",
+                    "audio": "audio/b8/{voice}/vocab_ngay_03.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_0805.svg",
-                    "big": "08:05",
-                    "caption": "Tám giờ năm phút sáng",
-                    "audio": "audio/b8/{voice}/vocab_gio_0805.mp3"
+                    "big": "4",
+                    "caption": "Ngày bốn",
+                    "audio": "audio/b8/{voice}/vocab_ngay_04.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_1027.svg",
-                    "big": "10:27",
-                    "caption": "Mười giờ hai bảy phút sáng",
-                    "audio": "audio/b8/{voice}/vocab_gio_1027.mp3"
+                    "big": "5",
+                    "caption": "Ngày năm",
+                    "audio": "audio/b8/{voice}/vocab_ngay_05.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_1128.svg",
-                    "big": "11:28",
-                    "caption": "Mười một giờ hai tám phút trưa",
-                    "audio": "audio/b8/{voice}/vocab_gio_1128.mp3"
+                    "big": "6",
+                    "caption": "Ngày sáu",
+                    "audio": "audio/b8/{voice}/vocab_ngay_06.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_1230.svg",
-                    "big": "12:30",
-                    "caption": "Mười hai giờ ba mươi phút trưa / mười hai rưỡi trưa",
-                    "audio": "audio/b8/{voice}/vocab_gio_1230.mp3"
+                    "big": "7",
+                    "caption": "Ngày bảy",
+                    "audio": "audio/b8/{voice}/vocab_ngay_07.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_1314.svg",
-                    "big": "13:14",
-                    "caption": "Một giờ mười bốn phút trưa",
-                    "audio": "audio/b8/{voice}/vocab_gio_1314.mp3"
+                    "big": "8",
+                    "caption": "Ngày tám",
+                    "audio": "audio/b8/{voice}/vocab_ngay_08.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_1445.svg",
-                    "big": "14:45",
-                    "caption": "Hai giờ bốn lăm phút chiều",
-                    "audio": "audio/b8/{voice}/vocab_gio_1445.mp3"
+                    "big": "9",
+                    "caption": "Ngày chín",
+                    "audio": "audio/b8/{voice}/vocab_ngay_09.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_1636.svg",
-                    "big": "16:36",
-                    "caption": "Bốn giờ ba sáu phút chiều",
-                    "audio": "audio/b8/{voice}/vocab_gio_1636.mp3"
+                    "big": "10",
+                    "caption": "Ngày mười",
+                    "audio": "audio/b8/{voice}/vocab_ngay_10.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_1800.svg",
-                    "big": "18:00",
-                    "caption": "Sáu giờ tối",
-                    "audio": "audio/b8/{voice}/vocab_gio_1800.mp3"
+                    "big": "11",
+                    "caption": "Ngày mười một",
+                    "audio": "audio/b8/{voice}/vocab_ngay_11.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_2012.svg",
-                    "big": "20:12",
-                    "caption": "Tám giờ mười hai phút tối",
-                    "audio": "audio/b8/{voice}/vocab_gio_2012.mp3"
+                    "big": "12",
+                    "caption": "Ngày mười hai",
+                    "audio": "audio/b8/{voice}/vocab_ngay_12.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_2253.svg",
-                    "big": "22:53",
-                    "caption": "Mười giờ năm ba phút tối",
-                    "audio": "audio/b8/{voice}/vocab_gio_2253.mp3"
+                    "big": "13",
+                    "caption": "Ngày mười ba",
+                    "audio": "audio/b8/{voice}/vocab_ngay_13.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_2325.svg",
-                    "big": "23:25",
-                    "caption": "Mười một giờ hai lăm phút đêm",
-                    "audio": "audio/b8/{voice}/vocab_gio_2325.mp3"
+                    "big": "14",
+                    "caption": "Ngày mười bốn",
+                    "audio": "audio/b8/{voice}/vocab_ngay_14.mp3"
                   },
                   {
-                    "img": "images/b8/gio/clock_0030.svg",
-                    "big": "00:30",
-                    "caption": "Mười hai rưỡi đêm",
-                    "audio": "audio/b8/{voice}/vocab_gio_0030.mp3"
+                    "big": "15",
+                    "caption": "Ngày mười lăm",
+                    "audio": "audio/b8/{voice}/vocab_ngay_15.mp3"
+                  },
+                  {
+                    "big": "16",
+                    "caption": "Ngày mười sáu",
+                    "audio": "audio/b8/{voice}/vocab_ngay_16.mp3"
+                  },
+                  {
+                    "big": "17",
+                    "caption": "Ngày mười bảy",
+                    "audio": "audio/b8/{voice}/vocab_ngay_17.mp3"
+                  },
+                  {
+                    "big": "18",
+                    "caption": "Ngày mười tám",
+                    "audio": "audio/b8/{voice}/vocab_ngay_18.mp3"
+                  },
+                  {
+                    "big": "19",
+                    "caption": "Ngày mười chín",
+                    "audio": "audio/b8/{voice}/vocab_ngay_19.mp3"
+                  },
+                  {
+                    "big": "20",
+                    "caption": "Ngày hai mươi",
+                    "audio": "audio/b8/{voice}/vocab_ngay_20.mp3"
+                  },
+                  {
+                    "big": "21",
+                    "caption": "Ngày hai mươi mốt",
+                    "audio": "audio/b8/{voice}/vocab_ngay_21.mp3"
+                  },
+                  {
+                    "big": "22",
+                    "caption": "Ngày hai mươi hai",
+                    "audio": "audio/b8/{voice}/vocab_ngay_22.mp3"
+                  },
+                  {
+                    "big": "23",
+                    "caption": "Ngày hai mươi ba",
+                    "audio": "audio/b8/{voice}/vocab_ngay_23.mp3"
+                  },
+                  {
+                    "big": "24",
+                    "caption": "Ngày hai mươi tư",
+                    "audio": "audio/b8/{voice}/vocab_ngay_24.mp3"
+                  },
+                  {
+                    "big": "25",
+                    "caption": "Ngày hai mươi lăm",
+                    "audio": "audio/b8/{voice}/vocab_ngay_25.mp3"
+                  },
+                  {
+                    "big": "26",
+                    "caption": "Ngày hai mươi sáu",
+                    "audio": "audio/b8/{voice}/vocab_ngay_26.mp3"
+                  },
+                  {
+                    "big": "27",
+                    "caption": "Ngày hai mươi bảy",
+                    "audio": "audio/b8/{voice}/vocab_ngay_27.mp3"
+                  },
+                  {
+                    "big": "28",
+                    "caption": "Ngày hai mươi tám",
+                    "audio": "audio/b8/{voice}/vocab_ngay_28.mp3"
+                  },
+                  {
+                    "big": "29",
+                    "caption": "Ngày hai mươi chín",
+                    "audio": "audio/b8/{voice}/vocab_ngay_29.mp3"
+                  },
+                  {
+                    "big": "30",
+                    "caption": "Ngày ba mươi",
+                    "audio": "audio/b8/{voice}/vocab_ngay_30.mp3"
+                  },
+                  {
+                    "big": "31",
+                    "caption": "Ngày ba mươi mốt",
+                    "audio": "audio/b8/{voice}/vocab_ngay_31.mp3"
                   }
                 ],
-                "num": 5
+                "highlight": [
+                  "mốt",
+                  "tư",
+                  "lăm",
+                  "lẻ"
+                ]
               },
               {
                 "type": "audioFill",
-                "blankWidth": "30ch",
-                "instructionVi": "Đọc giờ bằng tiếng Việt.",
-                "instructionEn": "Read the time in Vietnamese.",
+                "blankWidth": "16ch",
+                "instructionVi": "Đọc các số sau bằng tiếng Việt.",
+                "instructionEn": "Read the following numbers in Vietnamese.",
                 "items": [
                   {
-                    "template": "06:00 → {0} sáng.",
+                    "template": "12 → {0}",
                     "answers": [
                       [
-                        "sáu giờ"
+                        "mười hai"
                       ]
                     ]
                   },
                   {
-                    "template": "09:15 → {0} sáng.",
+                    "template": "20 → {0}",
                     "answers": [
                       [
-                        "chín giờ mười lăm",
-                        "chín giờ mười lăm phút"
+                        "hai mươi"
                       ]
                     ]
                   },
                   {
-                    "template": "11:30 → {0} trưa.",
+                    "template": "15 → {0}",
                     "answers": [
                       [
-                        "mười một giờ ba mươi",
-                        "mười một giờ ba mươi phút",
-                        "mười một rưỡi",
-                        "mười một giờ rưỡi"
+                        "mười lăm"
                       ]
                     ]
                   },
                   {
-                    "template": "13:18 → {0} trưa.",
+                    "template": "8 → {0}",
                     "answers": [
                       [
-                        "một giờ mười tám",
-                        "một giờ mười tám phút"
+                        "tám"
                       ]
                     ]
                   },
                   {
-                    "template": "15:24 → {0} chiều.",
+                    "template": "31 → {0}",
                     "answers": [
                       [
-                        "ba giờ hai mươi tư",
-                        "ba giờ hai mươi tư phút",
-                        "ba giờ hai mươi bốn",
-                        "ba giờ hai mươi bốn phút",
-                        "ba giờ hai tư",
-                        "ba giờ hai tư phút",
-                        "ba giờ hai bốn",
-                        "ba giờ hai bốn phút"
+                        "ba mươi mốt",
+                        "ba mươi một"
                       ]
                     ]
                   },
                   {
-                    "template": "17:43 → {0} chiều.",
+                    "template": "24 → {0}",
                     "answers": [
                       [
-                        "năm giờ bốn mươi ba",
-                        "năm giờ bốn mươi ba phút",
-                        "năm giờ bốn ba",
-                        "năm giờ bốn ba phút"
+                        "hai mươi tư",
+                        "hai mươi bốn"
                       ]
                     ]
                   },
                   {
-                    "template": "19:04 → {0} tối.",
+                    "template": "19 → {0}",
                     "answers": [
                       [
-                        "bảy giờ bốn",
-                        "bảy giờ bốn phút",
-                        "bảy giờ lẻ bốn",
-                        "bảy giờ lẻ bốn phút",
-                        "bảy giờ không bốn",
-                        "bảy giờ không bốn phút"
+                        "mười chín"
                       ]
                     ]
                   },
                   {
-                    "template": "21:51 → {0} tối.",
+                    "template": "4 → {0}",
                     "answers": [
                       [
-                        "chín giờ năm mươi mốt",
-                        "chín giờ năm mươi mốt phút",
-                        "chín giờ năm mươi một",
-                        "chín giờ năm mươi một phút",
-                        "chín giờ năm mốt",
-                        "chín giờ năm mốt phút",
-                        "chín giờ năm một",
-                        "chín giờ năm một phút"
+                        "bốn"
                       ]
                     ]
                   },
                   {
-                    "template": "23:09 → {0} đêm.",
+                    "template": "11 → {0}",
                     "answers": [
                       [
-                        "mười một giờ chín",
-                        "mười một giờ chín phút",
-                        "mười một giờ lẻ chín",
-                        "mười một giờ lẻ chín phút",
-                        "mười một giờ không chín",
-                        "mười một giờ không chín phút"
+                        "mười một"
                       ]
                     ]
                   },
                   {
-                    "template": "00:25 → {0} đêm.",
+                    "template": "27 → {0}",
                     "answers": [
                       [
-                        "mười hai giờ hai mươi lăm",
-                        "mười hai giờ hai mươi lăm phút",
-                        "mười hai giờ hai lăm",
-                        "mười hai giờ hai lăm phút"
+                        "hai mươi bảy"
                       ]
                     ]
                   }
                 ],
-                "num": 6
+                "num": 7
+              }
+            ]
+          },
+          {
+            "id": "thang",
+            "label": "Tháng",
+            "exercises": [
+              {
+                "type": "photoVocab",
+                "num": 8,
+                "instructionVi": "Nhìn vào hình và nghe từ vựng.",
+                "instructionEn": "Look at the photos and listen to the words.",
+                "columns": 4,
+                "items": [
+                  {
+                    "big": "1",
+                    "caption": "Tháng một",
+                    "audio": "audio/b8/{voice}/vocab_thang_01.mp3"
+                  },
+                  {
+                    "big": "2",
+                    "caption": "Tháng hai",
+                    "audio": "audio/b8/{voice}/vocab_thang_02.mp3"
+                  },
+                  {
+                    "big": "3",
+                    "caption": "Tháng ba",
+                    "audio": "audio/b8/{voice}/vocab_thang_03.mp3"
+                  },
+                  {
+                    "big": "4",
+                    "caption": "Tháng tư",
+                    "audio": "audio/b8/{voice}/vocab_thang_04.mp3"
+                  },
+                  {
+                    "big": "5",
+                    "caption": "Tháng năm",
+                    "audio": "audio/b8/{voice}/vocab_thang_05.mp3"
+                  },
+                  {
+                    "big": "6",
+                    "caption": "Tháng sáu",
+                    "audio": "audio/b8/{voice}/vocab_thang_06.mp3"
+                  },
+                  {
+                    "big": "7",
+                    "caption": "Tháng bảy",
+                    "audio": "audio/b8/{voice}/vocab_thang_07.mp3"
+                  },
+                  {
+                    "big": "8",
+                    "caption": "Tháng tám",
+                    "audio": "audio/b8/{voice}/vocab_thang_08.mp3"
+                  },
+                  {
+                    "big": "9",
+                    "caption": "Tháng chín",
+                    "audio": "audio/b8/{voice}/vocab_thang_09.mp3"
+                  },
+                  {
+                    "big": "10",
+                    "caption": "Tháng mười",
+                    "audio": "audio/b8/{voice}/vocab_thang_10.mp3"
+                  },
+                  {
+                    "big": "11",
+                    "caption": "Tháng mười một",
+                    "audio": "audio/b8/{voice}/vocab_thang_11.mp3"
+                  },
+                  {
+                    "big": "12",
+                    "caption": "Tháng mười hai",
+                    "audio": "audio/b8/{voice}/vocab_thang_12.mp3"
+                  }
+                ],
+                "highlight": [
+                  "mốt",
+                  "tư",
+                  "lăm",
+                  "lẻ"
+                ]
+              },
+              {
+                "type": "audioFill",
+                "blankWidth": "18ch",
+                "instructionVi": "Đọc các tháng sau bằng tiếng Việt.",
+                "instructionEn": "Read the following months in Vietnamese.",
+                "items": [
+                  {
+                    "template": "June → {0}",
+                    "answers": [
+                      [
+                        "tháng sáu"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "November → {0}",
+                    "answers": [
+                      [
+                        "tháng mười một"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "May → {0}",
+                    "answers": [
+                      [
+                        "tháng năm"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "October → {0}",
+                    "answers": [
+                      [
+                        "tháng mười"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "December → {0}",
+                    "answers": [
+                      [
+                        "tháng mười hai"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "January → {0}",
+                    "answers": [
+                      [
+                        "tháng một"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "March → {0}",
+                    "answers": [
+                      [
+                        "tháng ba"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "February → {0}",
+                    "answers": [
+                      [
+                        "tháng hai"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "September → {0}",
+                    "answers": [
+                      [
+                        "tháng chín"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "April → {0}",
+                    "answers": [
+                      [
+                        "tháng tư",
+                        "tháng bốn"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "August → {0}",
+                    "answers": [
+                      [
+                        "tháng tám"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "July → {0}",
+                    "answers": [
+                      [
+                        "tháng bảy"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 9
+              }
+            ]
+          },
+          {
+            "id": "nam",
+            "label": "Năm",
+            "exercises": [
+              {
+                "type": "photoVocab",
+                "num": 10,
+                "instructionVi": "Nhìn vào hình và nghe từ vựng.",
+                "instructionEn": "Look at the photos and listen to the words.",
+                "columns": 4,
+                "items": [
+                  {
+                    "big": "1900",
+                    "caption": "Một ngàn chín trăm",
+                    "audio": "audio/b8/{voice}/vocab_nam_1900.mp3"
+                  },
+                  {
+                    "big": "1940",
+                    "caption": "Một ngàn chín trăm bốn mươi",
+                    "audio": "audio/b8/{voice}/vocab_nam_1940.mp3"
+                  },
+                  {
+                    "big": "1951",
+                    "caption": "Một ngàn chín trăm năm mươi mốt",
+                    "audio": "audio/b8/{voice}/vocab_nam_1951.mp3"
+                  },
+                  {
+                    "big": "1964",
+                    "caption": "Một ngàn chín trăm sáu mươi tư",
+                    "audio": "audio/b8/{voice}/vocab_nam_1964.mp3"
+                  },
+                  {
+                    "big": "1975",
+                    "caption": "Một ngàn chín trăm bảy mươi lăm",
+                    "audio": "audio/b8/{voice}/vocab_nam_1975.mp3"
+                  },
+                  {
+                    "big": "2000",
+                    "caption": "Hai ngàn",
+                    "audio": "audio/b8/{voice}/vocab_nam_2000.mp3"
+                  },
+                  {
+                    "big": "2001",
+                    "caption": "Hai ngàn không trăm lẻ một",
+                    "audio": "audio/b8/{voice}/vocab_nam_2001.mp3"
+                  },
+                  {
+                    "big": "2005",
+                    "caption": "Hai ngàn không trăm lẻ năm",
+                    "audio": "audio/b8/{voice}/vocab_nam_2005.mp3"
+                  },
+                  {
+                    "big": "2010",
+                    "caption": "Hai ngàn không trăm mười",
+                    "audio": "audio/b8/{voice}/vocab_nam_2010.mp3"
+                  },
+                  {
+                    "big": "2014",
+                    "caption": "Hai ngàn không trăm mười bốn",
+                    "audio": "audio/b8/{voice}/vocab_nam_2014.mp3"
+                  },
+                  {
+                    "big": "2020",
+                    "caption": "Hai ngàn không trăm hai mươi",
+                    "audio": "audio/b8/{voice}/vocab_nam_2020.mp3"
+                  },
+                  {
+                    "big": "2021",
+                    "caption": "Hai ngàn không trăm hai mươi mốt",
+                    "audio": "audio/b8/{voice}/vocab_nam_2021.mp3"
+                  },
+                  {
+                    "big": "2022",
+                    "caption": "Hai ngàn không trăm hai mươi hai",
+                    "audio": "audio/b8/{voice}/vocab_nam_2022.mp3"
+                  },
+                  {
+                    "big": "2023",
+                    "caption": "Hai ngàn không trăm hai mươi ba",
+                    "audio": "audio/b8/{voice}/vocab_nam_2023.mp3"
+                  },
+                  {
+                    "big": "2024",
+                    "caption": "Hai ngàn không trăm hai mươi tư",
+                    "audio": "audio/b8/{voice}/vocab_nam_2024.mp3"
+                  },
+                  {
+                    "big": "2025",
+                    "caption": "Hai ngàn không trăm hai mươi lăm",
+                    "audio": "audio/b8/{voice}/vocab_nam_2025.mp3"
+                  }
+                ],
+                "highlight": [
+                  "mốt",
+                  "tư",
+                  "lăm",
+                  "lẻ"
+                ]
+              },
+              {
+                "type": "audioFill",
+                "blankWidth": "36ch",
+                "instructionVi": "Đọc các năm sau bằng tiếng Việt.",
+                "instructionEn": "Read the following years in Vietnamese.",
+                "items": [
+                  {
+                    "template": "1900 → {0}",
+                    "answers": [
+                      [
+                        "một ngàn chín trăm"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "1975 → {0}",
+                    "answers": [
+                      [
+                        "một ngàn chín trăm bảy mươi lăm"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "1980 → {0}",
+                    "answers": [
+                      [
+                        "một ngàn chín trăm tám mươi"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "1998 → {0}",
+                    "answers": [
+                      [
+                        "một ngàn chín trăm chín mươi tám"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2000 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2001 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn không trăm lẻ một",
+                        "hai ngàn lẻ một"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2010 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn không trăm mười",
+                        "hai ngàn mười"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2015 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn không trăm mười lăm",
+                        "hai ngàn mười lăm"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2020 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn không trăm hai mươi",
+                        "hai ngàn hai mươi"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2024 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn không trăm hai mươi tư",
+                        "hai ngàn hai mươi bốn",
+                        "hai ngàn hai mươi tư",
+                        "hai ngàn không trăm hai mươi bốn"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2025 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn không trăm hai mươi lăm",
+                        "hai ngàn hai mươi lăm"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "2026 → {0}",
+                    "answers": [
+                      [
+                        "hai ngàn không trăm hai mươi sáu",
+                        "hai ngàn hai mươi sáu"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 11
               }
             ]
           }
@@ -1337,192 +1810,191 @@
         "titleEn": "Listening",
         "subtopics": [
           {
-            "id": "gio",
-            "label": "Giờ",
+            "id": "ngay-thang",
+            "label": "Ngày tháng",
             "exercises": [
+              {
+                "type": "audioFill",
+                "blankWidth": "26ch",
+                "instructionVi": "Nghe và viết ngày tháng.",
+                "instructionEn": "Listen and write the date.",
+                "items": [
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_01.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "ngày 5 tháng 10",
+                        "5 tháng 10"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_02.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "ngày 15 tháng 1",
+                        "15 tháng 1"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_03.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "ngày 9 tháng 4",
+                        "9 tháng 4"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_04.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "ngày 31 tháng 12",
+                        "31 tháng 12"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_05.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "ngày 20 tháng 2",
+                        "20 tháng 2"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_06.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "ngày 14 tháng 8",
+                        "14 tháng 8"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_07.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "tháng 3 năm 2024"
+                      ]
+                    ]
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe1_08.mp3",
+                    "template": "{0}",
+                    "answers": [
+                      [
+                        "tháng 6 năm 2025"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 12
+              },
               {
                 "type": "audioChoice",
                 "instructionVi": "Nghe và chọn đáp án chính xác.",
                 "instructionEn": "Listen and choose the correct answer.",
                 "items": [
                   {
-                    "audio": "audio/b8/{voice}/nghe1_01.mp3",
+                    "audio": "audio/b8/{voice}/nghe2_01.mp3",
                     "options": [
-                      "07:10",
-                      "10:07",
-                      "07:17"
-                    ],
-                    "answer": "a"
-                  },
-                  {
-                    "audio": "audio/b8/{voice}/nghe1_02.mp3",
-                    "options": [
-                      "12:45",
-                      "12:54",
-                      "04:12"
+                      "12/6",
+                      "21/6",
+                      "21/7"
                     ],
                     "answer": "b"
                   },
                   {
-                    "audio": "audio/b8/{voice}/nghe1_03.mp3",
+                    "audio": "audio/b8/{voice}/nghe2_02.mp3",
                     "options": [
-                      "08:30",
-                      "05:30",
-                      "20:30"
+                      "15/8/2010",
+                      "15/8/2000",
+                      "15/9/2000"
+                    ],
+                    "answer": "b"
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe2_03.mp3",
+                    "options": [
+                      "24/4/2001",
+                      "14/4/2001",
+                      "14/4/2011"
+                    ],
+                    "answer": "c"
+                  },
+                  {
+                    "audio": "audio/b8/{voice}/nghe2_04.mp3",
+                    "options": [
+                      "31/12/2020",
+                      "30/12/2021",
+                      "31/11/2020"
                     ],
                     "answer": "a"
                   },
                   {
-                    "audio": "audio/b8/{voice}/nghe1_04.mp3",
-                    "options": [
-                      "02:15",
-                      "02:25",
-                      "14:25"
-                    ],
-                    "answer": "c"
-                  },
-                  {
-                    "audio": "audio/b8/{voice}/nghe1_05.mp3",
-                    "options": [
-                      "12:25",
-                      "12:52",
-                      "00:25"
-                    ],
-                    "answer": "c"
-                  }
-                ],
-                "num": 7
-              },
-              {
-                "type": "audioFill",
-                "blankWidth": "34ch",
-                "instructionVi": "Nghe và viết giờ.",
-                "instructionEn": "Listen and write the time.",
-                "items": [
-                  {
-                    "audio": "audio/b8/{voice}/nghe2_01.mp3",
-                    "template": "{0}",
-                    "answers": [
-                      [
-                        "tám giờ mười phút sáng",
-                        "tám giờ mười sáng"
-                      ]
-                    ]
-                  },
-                  {
-                    "audio": "audio/b8/{voice}/nghe2_02.mp3",
-                    "template": "{0}",
-                    "answers": [
-                      [
-                        "ba giờ hai lăm phút chiều",
-                        "ba giờ hai mươi lăm chiều",
-                        "ba giờ hai mươi lăm phút chiều",
-                        "ba giờ hai lăm chiều"
-                      ]
-                    ]
-                  },
-                  {
-                    "audio": "audio/b8/{voice}/nghe2_03.mp3",
-                    "template": "{0}",
-                    "answers": [
-                      [
-                        "mười hai giờ mười bốn phút trưa",
-                        "mười hai giờ mười bốn trưa"
-                      ]
-                    ]
-                  },
-                  {
-                    "audio": "audio/b8/{voice}/nghe2_04.mp3",
-                    "template": "{0}",
-                    "answers": [
-                      [
-                        "bốn rưỡi chiều",
-                        "bốn giờ ba mươi chiều",
-                        "bốn giờ ba mươi phút chiều",
-                        "bốn giờ rưỡi chiều"
-                      ]
-                    ]
-                  },
-                  {
                     "audio": "audio/b8/{voice}/nghe2_05.mp3",
-                    "template": "{0}",
-                    "answers": [
-                      [
-                        "chín giờ bốn ba phút tối",
-                        "chín giờ bốn mươi ba tối",
-                        "chín giờ bốn mươi ba phút tối",
-                        "chín giờ bốn ba tối"
-                      ]
-                    ]
+                    "options": [
+                      "5/10/2026",
+                      "15/10/2026",
+                      "5/11/2026"
+                    ],
+                    "answer": "c"
                   }
                 ],
-                "num": 8
+                "num": 13
               },
               {
                 "type": "audioFill",
-                "blankWidth": "16ch",
+                "blankWidth": "26ch",
                 "instructionVi": "Nghe và trả lời câu hỏi.",
                 "instructionEn": "Listen and answer the questions.",
                 "items": [
                   {
                     "audio": "audio/b8/{voice}/nghe3_01.mp3",
-                    "template": "Bây giờ là mấy giờ? {0}",
+                    "template": "Hôm nay là ngày mấy? {0}",
                     "answers": [
                       [
-                        "10:42",
-                        "10h42",
-                        "10 giờ 42",
-                        "mười giờ bốn mươi hai",
-                        "mười giờ bốn mươi hai phút",
-                        "mười giờ bốn hai",
-                        "mười giờ bốn hai phút"
+                        "ngày 8 tháng 9",
+                        "8 tháng 9",
+                        "Hôm nay là ngày 8 tháng 9"
                       ]
                     ]
                   },
                   {
                     "audio": "audio/b8/{voice}/nghe3_02.mp3",
-                    "template": "Hiền đi làm lúc mấy giờ? {0}",
+                    "template": "Sinh nhật của Nam là ngày mấy? {0}",
                     "answers": [
                       [
-                        "7:00",
-                        "07:00",
-                        "7h00",
-                        "07h00",
-                        "7 giờ 0",
-                        "07 giờ 00",
-                        "7h",
-                        "7 giờ",
-                        "07h",
-                        "bảy giờ",
-                        "bảy giờ sáng"
+                        "ngày 14 tháng 6 năm 2002",
+                        "14 tháng 6 năm 2002",
+                        "Sinh nhật của Nam là ngày 14 tháng 6 năm 2002",
+                        "Sinh nhật Nam là ngày 14 tháng 6 năm 2002"
                       ]
                     ]
                   },
                   {
                     "audio": "audio/b8/{voice}/nghe3_03.mp3",
-                    "template": "Hôm qua cô Tư đi ngủ lúc mấy giờ? {0}",
+                    "template": "Linh về Việt Nam vào ngày mấy? {0}",
                     "answers": [
                       [
-                        "23:30",
-                        "23h30",
-                        "23 giờ 30",
-                        "mười một giờ ba mươi",
-                        "mười một giờ ba mươi phút",
-                        "mười một rưỡi",
-                        "mười một giờ rưỡi",
-                        "mười một giờ ba mươi đêm",
-                        "mười một giờ ba mươi tối",
-                        "mười một giờ ba mươi phút đêm",
-                        "mười một giờ ba mươi phút tối",
-                        "mười một rưỡi đêm",
-                        "mười một rưỡi tối",
-                        "mười một giờ rưỡi đêm",
-                        "mười một giờ rưỡi tối"
+                        "ngày 3 tháng 11",
+                        "3 tháng 11",
+                        "Linh về Việt Nam vào ngày 3 tháng 11"
                       ]
                     ]
                   }
                 ],
-                "num": 9
+                "num": 14
               }
             ]
           }
@@ -1534,292 +2006,386 @@
         "titleEn": "Grammar",
         "subtopics": [
           {
-            "id": "hoi-gio",
-            "label": "Hỏi và trả lời giờ giấc",
+            "id": "hom-nay",
+            "label": "Hôm nay / hôm qua / ngày mai là ngày mấy",
             "exercises": [
               {
                 "type": "grammarNote",
                 "noNum": true,
                 "instructionVi": "",
-                "title": "HỎI VÀ TRẢ LỜI GIỜ GIẤC · ASKING AND TELLING THE TIME",
                 "blocks": [
                   {
                     "type": "heading",
-                    "vi": "1. Hỏi giờ hiện tại",
-                    "en": "Ask the current time",
+                    "vi": "Hôm nay / hôm qua / ngày mai + là ngày mấy?",
+                    "en": "Today / yesterday / tomorrow + là ngày mấy?",
                     "tone": "purple"
                   },
                   {
-                    "type": "structure",
-                    "vi": "Bây giờ là {{mấy giờ::pink}}?",
-                    "en": "Bây giờ là {{mấy giờ::pink}}?"
-                  },
-                  {
-                    "type": "structure",
-                    "vi": "→ Bây giờ là + [X] giờ (+ [Y] phút)",
-                    "en": "→ Bây giờ là + [X] giờ (+ [Y] phút)"
+                    "type": "paragraph",
+                    "vi": "Dùng để hỏi ngày cụ thể trong tháng.",
+                    "en": "Use “hôm nay / hôm qua / ngày mai + là {{ngày::lav}} {{mấy::pink}}?” to ask for the specific date."
                   },
                   {
                     "type": "examples",
                     "items": [
                       {
-                        "vi": "Bây giờ là {{mấy giờ::pink}}?",
-                        "en": "What time is it?"
+                        "vi": "Hôm nay là {{ngày::lav}} {{mấy::pink}}?",
+                        "en": "What date is it today?"
                       },
                       {
-                        "vi": "Bây giờ là tám rưỡi.",
-                        "en": "It's half past 8 now."
+                        "vi": "Hôm qua là {{ngày::lav}} {{mấy::pink}}?",
+                        "en": "What date was it yesterday?"
+                      },
+                      {
+                        "vi": "Ngày mai là {{ngày::lav}} {{mấy::pink}}?",
+                        "en": "What date is it tomorrow?"
+                      },
+                      {
+                        "vi": "Sinh nhật bạn là {{ngày::lav}} {{mấy::pink}}?",
+                        "en": "What date is your birthday?"
                       }
                     ]
                   },
                   {
                     "type": "heading",
-                    "vi": "2. Hỏi giờ của một hoạt động",
-                    "en": "Ask the time of an activity",
+                    "vi": "Cách trả lời",
+                    "en": "How to answer",
                     "tone": "purple"
                   },
                   {
-                    "type": "structure",
-                    "vi": "[Chủ ngữ] + [hành động] + {{lúc::lav}} {{mấy giờ::pink}}?",
-                    "en": "[Subject] + [action] + {{lúc::lav}} {{mấy giờ::pink}}?"
+                    "type": "paragraph",
+                    "vi": "Có thể trả lời bằng ngày, hoặc cung cấp thêm tháng và năm nếu cần.",
+                    "en": "You can answer with just the date, or include the month and year if needed."
                   },
                   {
-                    "type": "structure",
-                    "vi": "→ [Chủ ngữ] + [hành động] + {{lúc::lav}} + [X] giờ (+ [Y] phút)",
-                    "en": "→ [Subject] + [action] + {{lúc::lav}} + [X] giờ (+ [Y] phút)"
+                    "type": "paragraph",
+                    "vi": "Hôm nay là ngày 2.",
+                    "en": "Today is the 2nd."
                   },
                   {
-                    "type": "examples",
-                    "items": [
-                      {
-                        "vi": "Bạn đi làm {{lúc::lav}} {{mấy giờ::pink}}?",
-                        "en": "What time do you go to work?"
-                      },
-                      {
-                        "vi": "Mình đi làm {{lúc::lav}} tám giờ sáng.",
-                        "en": "I go to work at eight in the morning."
-                      },
-                      {
-                        "vi": "Anh ăn sáng {{lúc::lav}} {{mấy giờ::pink}}?",
-                        "en": "What time do you eat breakfast?"
-                      },
-                      {
-                        "vi": "Anh ăn sáng {{lúc::lav}} bảy rưỡi.",
-                        "en": "I eat breakfast at half past seven."
-                      },
-                      {
-                        "vi": "Phong tới sân bay {{lúc::lav}} {{mấy giờ::pink}}?",
-                        "en": "What time did Phong go to the airport?"
-                      },
-                      {
-                        "vi": "Phong tới sân bay {{lúc::lav}} ba giờ mười lăm phút.",
-                        "en": "Phong went to the airport at 3:15."
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "chooseWord",
-                "num": 10,
-                "instructionVi": "Điền “là” hoặc “lúc”.",
-                "instructionEn": "Fill in each blank with “là” or “lúc”.",
-                "items": [
-                  {
-                    "template": "Bây giờ {0} mấy giờ?",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "là"
-                      }
-                    ]
+                    "type": "paragraph",
+                    "vi": "Hôm nay là ngày 24 tháng 11.",
+                    "en": "Today is November 24th."
                   },
                   {
-                    "template": "Bạn đi làm {0} mấy giờ?",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "lúc"
-                      }
-                    ]
-                  },
-                  {
-                    "template": "Hôm nay {0} thứ mấy?",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "là"
-                      }
-                    ]
-                  },
-                  {
-                    "template": "Lan ăn sáng {0} bảy giờ.",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "lúc"
-                      }
-                    ]
-                  },
-                  {
-                    "template": "Bây giờ {0} tám giờ.",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "là"
-                      }
-                    ]
-                  },
-                  {
-                    "template": "Bạn về nhà {0} mấy giờ?",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "lúc"
-                      }
-                    ]
-                  },
-                  {
-                    "template": "Mình đi học {0} bảy giờ.",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "lúc"
-                      }
-                    ]
-                  },
-                  {
-                    "template": "Bây giờ {0} mấy giờ rồi?",
-                    "blanks": [
-                      {
-                        "options": [
-                          "là",
-                          "lúc"
-                        ],
-                        "answer": "là"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "type": "chooseSentence",
-                "num": 11,
-                "instructionVi": "Chọn câu hỏi phù hợp.",
-                "instructionEn": "Choose the appropriate question for each situation.",
-                "items": [
-                  {
-                    "prompt": "You want to know the current time.",
-                    "options": [
-                      "Bạn đi làm lúc mấy giờ?",
-                      "Bây giờ là mấy giờ?"
-                    ],
-                    "answer": "b"
-                  },
-                  {
-                    "prompt": "You want to know what time Lan goes to school.",
-                    "options": [
-                      "Bây giờ là mấy giờ?",
-                      "Lan đi học lúc mấy giờ?"
-                    ],
-                    "answer": "b"
-                  },
-                  {
-                    "prompt": "You want to know what time Nam gets home.",
-                    "options": [
-                      "Nam về nhà lúc mấy giờ?",
-                      "Nam về nhà vào mấy phút?"
-                    ],
-                    "answer": "a"
-                  },
-                  {
-                    "prompt": "You want to know what time your friend eats breakfast.",
-                    "options": [
-                      "Bạn ăn sáng lúc mấy ngày?",
-                      "Bạn ăn sáng lúc mấy giờ?"
-                    ],
-                    "answer": "b"
+                    "type": "paragraph",
+                    "vi": "Sinh nhật của mình là ngày 15 tháng 4 năm 2000.",
+                    "en": "My birthday is April 15, 2000."
                   }
                 ]
               },
               {
                 "type": "writeAnswer",
-                "num": 12,
-                "instructionVi": "Hoàn thành câu hỏi.",
-                "instructionEn": "Use the prompts to write complete questions.",
-                "questionMark": true,
+                "num": 15,
+                "instructionVi": "Hoàn thành câu trả lời.",
+                "instructionEn": "Complete the answers.",
+                "items": [
+                  {
+                    "given": "Hôm nay là ngày 4.",
+                    "answers": [
+                      "Hôm nay là ngày mấy"
+                    ],
+                    "model": "Hôm nay là ngày mấy"
+                  },
+                  {
+                    "given": "Hôm qua là ngày 31.",
+                    "answers": [
+                      "Hôm qua là ngày mấy"
+                    ],
+                    "model": "Hôm qua là ngày mấy"
+                  },
+                  {
+                    "given": "Ngày mai là ngày 20.",
+                    "answers": [
+                      "Ngày mai là ngày mấy"
+                    ],
+                    "model": "Ngày mai là ngày mấy"
+                  },
+                  {
+                    "given": "Sinh nhật của mình là ngày 15 tháng 4",
+                    "answers": [
+                      "Sinh nhật của bạn là ngày mấy",
+                      "Sinh nhật bạn là ngày mấy"
+                    ],
+                    "model": "Sinh nhật của bạn là ngày mấy"
+                  },
+                  {
+                    "given": "Sinh nhật của Trang là ngày 8 tháng 11",
+                    "answers": [
+                      "Sinh nhật của Trang là ngày mấy",
+                      "Sinh nhật Trang là ngày mấy"
+                    ],
+                    "model": "Sinh nhật của Trang là ngày mấy"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "may",
+            "label": "Thứ / Ngày / Tháng / Năm + mấy",
+            "exercises": [
+              {
+                "type": "grammarNote",
+                "noNum": true,
+                "instructionVi": "",
+                "title": "THỨ / NGÀY / THÁNG / NĂM + MẤY",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "vi": "“Mấy” là từ dùng để hỏi về một số hoặc thứ tự không xác định.",
+                    "en": "“{{Mấy::pink}}” is used to ask about an unknown number or ordinal number."
+                  },
+                  {
+                    "type": "heading",
+                    "vi": "1. Thứ mấy?",
+                    "en": "What day of the week?",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "[{{thứ::lav}}] + {{mấy::pink}}?",
+                    "en": "[{{thứ::lav}}] + {{mấy::pink}}?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Dùng để hỏi một ngày trong tuần là thứ mấy.",
+                    "en": "Use “{{thứ::lav}} {{mấy::pink}}?” to ask which day of the week it is."
+                  },
+                  {
+                    "type": "examples",
+                    "items": [
+                      {
+                        "vi": "Hôm nay là {{thứ::lav}} {{mấy::pink}}?",
+                        "en": "What day is it today?"
+                      },
+                      {
+                        "vi": "{{Thứ::lav}} {{mấy::pink}} bạn đi làm?",
+                        "en": "What day do you go to work?"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "heading",
+                    "vi": "Cách trả lời",
+                    "en": "How to answer",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Hôm nay là thứ Hai.",
+                    "en": "Today is Monday."
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Mình đi làm vào thứ Hai.",
+                    "en": "I go to work on Monday."
+                  },
+                  {
+                    "type": "heading",
+                    "vi": "2. Ngày mấy?",
+                    "en": "What date?",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "{{ngày::lav}} + {{mấy::pink}}?",
+                    "en": "{{ngày::lav}} + {{mấy::pink}}?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Dùng để hỏi ngày trong tháng.",
+                    "en": "Use “{{ngày::lav}} + number?” to ask for the date of the month."
+                  },
+                  {
+                    "type": "examples",
+                    "items": [
+                      {
+                        "vi": "Ngày mai là {{ngày::lav}} {{mấy::pink}}?",
+                        "en": "What date is it tomorrow?"
+                      },
+                      {
+                        "vi": "Ngày mai là ngày 12.",
+                        "en": "Tomorrow is the 12th."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "heading",
+                    "vi": "3. Tháng mấy?",
+                    "en": "What month?",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "{{tháng::lav}} + {{mấy::pink}}?",
+                    "en": "{{tháng::lav}} + {{mấy::pink}}?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Dùng để hỏi tháng nào trong năm.",
+                    "en": "Use “{{tháng::lav}} + number?” to ask which month it is."
+                  },
+                  {
+                    "type": "examples",
+                    "items": [
+                      {
+                        "vi": "Bây giờ là {{tháng::lav}} {{mấy::pink}}?",
+                        "en": "What month is it now?"
+                      },
+                      {
+                        "vi": "Sinh nhật bạn là {{tháng::lav}} {{mấy::pink}}?",
+                        "en": "What month is your birthday?"
+                      },
+                      {
+                        "vi": "Bây giờ là tháng sáu.",
+                        "en": "It is June."
+                      },
+                      {
+                        "vi": "Sinh nhật mình là tháng mười.",
+                        "en": "My birthday is in October."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "heading",
+                    "vi": "4. Năm mấy?",
+                    "en": "What year?",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "{{năm::lav}} + {{mấy::pink}}?",
+                    "en": "{{năm::lav}} + {{mấy::pink}}?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Dùng để hỏi năm nào.",
+                    "en": "Use “{{năm::lav}} + number?” to ask which year."
+                  },
+                  {
+                    "type": "examples",
+                    "items": [
+                      {
+                        "vi": "Bây giờ là {{năm::lav}} {{mấy::pink}}?",
+                        "en": "What year is it?"
+                      },
+                      {
+                        "vi": "Bạn sinh {{năm::lav}} {{mấy::pink}}?",
+                        "en": "What year were you born?"
+                      },
+                      {
+                        "vi": "Mình sinh năm 2000.",
+                        "en": "I was born in 2000."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "heading",
+                    "vi": "Ghi chú",
+                    "en": "Note",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Trong giao tiếp thực tế, không phải lúc nào câu hỏi và câu trả lời cũng phải khớp chính xác từng phần.",
+                    "en": "In real-life conversations, the question and answer do not always have to match exactly in form."
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Ví dụ:",
+                    "en": "Example:"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "A: Sinh nhật bạn là ngày mấy?",
+                    "en": "What date is your birthday?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "B: Ngày 15 tháng 6 năm 2000.",
+                    "en": "June 15, 2000."
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Người hỏi chỉ hỏi “ngày mấy?”, nhưng người trả lời có thể cung cấp thêm tháng và năm để đưa ra thông tin đầy đủ hơn.",
+                    "en": "The speaker may only ask “What date?”, but the person answering can provide the month and year as well to give more complete information."
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "Tương tự:",
+                    "en": "Similarly:"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "A: Bạn đi Việt Nam vào ngày mấy?",
+                    "en": "What date are you going to Vietnam?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "vi": "B: Ngày 25 tháng 12.",
+                    "en": "December 25."
+                  }
+                ]
+              },
+              {
+                "type": "writeAnswer",
+                "num": 16,
+                "instructionVi": "Trả lời câu hỏi bằng thông tin gợi ý.",
+                "instructionEn": "Answer the questions using the prompts.",
                 "items": [
                   {
                     "example": true,
-                    "question": "Em / về nhà",
+                    "question": "Hôm nay - ngày 14",
                     "answers": [
-                      "Em về nhà lúc mấy giờ"
+                      "Hôm nay là ngày mấy? Hôm nay là ngày 14."
                     ],
-                    "model": "Em về nhà lúc mấy giờ?"
+                    "model": "Hôm nay là ngày mấy? Hôm nay là ngày 14."
                   },
                   {
-                    "question": "bây giờ",
+                    "question": "Sinh nhật của bạn - 15/6/2001",
                     "answers": [
-                      "Bây giờ là mấy giờ",
-                      "Bây giờ là mấy giờ rồi"
+                      "Sinh nhật của bạn là ngày mấy? Sinh nhật của mình là ngày 15 tháng 6 năm 2001.",
+                      "Sinh nhật của bạn là ngày mấy? Sinh nhật mình là ngày 15 tháng 6 năm 2001.",
+                      "Sinh nhật bạn là ngày mấy? Sinh nhật của mình là ngày 15 tháng 6 năm 2001.",
+                      "Sinh nhật bạn là ngày mấy? Sinh nhật mình là ngày 15 tháng 6 năm 2001."
                     ],
-                    "model": "Bây giờ là mấy giờ"
+                    "model": "Sinh nhật của bạn là ngày mấy? Sinh nhật của mình là ngày 15 tháng 6 năm 2001."
                   },
                   {
-                    "question": "anh Đăng / đi làm",
+                    "question": "Đi Việt Nam - thứ Năm, 21/4",
                     "answers": [
-                      "Anh Đăng đi làm lúc mấy giờ"
+                      "Bạn đi Việt Nam vào ngày mấy? Mình đi Việt Nam vào thứ Năm, ngày 21 tháng 4.",
+                      "Bạn đi Việt Nam vào ngày mấy? Mình đi Việt Nam vào ngày 21 tháng 4.",
+                      "Bạn đi Việt Nam vào ngày mấy? Mình đi Việt Nam vào thứ Năm.",
+                      "Bạn đi Việt Nam vào thứ mấy? Mình đi Việt Nam vào thứ Năm, ngày 21 tháng 4.",
+                      "Bạn đi Việt Nam vào thứ mấy? Mình đi Việt Nam vào ngày 21 tháng 4.",
+                      "Bạn đi Việt Nam vào thứ mấy? Mình đi Việt Nam vào thứ Năm."
                     ],
-                    "model": "Anh Đăng đi làm lúc mấy giờ"
+                    "model": "Bạn đi Việt Nam vào ngày mấy? Mình đi Việt Nam vào thứ Năm, ngày 21 tháng 4."
                   },
                   {
-                    "question": "Giang / tập thể dục",
+                    "question": "Sinh nhật của Thành - năm 1998",
                     "answers": [
-                      "Giang tập thể dục lúc mấy giờ"
+                      "Thành sinh năm mấy? Thành sinh năm 1998.",
+                      "Thành sinh năm mấy? Sinh nhật của Thành là năm 1998.",
+                      "Thành sinh năm mấy? Sinh nhật Thành là năm 1998.",
+                      "Sinh nhật của Thành là năm mấy? Thành sinh năm 1998.",
+                      "Sinh nhật của Thành là năm mấy? Sinh nhật của Thành là năm 1998.",
+                      "Sinh nhật của Thành là năm mấy? Sinh nhật Thành là năm 1998.",
+                      "Sinh nhật Thành là năm mấy? Thành sinh năm 1998.",
+                      "Sinh nhật Thành là năm mấy? Sinh nhật của Thành là năm 1998.",
+                      "Sinh nhật Thành là năm mấy? Sinh nhật Thành là năm 1998."
                     ],
-                    "model": "Giang tập thể dục lúc mấy giờ"
+                    "model": "Thành sinh năm mấy? Thành sinh năm 1998."
                   },
                   {
-                    "question": "chú Kiên / ăn tối",
+                    "question": "Bây giờ - tháng 10",
                     "answers": [
-                      "Chú Kiên ăn tối lúc mấy giờ"
+                      "Bây giờ là tháng mấy? Bây giờ là tháng mười.",
+                      "Bây giờ là tháng mấy? Bây giờ là tháng 10."
                     ],
-                    "model": "Chú Kiên ăn tối lúc mấy giờ"
-                  },
-                  {
-                    "question": "chị Hân / đi ngủ",
-                    "answers": [
-                      "Chị Hân đi ngủ lúc mấy giờ"
-                    ],
-                    "model": "Chị Hân đi ngủ lúc mấy giờ"
-                  },
-                  {
-                    "question": "Minh / tới bệnh viện",
-                    "answers": [
-                      "Minh tới bệnh viện lúc mấy giờ"
-                    ],
-                    "model": "Minh tới bệnh viện lúc mấy giờ"
+                    "model": "Bây giờ là tháng mấy? Bây giờ là tháng mười."
                   }
                 ]
               }
@@ -1833,49 +2399,45 @@
         "titleEn": "Reading",
         "subtopics": [
           {
-            "id": "gio",
-            "label": "Giờ",
+            "id": "ngay-thang",
+            "label": "Ngày tháng",
             "exercises": [
               {
                 "type": "readingQA",
-                "instructionVi": "Đọc nhật ký của Lan và trả lời câu hỏi.",
-                "instructionEn": "Read Lan's diary and answer the questions.",
-                "passage": "Sáng hôm nay mình ngủ dậy và đánh răng lúc 7 giờ. Sau đó, mình ăn sáng lúc 7 rưỡi và đi làm lúc 8 giờ.\nMình ăn trưa lúc 12 giờ. Buổi chiều, mình về nhà lúc 5 rưỡi.\nBây giờ là 6 giờ 45 phút tối, mình đang đi ăn với Giang và Ngân. Mình thường tắm lúc 9 giờ tối và đi ngủ lúc 12 giờ đêm.",
+                "instructionVi": "Đọc và trả lời câu hỏi.",
+                "instructionEn": "Read the passage and answer the questions.",
+                "passage": "Mình tên là Lan. Mình sinh ngày 15 tháng 7 năm 1995. Anh của mình tên là Long. Anh Long sinh ngày 21 tháng 3 năm 1990. Em gái mình tên là Quỳnh. Quỳnh sinh ngày 24 tháng 8 năm 2001. Mẹ của mình sinh ngày 30 tháng 11 năm 1970. Ba mình sinh ngày 5 tháng 10 năm 1968.\nMình tính đi Hàn vào tháng 12 năm nay và đi Mỹ vào tháng 5 năm sau.",
                 "questions": [
                   {
-                    "q": "Lan làm gì lúc 7 giờ sáng?",
-                    "a": "Lan ngủ dậy và đánh răng."
+                    "q": "Sinh nhật của Lan là ngày mấy tháng mấy?",
+                    "a": "Sinh nhật của Lan là ngày 15 tháng 7."
                   },
                   {
-                    "q": "Lan ăn sáng và đi làm lúc mấy giờ?",
-                    "a": "Lan ăn sáng lúc 7 rưỡi và đi làm lúc 8 giờ."
+                    "q": "Sinh nhật của Long là ngày mấy tháng mấy?",
+                    "a": "Sinh nhật của anh Long là ngày 21 tháng 3."
                   },
                   {
-                    "q": "Lan ăn trưa lúc mấy giờ?",
-                    "a": "Lan ăn trưa lúc 12 giờ."
+                    "q": "Sinh nhật của Quỳnh là ngày mấy tháng mấy?",
+                    "a": "Sinh nhật của Quỳnh là ngày 24 tháng 8."
                   },
                   {
-                    "q": "Lan về nhà lúc mấy giờ?",
-                    "a": "Lan về nhà lúc 5 rưỡi."
+                    "q": "Sinh nhật của mẹ Lan là ngày mấy tháng mấy?",
+                    "a": "Sinh nhật của mẹ Lan là ngày 30 tháng 11."
                   },
                   {
-                    "q": "Bây giờ là mấy giờ?",
-                    "a": "Bây giờ là 6 giờ 45 phút tối."
+                    "q": "Sinh nhật của ba Lan là ngày mấy tháng mấy?",
+                    "a": "Sinh nhật của ba Lan là ngày 5 tháng 10."
                   },
                   {
-                    "q": "Bây giờ Lan đang đi làm gì?",
-                    "a": "Bây giờ Lan đang đi ăn với Giang và Ngân."
+                    "q": "Lan tính đi Hàn vào tháng mấy năm mấy?",
+                    "a": "Lan tính đi Hàn vào tháng 12 năm nay."
                   },
                   {
-                    "q": "Lan thường tắm lúc mấy giờ?",
-                    "a": "Lan thường tắm lúc 9 giờ tối."
-                  },
-                  {
-                    "q": "Lan thường làm gì lúc 12 giờ đêm?",
-                    "a": "Lan thường đi ngủ lúc 12 giờ đêm."
+                    "q": "Lan tính đi Mỹ vào tháng mấy năm mấy?",
+                    "a": "Lan tính đi Mỹ vào tháng 5 năm sau."
                   }
                 ],
-                "num": 13
+                "num": 17
               }
             ]
           }
@@ -1887,308 +2449,235 @@
         "titleEn": "Writing",
         "subtopics": [
           {
-            "id": "gio",
-            "label": "Giờ",
+            "id": "ngay-thang",
+            "label": "Ngày tháng",
             "exercises": [
               {
-                "type": "chooseWord",
-                "num": 14,
-                "instructionVi": "Chọn từ đúng.",
-                "instructionEn": "Choose the correct words.",
+                "type": "audioFill",
+                "blankWidth": "20ch",
+                "instructionVi": "Viết các số sau bằng tiếng Việt.",
+                "instructionEn": "Write the following numbers in Vietnamese.",
                 "items": [
                   {
-                    "template": "Bây {0} là mấy giờ?",
-                    "blanks": [
-                      {
-                        "options": [
-                          "giờ",
-                          "lúc",
-                          "là"
-                        ],
-                        "answer": "giờ"
-                      }
+                    "template": "3 → {0}",
+                    "answers": [
+                      [
+                        "ba"
+                      ]
                     ]
                   },
                   {
-                    "template": "Hôm nay bạn đi làm {0} mấy giờ?",
-                    "blanks": [
-                      {
-                        "options": [
-                          "lúc",
-                          "là",
-                          "giờ"
-                        ],
-                        "answer": "lúc"
-                      }
+                    "template": "7 → {0}",
+                    "answers": [
+                      [
+                        "bảy"
+                      ]
                     ]
                   },
                   {
-                    "template": "Chị Minh thường đi chợ {0} 5 giờ chiều.",
-                    "blanks": [
-                      {
-                        "options": [
-                          "lúc",
-                          "là",
-                          "giờ"
-                        ],
-                        "answer": "lúc"
-                      }
+                    "template": "11 → {0}",
+                    "answers": [
+                      [
+                        "mười một"
+                      ]
                     ]
                   },
                   {
-                    "template": "Chú Sáu thường đi ngủ {0} 12 giờ đêm.",
-                    "blanks": [
-                      {
-                        "options": [
-                          "lúc",
-                          "là",
-                          "giờ"
-                        ],
-                        "answer": "lúc"
-                      }
+                    "template": "15 → {0}",
+                    "answers": [
+                      [
+                        "mười lăm"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "20 → {0}",
+                    "answers": [
+                      [
+                        "hai mươi"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "21 → {0}",
+                    "answers": [
+                      [
+                        "hai mươi mốt"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "24 → {0}",
+                    "answers": [
+                      [
+                        "hai mươi tư",
+                        "hai mươi bốn"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "25 → {0}",
+                    "answers": [
+                      [
+                        "hai mươi lăm"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "30 → {0}",
+                    "answers": [
+                      [
+                        "ba mươi"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "31 → {0}",
+                    "answers": [
+                      [
+                        "ba mươi mốt",
+                        "ba mươi một"
+                      ]
                     ]
                   }
-                ]
+                ],
+                "num": 18
               },
               {
-                "type": "writeAnswer",
-                "num": 15,
-                "instructionVi": "Hoàn thành đoạn hội thoại sau. Viết câu trả lời.",
-                "instructionEn": "Complete the following dialogue. Write answers based on the information provided.",
+                "type": "audioFill",
+                "blankWidth": "20ch",
+                "instructionVi": "Viết tháng.",
+                "instructionEn": "Write the month in Vietnamese.",
                 "items": [
                   {
-                    "question": "A: Bây giờ là mấy giờ?\nB: 11:00",
+                    "template": "January → {0}",
                     "answers": [
-                      "Bây giờ là 11 giờ",
-                      "Bây giờ là mười một giờ",
-                      "Bây giờ là 11 giờ trưa",
-                      "Bây giờ là mười một giờ trưa"
-                    ],
-                    "model": "Bây giờ là 11 giờ."
+                      [
+                        "tháng một"
+                      ]
+                    ]
                   },
                   {
-                    "question": "A: Bạn đi làm lúc mấy giờ?\nB: 8:00",
+                    "template": "March → {0}",
                     "answers": [
-                      "Mình đi làm lúc 8 giờ",
-                      "Mình đi làm lúc tám giờ",
-                      "Mình đi làm lúc 8 giờ sáng",
-                      "Mình đi làm lúc tám giờ sáng",
-                      "Tôi đi làm lúc 8 giờ",
-                      "Tôi đi làm lúc tám giờ",
-                      "Tôi đi làm lúc 8 giờ sáng",
-                      "Tôi đi làm lúc tám giờ sáng",
-                      "Em đi làm lúc 8 giờ",
-                      "Em đi làm lúc tám giờ",
-                      "Em đi làm lúc 8 giờ sáng",
-                      "Em đi làm lúc tám giờ sáng",
-                      "Anh đi làm lúc 8 giờ",
-                      "Anh đi làm lúc tám giờ",
-                      "Anh đi làm lúc 8 giờ sáng",
-                      "Anh đi làm lúc tám giờ sáng",
-                      "Chị đi làm lúc 8 giờ",
-                      "Chị đi làm lúc tám giờ",
-                      "Chị đi làm lúc 8 giờ sáng",
-                      "Chị đi làm lúc tám giờ sáng",
-                      "Tớ đi làm lúc 8 giờ",
-                      "Tớ đi làm lúc tám giờ",
-                      "Tớ đi làm lúc 8 giờ sáng",
-                      "Tớ đi làm lúc tám giờ sáng"
-                    ],
-                    "model": "Mình đi làm lúc 8 giờ."
+                      [
+                        "tháng ba"
+                      ]
+                    ]
                   },
                   {
-                    "question": "A: Anh Phong tới sân bay lúc mấy giờ?\nB: 14:30",
+                    "template": "May → {0}",
                     "answers": [
-                      "Anh Phong tới sân bay lúc 14 giờ 30 phút",
-                      "Anh Phong tới sân bay lúc 14 giờ 30 phút chiều",
-                      "Anh Phong tới sân bay lúc 14 giờ 30",
-                      "Anh Phong tới sân bay lúc 14 giờ 30 chiều",
-                      "Anh Phong tới sân bay lúc 14 giờ rưỡi",
-                      "Anh Phong tới sân bay lúc 14 giờ rưỡi chiều",
-                      "Anh Phong tới sân bay lúc 2 giờ 30 phút",
-                      "Anh Phong tới sân bay lúc 2 giờ 30 phút chiều",
-                      "Anh Phong tới sân bay lúc 2 giờ rưỡi",
-                      "Anh Phong tới sân bay lúc 2 giờ rưỡi chiều",
-                      "Anh Phong tới sân bay lúc 2 rưỡi",
-                      "Anh Phong tới sân bay lúc 2 rưỡi chiều",
-                      "Anh Phong tới sân bay lúc hai giờ rưỡi",
-                      "Anh Phong tới sân bay lúc hai giờ rưỡi chiều",
-                      "Anh Phong tới sân bay lúc hai rưỡi",
-                      "Anh Phong tới sân bay lúc hai rưỡi chiều",
-                      "Anh Phong tới sân bay lúc hai giờ ba mươi phút",
-                      "Anh Phong tới sân bay lúc hai giờ ba mươi phút chiều",
-                      "Anh Phong tới sân bay lúc mười bốn giờ ba mươi phút",
-                      "Anh Phong tới sân bay lúc mười bốn giờ ba mươi phút chiều",
-                      "Anh Phong tới sân bay lúc mười bốn giờ rưỡi",
-                      "Anh Phong tới sân bay lúc mười bốn giờ rưỡi chiều",
-                      "Anh ấy tới sân bay lúc 14 giờ 30 phút",
-                      "Anh ấy tới sân bay lúc 14 giờ 30 phút chiều",
-                      "Anh ấy tới sân bay lúc 14 giờ 30",
-                      "Anh ấy tới sân bay lúc 14 giờ 30 chiều",
-                      "Anh ấy tới sân bay lúc 14 giờ rưỡi",
-                      "Anh ấy tới sân bay lúc 14 giờ rưỡi chiều",
-                      "Anh ấy tới sân bay lúc 2 giờ 30 phút",
-                      "Anh ấy tới sân bay lúc 2 giờ 30 phút chiều",
-                      "Anh ấy tới sân bay lúc 2 giờ rưỡi",
-                      "Anh ấy tới sân bay lúc 2 giờ rưỡi chiều",
-                      "Anh ấy tới sân bay lúc 2 rưỡi",
-                      "Anh ấy tới sân bay lúc 2 rưỡi chiều",
-                      "Anh ấy tới sân bay lúc hai giờ rưỡi",
-                      "Anh ấy tới sân bay lúc hai giờ rưỡi chiều",
-                      "Anh ấy tới sân bay lúc hai rưỡi",
-                      "Anh ấy tới sân bay lúc hai rưỡi chiều",
-                      "Anh ấy tới sân bay lúc hai giờ ba mươi phút",
-                      "Anh ấy tới sân bay lúc hai giờ ba mươi phút chiều",
-                      "Anh ấy tới sân bay lúc mười bốn giờ ba mươi phút",
-                      "Anh ấy tới sân bay lúc mười bốn giờ ba mươi phút chiều",
-                      "Anh ấy tới sân bay lúc mười bốn giờ rưỡi",
-                      "Anh ấy tới sân bay lúc mười bốn giờ rưỡi chiều",
-                      "Anh tới sân bay lúc 14 giờ 30 phút",
-                      "Anh tới sân bay lúc 14 giờ 30 phút chiều",
-                      "Anh tới sân bay lúc 14 giờ 30",
-                      "Anh tới sân bay lúc 14 giờ 30 chiều",
-                      "Anh tới sân bay lúc 14 giờ rưỡi",
-                      "Anh tới sân bay lúc 14 giờ rưỡi chiều",
-                      "Anh tới sân bay lúc 2 giờ 30 phút",
-                      "Anh tới sân bay lúc 2 giờ 30 phút chiều",
-                      "Anh tới sân bay lúc 2 giờ rưỡi",
-                      "Anh tới sân bay lúc 2 giờ rưỡi chiều",
-                      "Anh tới sân bay lúc 2 rưỡi",
-                      "Anh tới sân bay lúc 2 rưỡi chiều",
-                      "Anh tới sân bay lúc hai giờ rưỡi",
-                      "Anh tới sân bay lúc hai giờ rưỡi chiều",
-                      "Anh tới sân bay lúc hai rưỡi",
-                      "Anh tới sân bay lúc hai rưỡi chiều",
-                      "Anh tới sân bay lúc hai giờ ba mươi phút",
-                      "Anh tới sân bay lúc hai giờ ba mươi phút chiều",
-                      "Anh tới sân bay lúc mười bốn giờ ba mươi phút",
-                      "Anh tới sân bay lúc mười bốn giờ ba mươi phút chiều",
-                      "Anh tới sân bay lúc mười bốn giờ rưỡi",
-                      "Anh tới sân bay lúc mười bốn giờ rưỡi chiều"
-                    ],
-                    "model": "Anh Phong tới sân bay lúc 14 giờ 30 phút."
+                      [
+                        "tháng năm"
+                      ]
+                    ]
                   },
                   {
-                    "question": "A: Bây giờ là mấy giờ?\nB: 18:40",
+                    "template": "June → {0}",
                     "answers": [
-                      "Bây giờ là 18 giờ 40 phút",
-                      "Bây giờ là 18 giờ 40 phút tối",
-                      "Bây giờ là 18 giờ 40",
-                      "Bây giờ là 18 giờ 40 tối",
-                      "Bây giờ là 6 giờ 40 phút",
-                      "Bây giờ là 6 giờ 40 phút tối",
-                      "Bây giờ là 6 giờ 40",
-                      "Bây giờ là 6 giờ 40 tối",
-                      "Bây giờ là sáu giờ bốn mươi phút",
-                      "Bây giờ là sáu giờ bốn mươi phút tối",
-                      "Bây giờ là mười tám giờ bốn mươi phút",
-                      "Bây giờ là mười tám giờ bốn mươi phút tối"
-                    ],
-                    "model": "Bây giờ là 18 giờ 40 phút."
+                      [
+                        "tháng sáu"
+                      ]
+                    ]
                   },
                   {
-                    "question": "A: Bạn thường tắm lúc mấy giờ?\nB: 20:00",
+                    "template": "August → {0}",
                     "answers": [
-                      "Mình tắm lúc 20 giờ",
-                      "Mình thường tắm lúc 20 giờ",
-                      "Mình tắm lúc 20 giờ tối",
-                      "Mình thường tắm lúc 20 giờ tối",
-                      "Mình tắm lúc 8 giờ",
-                      "Mình thường tắm lúc 8 giờ",
-                      "Mình tắm lúc 8 giờ tối",
-                      "Mình thường tắm lúc 8 giờ tối",
-                      "Mình tắm lúc tám giờ",
-                      "Mình thường tắm lúc tám giờ",
-                      "Mình tắm lúc tám giờ tối",
-                      "Mình thường tắm lúc tám giờ tối",
-                      "Mình tắm lúc hai mươi giờ",
-                      "Mình thường tắm lúc hai mươi giờ",
-                      "Mình tắm lúc hai mươi giờ tối",
-                      "Mình thường tắm lúc hai mươi giờ tối",
-                      "Tôi tắm lúc 20 giờ",
-                      "Tôi thường tắm lúc 20 giờ",
-                      "Tôi tắm lúc 20 giờ tối",
-                      "Tôi thường tắm lúc 20 giờ tối",
-                      "Tôi tắm lúc 8 giờ",
-                      "Tôi thường tắm lúc 8 giờ",
-                      "Tôi tắm lúc 8 giờ tối",
-                      "Tôi thường tắm lúc 8 giờ tối",
-                      "Tôi tắm lúc tám giờ",
-                      "Tôi thường tắm lúc tám giờ",
-                      "Tôi tắm lúc tám giờ tối",
-                      "Tôi thường tắm lúc tám giờ tối",
-                      "Tôi tắm lúc hai mươi giờ",
-                      "Tôi thường tắm lúc hai mươi giờ",
-                      "Tôi tắm lúc hai mươi giờ tối",
-                      "Tôi thường tắm lúc hai mươi giờ tối",
-                      "Em tắm lúc 20 giờ",
-                      "Em thường tắm lúc 20 giờ",
-                      "Em tắm lúc 20 giờ tối",
-                      "Em thường tắm lúc 20 giờ tối",
-                      "Em tắm lúc 8 giờ",
-                      "Em thường tắm lúc 8 giờ",
-                      "Em tắm lúc 8 giờ tối",
-                      "Em thường tắm lúc 8 giờ tối",
-                      "Em tắm lúc tám giờ",
-                      "Em thường tắm lúc tám giờ",
-                      "Em tắm lúc tám giờ tối",
-                      "Em thường tắm lúc tám giờ tối",
-                      "Em tắm lúc hai mươi giờ",
-                      "Em thường tắm lúc hai mươi giờ",
-                      "Em tắm lúc hai mươi giờ tối",
-                      "Em thường tắm lúc hai mươi giờ tối",
-                      "Anh tắm lúc 20 giờ",
-                      "Anh thường tắm lúc 20 giờ",
-                      "Anh tắm lúc 20 giờ tối",
-                      "Anh thường tắm lúc 20 giờ tối",
-                      "Anh tắm lúc 8 giờ",
-                      "Anh thường tắm lúc 8 giờ",
-                      "Anh tắm lúc 8 giờ tối",
-                      "Anh thường tắm lúc 8 giờ tối",
-                      "Anh tắm lúc tám giờ",
-                      "Anh thường tắm lúc tám giờ",
-                      "Anh tắm lúc tám giờ tối",
-                      "Anh thường tắm lúc tám giờ tối",
-                      "Anh tắm lúc hai mươi giờ",
-                      "Anh thường tắm lúc hai mươi giờ",
-                      "Anh tắm lúc hai mươi giờ tối",
-                      "Anh thường tắm lúc hai mươi giờ tối",
-                      "Chị tắm lúc 20 giờ",
-                      "Chị thường tắm lúc 20 giờ",
-                      "Chị tắm lúc 20 giờ tối",
-                      "Chị thường tắm lúc 20 giờ tối",
-                      "Chị tắm lúc 8 giờ",
-                      "Chị thường tắm lúc 8 giờ",
-                      "Chị tắm lúc 8 giờ tối",
-                      "Chị thường tắm lúc 8 giờ tối",
-                      "Chị tắm lúc tám giờ",
-                      "Chị thường tắm lúc tám giờ",
-                      "Chị tắm lúc tám giờ tối",
-                      "Chị thường tắm lúc tám giờ tối",
-                      "Chị tắm lúc hai mươi giờ",
-                      "Chị thường tắm lúc hai mươi giờ",
-                      "Chị tắm lúc hai mươi giờ tối",
-                      "Chị thường tắm lúc hai mươi giờ tối",
-                      "Tớ tắm lúc 20 giờ",
-                      "Tớ thường tắm lúc 20 giờ",
-                      "Tớ tắm lúc 20 giờ tối",
-                      "Tớ thường tắm lúc 20 giờ tối",
-                      "Tớ tắm lúc 8 giờ",
-                      "Tớ thường tắm lúc 8 giờ",
-                      "Tớ tắm lúc 8 giờ tối",
-                      "Tớ thường tắm lúc 8 giờ tối",
-                      "Tớ tắm lúc tám giờ",
-                      "Tớ thường tắm lúc tám giờ",
-                      "Tớ tắm lúc tám giờ tối",
-                      "Tớ thường tắm lúc tám giờ tối",
-                      "Tớ tắm lúc hai mươi giờ",
-                      "Tớ thường tắm lúc hai mươi giờ",
-                      "Tớ tắm lúc hai mươi giờ tối",
-                      "Tớ thường tắm lúc hai mươi giờ tối"
-                    ],
-                    "model": "Mình thường tắm lúc 20 giờ."
+                      [
+                        "tháng tám"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "October → {0}",
+                    "answers": [
+                      [
+                        "tháng mười"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "December → {0}",
+                    "answers": [
+                      [
+                        "tháng mười hai"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "July → {0}",
+                    "answers": [
+                      [
+                        "tháng bảy"
+                      ]
+                    ]
                   }
-                ]
+                ],
+                "num": 19
+              },
+              {
+                "type": "audioFill",
+                "blankWidth": "28ch",
+                "instructionVi": "Viết ngày tháng năm.",
+                "instructionEn": "Write the dates using numbers.",
+                "items": [
+                  {
+                    "template": "12/1 → {0}",
+                    "answers": [
+                      [
+                        "ngày 12 tháng 1",
+                        "12 tháng 1"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "21/3 → {0}",
+                    "answers": [
+                      [
+                        "ngày 21 tháng 3",
+                        "21 tháng 3"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "15/8 → {0}",
+                    "answers": [
+                      [
+                        "ngày 15 tháng 8",
+                        "15 tháng 8"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "10/4 → {0}",
+                    "answers": [
+                      [
+                        "ngày 10 tháng 4",
+                        "10 tháng 4"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "1/3/2025 → {0}",
+                    "answers": [
+                      [
+                        "ngày 1 tháng 3 năm 2025",
+                        "1 tháng 3 năm 2025"
+                      ]
+                    ]
+                  },
+                  {
+                    "template": "31/12/2000 → {0}",
+                    "answers": [
+                      [
+                        "ngày 31 tháng 12 năm 2000",
+                        "31 tháng 12 năm 2000"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 20
               }
             ]
           }
@@ -2200,43 +2689,25 @@
         "titleEn": "Speaking",
         "subtopics": [
           {
-            "id": "gio",
-            "label": "Giờ",
+            "id": "ngay-thang",
+            "label": "Ngày tháng",
             "exercises": [
               {
                 "type": "openAnswer",
-                "instructionVi": "Trả lời câu hỏi sau.",
+                "instructionVi": "Trả lời các câu hỏi sau.",
                 "instructionEn": "Answer the following questions.",
                 "items": [
                   {
-                    "question": "Sáng nay bạn thức dậy lúc mấy giờ?"
+                    "question": "Sinh nhật của bạn là ngày mấy tháng mấy?"
                   },
                   {
-                    "question": "Bạn ăn sáng lúc mấy giờ?"
+                    "question": "Bạn sinh vào năm mấy?"
                   },
                   {
-                    "question": "Bạn thường đi làm / đi học lúc mấy giờ?"
-                  },
-                  {
-                    "question": "Bạn ăn trưa lúc mấy giờ?"
-                  },
-                  {
-                    "question": "Bạn về nhà lúc mấy giờ?"
-                  },
-                  {
-                    "question": "Bạn thường đi chợ lúc mấy giờ?"
-                  },
-                  {
-                    "question": "Bạn thường tập thể dục lúc mấy giờ?"
-                  },
-                  {
-                    "question": "Bạn thường ăn tối lúc mấy giờ?"
-                  },
-                  {
-                    "question": "Bạn thường đi ngủ lúc mấy giờ?"
+                    "question": "Bạn tính đi Việt Nam vào tháng mấy?"
                   }
                 ],
-                "num": 16
+                "num": 21
               }
             ]
           }

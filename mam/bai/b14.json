@@ -1,0 +1,843 @@
+{
+  "id": "b14",
+  "num": 14,
+  "title": "Đi từ Hà Nội tới Sài Gòn bằng máy bay mất bao lâu?",
+  "_guide": {
+    "doc": "App bo qua key bat dau bang '_'.",
+    "todo_audio": "Phan Nghe: moi cau 1 file, audio/b14/nam/listen_01.mp3 den listen_04.mp3 (doc ca cau hoi: Di tu Sai Gon toi Can Tho bang xe khach mat bao lau? / Di tu Can Tho toi Bac Lieu mat bao lau? / Di tu Bac Lieu toi Ca Mau mat bao lau? / Di tu Ca Mau ve Sai Gon mat bao lau?). Cac trang teach khong dung audio. Phan Tong hop: audio/b14/nam/sum_<slug>.mp3 (slug = chu khong dau, noi bang _), gom: sum_du_an, sum_bat_dau, sum_bang, sum_may_bay, sum_xe_buyt, sum_o_to, sum_xe_may, sum_di_bo, sum_truong, sum_cho_lam, sum_gan, sum_xa, sum_nua, sum_tai_vi, sum_mat, sum_tieng, sum_minh_lam_viec_tu_9_gio_sang_toi_6_gio_toi, sum_hoc_sinh_thuong_toi_truong_bang_xe_buyt, sum_ban_di_lam_bang_gi, sum_di_tu_vung_tau_toi_binh_duong_bang_o_to_mat_bao_lau, sum_nau_com_thuong_mat_bon_muoi_lam_phut."
+  },
+  "flow": true,
+  "flat": true,
+  "sections": [
+    {
+      "id": "tu-toi",
+      "titleVi": "Từ... tới...",
+      "titleEn": "From ... to ...",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "tu-toi",
+          "label": "Từ... tới...",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "FROM ... TO ...",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{từ::pink}} ... {{tới::lav}}” to describe a starting point and an ending point. It can be used with both time and places.",
+                  "en": "We use “{{từ::pink}} ... {{tới::lav}}” to describe a starting point and an ending point. It can be used with both time and places."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "{{Từ::pink}} + [time A] + {{tới::lav}} + [time B]"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "From noon to evening.",
+              "vi": "{{Từ::pink}} trưa {{tới::lav}} tối."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I work from 9 in the morning to 6 in the evening.",
+              "vi": "Mình làm việc {{từ::pink}} 9 giờ sáng {{tới::lav}} 6 giờ tối."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I usually work from Monday to Friday.",
+              "vi": "Mình thường làm {{từ::pink}} thứ Hai {{tới::lav}} thứ Sáu."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "On Saturdays, Minh only works from noon to 4 in the afternoon.",
+              "vi": "Vào thứ Bảy, Minh chỉ làm {{từ::pink}} trưa {{tới::lav}} 4 giờ chiều thôi."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "From last year to this year.",
+              "vi": "{{Từ::pink}} năm trước {{tới::lav}} năm nay."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Alan will be in Vietnam from March to the next month.",
+              "vi": "Alan sẽ ở Việt Nam {{từ::pink}} tháng Ba {{tới::lav}} tháng sau."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "dự án",
+                  "en": "Project",
+                  "tone": "pink"
+                },
+                {
+                  "vi": "bắt đầu",
+                  "en": "Start",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This project starts from the beginning of last week to the end of this week.",
+              "vi": "Dự án này bắt đầu {{từ::pink}} đầu tuần trước {{tới::lav}} cuối tuần này."
+            },
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "",
+              "blocks": [
+                {
+                  "type": "structure",
+                  "vi": "{{Từ::pink}} + [place A] + {{tới::lav}} + [place B]"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "From home to the airport.",
+              "vi": "{{Từ::pink}} nhà {{tới::lav}} sân bay."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "From the office to the supermarket.",
+              "vi": "{{Từ::pink}} văn phòng {{tới::lav}} siêu thị."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "From South Korea to Vietnam.",
+              "vi": "{{Từ::pink}} Hàn Quốc {{tới::lav}} Việt Nam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang",
+      "titleVi": "Bằng",
+      "titleEn": "By",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "bang",
+          "label": "Bằng",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "BY (MEANS OR METHOD)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{bằng::pink}}” to talk about the means or method used to do something. When talking about transportation, “{{bằng::pink}}” is equivalent to “by” in English.",
+                  "en": "We use “{{bằng::pink}}” to talk about the means or method used to do something. When talking about transportation, “{{bằng::pink}}” is equivalent to “by” in English."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "{{Bằng::pink}} + [means of transportation]"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "máy bay",
+                  "en": "Plane",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Go by plane.",
+              "vi": "Đi {{bằng::pink}} máy bay."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "xe buýt",
+                  "en": "Bus",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "trường",
+                  "en": "School",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Students often go to school by bus.",
+              "vi": "Học sinh thường tới trường {{bằng::pink}} xe buýt."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ô tô",
+                  "en": "Car",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Uncle Minh often goes to work by car.",
+              "vi": "Chú Minh thường đi làm {{bằng::pink}} ô tô."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "xe máy",
+                  "en": "Motorbike",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Vietnamese people usually go to work by motorbike.",
+              "vi": "Người Việt Nam thường đi làm {{bằng::pink}} xe máy."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "đi bộ",
+                  "en": "Walk / Go on foot",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Đi bộ tới + [Place]",
+                "tone": "green",
+                "text": "There's no need to say “Đi bằng đi bộ”. Just use this structure."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I often walk to the supermarket.",
+              "vi": "Mình thường {{đi bộ::green}} tới siêu thị."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "gần",
+                  "en": "Close, near",
+                  "tone": "pink"
+                },
+                {
+                  "vi": "tại vì",
+                  "en": "Because",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I often walk back home because my house is close to the office.",
+              "vi": "Mình thường {{đi bộ::green}} về nhà {{tại vì::blue}} nhà của mình gần văn phòng."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "xa",
+                  "en": "Far",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Linh often goes to the airport by bus because the airport is far from Linh's house.",
+              "vi": "Linh thường tới sân bay {{bằng::pink}} xe buýt {{tại vì::blue}} sân bay xa nhà của Linh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bang-gi",
+      "titleVi": "Bằng gì?",
+      "titleEn": "Asking about means",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "bang-gi",
+          "label": "Bằng gì?",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "ASKING ABOUT MEANS OF TRANSPORTATION",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{bằng gì::pink}}?” to ask what means of transportation someone uses.",
+                  "en": "We use “{{bằng gì::pink}}?” to ask what means of transportation someone uses."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "[Activity] + {{bằng gì::pink}}?"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How do you go to work?",
+              "vi": "Bạn đi làm {{bằng gì::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How do you usually go from home to the hospital?",
+              "vi": "Bạn thường đi từ nhà tới bệnh viện {{bằng gì::pink}}?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mat-bao-lau",
+      "titleVi": "Mất bao lâu?",
+      "titleEn": "How long does it take?",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "mat-bao-lau",
+          "label": "Mất bao lâu?",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "ASKING HOW LONG AN ACTIVITY TAKES",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{mất bao lâu::pink}}?” to ask how much time an activity takes.",
+                  "en": "We use “{{mất bao lâu::pink}}?” to ask how much time an activity takes."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "[Activity] + {{mất bao lâu::pink}}?"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How long does it take to cook rice?",
+              "vi": "Nấu cơm {{mất bao lâu::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How long does it usually take you to shower?",
+              "vi": "Bạn thường tắm {{mất bao lâu::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How long does it take to travel from Hanoi to Saigon?",
+              "vi": "Đi từ Hà Nội tới Sài Gòn {{mất bao lâu::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ô tô",
+                  "en": "Car",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How long does it take to travel from Vũng Tàu to Bình Dương by car?",
+              "vi": "Đi từ Vũng Tàu tới Bình Dương bằng ô tô {{mất bao lâu::pink}}?"
+            },
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "HOW MUCH TIME AN ACTIVITY TAKES",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "To talk about how much time an activity takes, we use “{{mất::pink}} + [Duration]”.",
+                  "en": "To talk about how much time an activity takes, we use “{{mất::pink}} + [Duration]”."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "[Activity] + {{mất::pink}} + [Duration]"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Cooking rice usually takes 45 minutes.",
+              "vi": "Nấu cơm thường {{mất::pink}} bốn mươi lăm phút."
+            },
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "vi": "“Giờ” và “tiếng”",
+                  "en": "“Giờ” vs. “Tiếng”",
+                  "tone": "purple"
+                },
+                {
+                  "type": "paragraph",
+                  "vi": "When telling the time on a clock, we use “{{giờ::blue}}”. When talking about the duration of an activity, Vietnamese people usually use “{{tiếng::lav}}” rather than “{{giờ::blue}}”.",
+                  "en": "When telling the time on a clock, we use “{{giờ::blue}}”. When talking about the duration of an activity, Vietnamese people usually use “{{tiếng::lav}}” rather than “{{giờ::blue}}”."
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I often exercise within an hour.",
+              "vi": "Mình tập thể dục thường {{mất::pink}} một {{tiếng::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "nửa",
+                  "en": "Half",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Half an hour",
+              "vi": "{{Nửa::blue}} {{tiếng::lav}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I often shower within half an hour.",
+              "vi": "Mình tắm thường {{mất::pink}} {{nửa::blue}} {{tiếng::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Going from Vũng Tàu to Saigon by car usually takes two hours and fifteen minutes.",
+              "vi": "Đi từ Vũng Tàu tới Sài Gòn bằng ô tô thường {{mất::pink}} hai {{tiếng::lav}} mười lăm phút."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Going from Sài Gòn to Hà Nội by plane often takes two hours because Sài Gòn is far away from Hà Nội.",
+              "vi": "Đi từ Sài Gòn tới Hà Nội bằng máy bay thường {{mất::pink}} hai {{tiếng::lav}} tại vì Sài Gòn xa Hà Nội."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "chỗ làm",
+                  "en": "Workplace",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I walk to the company within just ten minutes because my house is very close to the office.",
+              "vi": "Mình đi bộ tới chỗ làm chỉ {{mất::pink}} mười phút (thôi) tại vì nhà của mình rất gần văn phòng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nghe",
+      "titleVi": "Nghe",
+      "titleEn": "Listening",
+      "subtopics": [
+        {
+          "id": "nghe",
+          "label": "Nghe",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Sài Gòn tới Cần Thơ bằng xe khách mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "hơn 3 tiếng",
+                      "hơn ba tiếng"
+                    ]
+                  ],
+                  "audio": "audio/b14/{voice}/listen_01.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Cần Thơ tới Bạc Liêu mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "từ 3 tới 4 tiếng",
+                      "từ ba tới bốn tiếng"
+                    ]
+                  ],
+                  "audio": "audio/b14/{voice}/listen_02.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Bạc Liêu tới Cà Mau mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "hơn 1 tiếng 30 phút",
+                      "hơn một tiếng ba mươi phút"
+                    ]
+                  ],
+                  "audio": "audio/b14/{voice}/listen_03.mp3"
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "instructionVi": "Nghe và trả lời các câu hỏi sau.",
+              "instructionEn": "Listen and answer the following questions.",
+              "blankWidth": "22ch",
+              "items": [
+                {
+                  "template": "Đi từ Cà Mau về Sài Gòn mất bao lâu? {0}",
+                  "answers": [
+                    [
+                      "hơn 6 tiếng",
+                      "hơn sáu tiếng"
+                    ]
+                  ],
+                  "audio": "audio/b14/{voice}/listen_04.mp3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tong-hop",
+      "titleVi": "Tổng hợp",
+      "titleEn": "Summary",
+      "subtopics": [
+        {
+          "id": "tong-hop",
+          "label": "Từ vựng & ngữ pháp",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "summary",
+              "noNum": true,
+              "title": "Đi từ Hà Nội tới Sài Gòn bằng máy bay mất bao lâu?",
+              "titleEm": "tổng hợp",
+              "desc": "Describe a starting and ending point, say how you travel, and ask or say how long an activity takes.",
+              "audio": "audio/b14/{voice}/sum_{slug}.mp3",
+              "blocks": [
+                {
+                  "kind": "table",
+                  "rows": [
+                    {
+                      "group": "Từ vựng · Vocabulary"
+                    },
+                    {
+                      "vi": "dự án",
+                      "en": "project"
+                    },
+                    {
+                      "vi": "bắt đầu",
+                      "en": "to start"
+                    },
+                    {
+                      "vi": "bằng",
+                      "en": "by, using"
+                    },
+                    {
+                      "vi": "máy bay",
+                      "en": "plane"
+                    },
+                    {
+                      "vi": "xe buýt",
+                      "en": "bus"
+                    },
+                    {
+                      "vi": "ô tô",
+                      "en": "car"
+                    },
+                    {
+                      "vi": "xe máy",
+                      "en": "motorbike"
+                    },
+                    {
+                      "vi": "đi bộ",
+                      "en": "to walk, go on foot"
+                    },
+                    {
+                      "vi": "trường",
+                      "en": "school"
+                    },
+                    {
+                      "vi": "chỗ làm",
+                      "en": "workplace"
+                    },
+                    {
+                      "vi": "gần",
+                      "en": "close, near"
+                    },
+                    {
+                      "vi": "xa",
+                      "en": "far"
+                    },
+                    {
+                      "vi": "nửa",
+                      "en": "half"
+                    },
+                    {
+                      "vi": "tại vì",
+                      "en": "because"
+                    },
+                    {
+                      "vi": "mất",
+                      "en": "to take (time)"
+                    },
+                    {
+                      "vi": "tiếng",
+                      "en": "hour (duration of an activity)"
+                    }
+                  ]
+                },
+                {
+                  "kind": "table",
+                  "label": "Ngữ pháp · Grammar",
+                  "rows": [
+                    {
+                      "vi": "{{Từ::pink}} + [A] + {{tới::lav}} + [B]",
+                      "en": "A starting point and an ending point (time or place). “From home to the airport.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Bằng::pink}} + [means of transportation]",
+                      "en": "The means or method used to do something. “Go by plane.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Activity] + {{bằng gì::pink}}?",
+                      "en": "Ask what means of transportation someone uses. “How do you go to work?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Activity] + {{mất bao lâu::pink}}?",
+                      "en": "Ask how much time an activity takes. “How long does it take to cook rice?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Activity] + {{mất::pink}} + [Duration]",
+                      "en": "Say how much time an activity takes. “Cooking rice usually takes 45 minutes.”",
+                      "play": false
+                    }
+                  ],
+                  "tone": "yellow"
+                },
+                {
+                  "kind": "examples",
+                  "label": "Ví dụ · Examples",
+                  "items": [
+                    {
+                      "vi": "Mình làm việc từ 9 giờ sáng tới 6 giờ tối.",
+                      "en": "I work from 9 in the morning to 6 in the evening."
+                    },
+                    {
+                      "vi": "Học sinh thường tới trường bằng xe buýt.",
+                      "en": "Students often go to school by bus."
+                    },
+                    {
+                      "vi": "Bạn đi làm bằng gì?",
+                      "en": "How do you go to work?"
+                    },
+                    {
+                      "vi": "Đi từ Vũng Tàu tới Bình Dương bằng ô tô mất bao lâu?",
+                      "en": "How long does it take to travel from Vũng Tàu to Bình Dương by car?"
+                    },
+                    {
+                      "vi": "Nấu cơm thường mất bốn mươi lăm phút.",
+                      "en": "Cooking rice usually takes 45 minutes."
+                    }
+                  ]
+                },
+                {
+                  "kind": "tip",
+                  "label": "Mẹo · Tip",
+                  "text": "Use {{tiếng}} for the duration of an activity and {{giờ}} for the time on a clock: {{mất một tiếng}} (takes one hour), {{6 giờ tối}} (6 in the evening)."
+                }
+              ],
+              "pdf": "pdf/b14-tong-hop.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "titleVi": "Luyện tập",
+      "titleEn": "Practice",
+      "subtopics": [
+        {
+          "id": "noi",
+          "label": "Luyện tập",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "writeParagraph",
+              "num": 1,
+              "instructionVi": "Viết một đoạn văn nói về bản thân bằng cách trả lời những câu hỏi sau:",
+              "instructionEn": "Write a paragraph about yourself, answering the following questions:",
+              "questions": [
+                "Bạn thường nấu ăn mất bao lâu?",
+                "Bạn làm việc từ thứ mấy tới thứ mấy? Mỗi ngày bạn làm việc từ mấy giờ tới mấy giờ?",
+                "Bạn thường đi từ nhà tới chỗ làm bằng gì? Mất bao lâu?"
+              ],
+              "example": {
+                "label": "Mẫu",
+                "text": "Mình thường nấu ăn mất hai mươi phút. Mình đi làm từ thứ hai tới thứ sáu. Mỗi ngày mình làm việc từ chín giờ sáng tới bảy giờ tối. Mình thường đi bộ tới chỗ làm mất ba mươi phút."
+              },
+              "rows": 6,
+              "noNum": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
