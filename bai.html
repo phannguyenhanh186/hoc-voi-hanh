@@ -1949,7 +1949,7 @@
       }
       let vi = null;
       if (ex.en) {
-        wrap.appendChild(el('div', 'bai-teach-en', ex.en));
+        wrap.appendChild(hlText(el('div', 'bai-teach-en'), ex.en));   // en cũng hỗ trợ {{chữ::màu}} (tô màu đối ứng với tiếng Việt)
         if (ex.vi) {
           wrap.appendChild(el('div', 'bai-teach-down', '↓'));
           vi = hlText(el('div', 'bai-teach-vi'), ex.vi);
