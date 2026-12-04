@@ -6,7 +6,7 @@
     "doc": "App bo qua key bat dau bang '_'.",
     "todo": "Bai moi (chen vao vi tri 6, cac bai cu lui 1 bai). Da co Tong hop; chua co Nghe / Luyen tap (se bo sung sau).",
     "media": "Thu muc audio/hinh/pdf cua bai nay: audio/b6/nam/sum_<slug>.mp3 (xem todo_audio), images/b6/, pdf/bai-06.pdf.",
-    "todo_audio": "Can thu (Tong hop, audio/b6/nam/sum_<slug>.mp3): sum_khong, sum_mot, sum_hai, sum_ba, sum_bon, sum_nam, sum_sau, sum_bay, sum_tam, sum_chin, sum_muoi, sum_to, sum_ly, sum_cai_muong, sum_doi_dua, sum_nuoc_ep_cam, sum_nuoc_ep_tao, sum_da, sum_nong, sum_duong, sum_cay, sum_them, sum_it, sum_nhieu, sum_tinh_tien, sum_bang, sum_tien_mat, sum_the, sum_cho_minh_hai_to_pho_va_mot_ly_tra_da, sum_cho_minh_them_hai_ly_nuoc_ep_cam, sum_cho_minh_mot_ly_ca_phe_den_it_duong_va_nhieu_da, sum_cho_minh_ba_to_bun_bo_it_cay, sum_cho_minh_tinh_tien, sum_cho_minh_tra_bang_the. Cac trang teach khong dung audio."
+    "todo_audio": "Can thu (Tong hop, audio/b6/nam/sum_<slug>.mp3): sum_khong, sum_mot, sum_hai, sum_ba, sum_bon, sum_nam, sum_sau, sum_bay, sum_tam, sum_chin, sum_muoi, sum_to, sum_ly, sum_cai_muong, sum_doi_dua, sum_nuoc_ep_cam, sum_nuoc_ep_tao, sum_da, sum_nong, sum_duong, sum_cay, sum_them, sum_it, sum_nhieu, sum_tinh_tien, sum_tra_bang_tien_mat, sum_tra_bang_the, sum_cho_minh_hai_to_pho_va_mot_ly_tra_da, sum_cho_minh_them_hai_ly_nuoc_ep_cam, sum_cho_minh_mot_ly_ca_phe_den_it_duong_va_nhieu_da, sum_cho_minh_ba_to_bun_bo_it_cay, sum_cho_minh_tinh_tien, sum_cho_minh_tra_bang_the. Cac trang teach khong dung audio."
   },
   "flow": true,
   "flat": true,
@@ -555,26 +555,26 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "Pay by cash",
-              "vi": "Trả {{bằng::green}} tiền mặt."
+              "en": "{{Pay::pink}} {{by::green}} {{cash::blue}}",
+              "vi": "{{Trả::pink}} {{bằng::green}} {{tiền mặt::blue}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Can I pay by cash",
-              "vi": "{{Cho::lav}} mình trả {{bằng::green}} tiền mặt."
+              "en": "Can I {{pay by cash::pink}}",
+              "vi": "{{Cho::lav}} mình {{trả bằng tiền mặt::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Pay by card",
-              "vi": "Trả {{bằng::green}} thẻ."
+              "en": "{{Pay::pink}} {{by::green}} {{card::blue}}",
+              "vi": "{{Trả::pink}} {{bằng::green}} {{thẻ::blue}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "Can I pay by card",
-              "vi": "{{Cho::lav}} mình trả {{bằng::green}} thẻ."
+              "en": "Can I {{pay by card::pink}}",
+              "vi": "{{Cho::lav}} mình {{trả bằng thẻ::pink}}."
             }
           ]
         }
@@ -708,16 +708,12 @@
                       "en": "to pay (the bill)"
                     },
                     {
-                      "vi": "bằng",
-                      "en": "by, with"
+                      "vi": "trả bằng tiền mặt",
+                      "en": "to pay by cash"
                     },
                     {
-                      "vi": "tiền mặt",
-                      "en": "cash"
-                    },
-                    {
-                      "vi": "thẻ",
-                      "en": "card"
+                      "vi": "trả bằng thẻ",
+                      "en": "to pay by card"
                     }
                   ]
                 },
