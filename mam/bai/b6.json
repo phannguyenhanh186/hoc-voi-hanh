@@ -7,7 +7,7 @@
     "todo": "Bai moi (chen vao vi tri 6, cac bai cu lui 1 bai). Da co Tong hop; chua co Nghe / Luyen tap (se bo sung sau).",
     "media": "Thu muc audio/hinh/pdf cua bai nay: audio/b6/nam/sum_<slug>.mp3 (xem todo_audio), images/b6/, pdf/bai-06.pdf.",
     "todo_audio": "Can thu (Tong hop, audio/b6/nam/sum_<slug>.mp3): sum_khong, sum_mot, sum_hai, sum_ba, sum_bon, sum_nam, sum_sau, sum_bay, sum_tam, sum_chin, sum_muoi, sum_to, sum_ly, sum_cai_muong, sum_doi_dua, sum_nuoc_ep_cam, sum_nuoc_ep_tao, sum_da, sum_nong, sum_duong, sum_cay, sum_them, sum_it, sum_nhieu, sum_tinh_tien, sum_tra_bang_tien_mat, sum_tra_bang_the, sum_cho_minh_hai_to_pho_va_mot_ly_tra_da, sum_cho_minh_them_hai_ly_nuoc_ep_cam, sum_cho_minh_mot_ly_ca_phe_den_it_duong_va_nhieu_da, sum_cho_minh_ba_to_bun_bo_it_cay, sum_cho_minh_tinh_tien, sum_cho_minh_tra_bang_the. Cac trang teach khong dung audio.",
-    "todo_nghe": "audio/b6/nam: nghe1_01..05.mp3, nghe2_01..06.mp3 - chua thu am (2 bai nghe so chuyen tu bai 7 cu; nghe1 = 'chon cau tra loi dung' nhung de la dien so, nhan so hoac chu; nghe2 = nhan 4302 hoac '4 3 0 2')."
+    "todo_nghe": "audio/b6/nam: nghe1_01..05.mp3, nghe2_01..04.mp3 - chua thu am (2 bai nghe so chuyen tu bai 7 cu, moi cau 1 trang giong format bai 8; nghe1 = 'chon cau tra loi dung' nhung de la dien so, nhan so hoac chu; nghe2 = nhan 4302 hoac '4 3 0 2'). Da bo nghe2_05, nghe2_06."
   },
   "flow": true,
   "flat": true,
@@ -196,9 +196,12 @@
           "exercises": [
             {
               "type": "audioFill",
-              "num": 1,
               "instructionVi": "Nghe và chọn câu trả lời đúng.",
               "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
               "items": [
                 {
                   "template": "Xe buýt số {0}.",
@@ -209,7 +212,18 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe1_01.mp3"
-                },
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "instructionVi": "Nghe và chọn câu trả lời đúng.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
                 {
                   "template": "Nhà của Nhật có {0} người.",
                   "answers": [
@@ -219,7 +233,18 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe1_02.mp3"
-                },
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "instructionVi": "Nghe và chọn câu trả lời đúng.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
                 {
                   "template": "Linh năm nay {0} tuổi.",
                   "answers": [
@@ -229,7 +254,18 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe1_03.mp3"
-                },
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "instructionVi": "Nghe và chọn câu trả lời đúng.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "items": [
                 {
                   "template": "Phòng số {0}.",
                   "answers": [
@@ -239,7 +275,18 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe1_04.mp3"
-                },
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "instructionVi": "Nghe và chọn câu trả lời đúng.",
+              "instructionEn": "Listen and choose the correct answer.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 4,
+              "items": [
                 {
                   "template": "Số điện thoại của chị Tuyền là 083 153 {0}.",
                   "answers": [
@@ -253,9 +300,12 @@
             },
             {
               "type": "audioFill",
-              "num": 2,
               "instructionVi": "Nghe và điền số vào chỗ trống.",
               "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
               "items": [
                 {
                   "template": "091 151 {0}",
@@ -265,7 +315,18 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe2_01.mp3"
-                },
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "instructionVi": "Nghe và điền số vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
                 {
                   "template": "093 227 {0}",
                   "answers": [
@@ -274,7 +335,18 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe2_02.mp3"
-                },
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "instructionVi": "Nghe và điền số vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
                 {
                   "template": "083 {0} {1}",
                   "answers": [
@@ -286,7 +358,18 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe2_03.mp3"
-                },
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "instructionVi": "Nghe và điền số vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "items": [
                 {
                   "template": "028 {0} {1}",
                   "answers": [
@@ -298,36 +381,6 @@
                     ]
                   ],
                   "audio": "audio/b6/{voice}/nghe2_04.mp3"
-                },
-                {
-                  "template": "{0} {1} {2}",
-                  "answers": [
-                    [
-                      "094"
-                    ],
-                    [
-                      "321"
-                    ],
-                    [
-                      "8692"
-                    ]
-                  ],
-                  "audio": "audio/b6/{voice}/nghe2_05.mp3"
-                },
-                {
-                  "template": "{0} {1} {2}",
-                  "answers": [
-                    [
-                      "070"
-                    ],
-                    [
-                      "304"
-                    ],
-                    [
-                      "5852"
-                    ]
-                  ],
-                  "audio": "audio/b6/{voice}/nghe2_06.mp3"
                 }
               ]
             }
