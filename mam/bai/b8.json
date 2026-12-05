@@ -4,7 +4,7 @@
   "title": "Sinh nhật của bạn là ngày mấy?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo_audio": "Giu: nghe1_01..08, nghe2_01..05 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_ngay, sum_thang, sum_nam, sum_vao, sum_tinh, sum_mua, sum_dien_thoai, sum_may_tinh, sum_sinh, sum_ngan, sum_ngan_le, sum_may, sum_minh_di_du_lich_vao_ngay_muoi_bon, sum_minh_tinh_di_sai_gon_vao_thang_bay, sum_co_bay_mua_nha_vao_nam_2025, sum_hom_nay_la_ngay_may, sum_ban_sinh_vao_ngay_may_thang_may_minh_sinh_vao_ngay_hai_muoi_thang_nam, sum_minh_sinh_vao_nam_hai_ngan_le_nam. Cac trang teach khong dung audio. Audio cu pron_*, vocab_*, ex2_*, ex5_*, nghe3_* khong con dung. Them (Tong hop - so): sum_muoi, sum_muoi_mot, sum_muoi_lam, sum_hai_muoi, sum_ba_muoi_mot, sum_bon_muoi_tu, sum_nam_muoi_lam, sum_chin_muoi_chin, sum_mot, sum_tu, sum_lam."
+    "todo_audio": "Giu: nghe1_01..08, nghe2_01..05 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_ngay, sum_thang, sum_nam, sum_vao, sum_tinh, sum_mua, sum_dien_thoai, sum_may_tinh, sum_sinh, sum_ngan, sum_ngan_le, sum_may, sum_muoi_mot, sum_muoi_lam, sum_ba_muoi_mot, sum_bon_muoi_tu, sum_bay_muoi_lam, sum_chin_muoi_chin, sum_mot, sum_tu, sum_lam, sum_muoi_ba, sum_hai_muoi_tu_hai_muoi_bon, sum_nam_muoi_lam, sum_minh_di_du_lich_vao_ngay_muoi_bon, sum_minh_tinh_di_sai_gon_vao_thang_bay, sum_co_bay_mua_nha_vao_nam_2025, sum_hom_nay_la_ngay_may, sum_ban_sinh_vao_ngay_may_thang_may_minh_sinh_vao_ngay_hai_muoi_thang_nam, sum_minh_sinh_vao_nam_hai_ngan_le_nam. Cac trang teach khong dung audio. Audio cu pron_*, vocab_*, ex2_*, ex5_*, nghe3_* khong con dung."
   },
   "flow": true,
   "flat": true,
@@ -1149,8 +1149,8 @@
                       "en": "forty-four (44)"
                     },
                     {
-                      "vi": "năm mươi lăm",
-                      "en": "fifty-five (55)"
+                      "vi": "bảy mươi lăm",
+                      "en": "seventy-five (75)"
                     },
                     {
                       "vi": "chín mươi chín",
