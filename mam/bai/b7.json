@@ -4,10 +4,13 @@
   "title": "Em thường đi chơi vào tối Chủ Nhật.",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo": "Bai 7 viet lai: Thu trong tuan, Buoi, Thuong, Tong hop. CHUA CO: Nghe (bo sung sau; 2 bai nghe so da chuyen sang bai 6) va Luyen tap (bo sung sau). Da bo: phat am, so 0-10, ngu phap/doc/viet/noi cu.",
+    "todo": "Bai 7: Thu trong tuan, Buoi, Thuong, Nghe, Tong hop, Luyen tap. Da bo: phat am, so 0-10, ngu phap/doc/viet/noi cu.",
     "media": "audio/b7/nam/sum_<slug>.mp3 (xem todo_audio), pdf/bai-07.pdf. Khong dung hinh.",
-    "todo_audio": "Can thu (Tong hop, audio/b7/nam/sum_<slug>.mp3): sum_thu_hai, sum_thu_ba, sum_thu_tu, sum_thu_nam, sum_thu_sau, sum_thu_bay, sum_chu_nhat, sum_vao, sum_buoi_sang, sum_buoi_trua, sum_buoi_chieu, sum_buoi_toi, sum_co_buoi_hop, sum_thuong, sum_khong_thuong, sum_minh_di_lam_vao_thu_ba, sum_minh_co_buoi_hop_vao_buoi_sang_thu_tu, sum_minh_tap_the_duc_vao_buoi_chieu_thu_sau, sum_minh_di_choi_voi_ban_vao_buoi_toi_chu_nhat, sum_minh_thuong_di_cho, sum_minh_khong_thuong_uong_thuoc_vao_buoi_trua."
+    "todo_audio": "Can thu (Tong hop, audio/b7/nam/sum_<slug>.mp3): sum_thu_hai, sum_thu_ba, sum_thu_tu, sum_thu_nam, sum_thu_sau, sum_thu_bay, sum_chu_nhat, sum_vao, sum_buoi_sang, sum_buoi_trua, sum_buoi_chieu, sum_buoi_toi, sum_co_buoi_hop, sum_thuong, sum_khong_thuong, sum_minh_di_lam_vao_thu_ba, sum_minh_co_buoi_hop_vao_buoi_sang_thu_tu, sum_minh_tap_the_duc_vao_buoi_chieu_thu_sau, sum_minh_di_choi_voi_ban_vao_buoi_toi_chu_nhat, sum_minh_thuong_di_cho, sum_minh_khong_thuong_uong_thuoc_vao_buoi_trua.",
+    "todo_nghe": "audio/b7/nam: nghe1_01..07.mp3 - chua thu am. Moi cau 1 trang (giong bai 8); doc ca cau, hoc vien dien phan sau 'vao'."
   },
+  "flow": true,
+  "flat": true,
   "sections": [
     {
       "id": "thu",
@@ -452,6 +455,167 @@
       ]
     },
     {
+      "id": "nghe",
+      "titleVi": "Nghe",
+      "titleEn": "Listening",
+      "subtopics": [
+        {
+          "id": "nghe",
+          "label": "Nghe",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "audioFill",
+              "blankWidth": "24ch",
+              "instructionVi": "Nghe và điền vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 0,
+              "items": [
+                {
+                  "audio": "audio/b7/{voice}/nghe1_01.mp3",
+                  "template": "Lan đi du lịch vào {0}.",
+                  "answers": [
+                    [
+                      "thứ Sáu"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "24ch",
+              "instructionVi": "Nghe và điền vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 1,
+              "items": [
+                {
+                  "audio": "audio/b7/{voice}/nghe1_02.mp3",
+                  "template": "Huy thường có buổi họp vào {0}.",
+                  "answers": [
+                    [
+                      "thứ Tư"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "24ch",
+              "instructionVi": "Nghe và điền vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 2,
+              "items": [
+                {
+                  "audio": "audio/b7/{voice}/nghe1_03.mp3",
+                  "template": "Linh về nhà vào {0}.",
+                  "answers": [
+                    [
+                      "Chủ Nhật"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "24ch",
+              "instructionVi": "Nghe và điền vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 3,
+              "items": [
+                {
+                  "audio": "audio/b7/{voice}/nghe1_04.mp3",
+                  "template": "Bình thường đi chợ vào {0}.",
+                  "answers": [
+                    [
+                      "buổi chiều thứ Bảy"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "24ch",
+              "instructionVi": "Nghe và điền vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 4,
+              "items": [
+                {
+                  "audio": "audio/b7/{voice}/nghe1_05.mp3",
+                  "template": "Chị Trang không thường tới văn phòng vào {0}.",
+                  "answers": [
+                    [
+                      "buổi sáng thứ Năm"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "24ch",
+              "instructionVi": "Nghe và điền vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 5,
+              "items": [
+                {
+                  "audio": "audio/b7/{voice}/nghe1_06.mp3",
+                  "template": "Anh Vinh không thường đi chơi vào {0}.",
+                  "answers": [
+                    [
+                      "buổi tối thứ Hai"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "audioFill",
+              "blankWidth": "24ch",
+              "instructionVi": "Nghe và điền vào chỗ trống.",
+              "instructionEn": "Listen and fill in the blanks.",
+              "num": 1,
+              "noNum": true,
+              "plainNum": true,
+              "startAt": 6,
+              "items": [
+                {
+                  "audio": "audio/b7/{voice}/nghe1_07.mp3",
+                  "template": "Cô Nga không thường ăn vào {0}.",
+                  "answers": [
+                    [
+                      "buổi trưa thứ Ba"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tong-hop",
       "titleVi": "Tổng hợp",
       "titleEn": "Summary",
@@ -614,6 +778,33 @@
                 }
               ],
               "pdf": "pdf/bai-07.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "titleVi": "Luyện tập",
+      "titleEn": "Practice",
+      "subtopics": [
+        {
+          "id": "noi",
+          "label": "Luyện tập",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "writeParagraph",
+              "instructionVi": "",
+              "instructionEn": "Make sentences using phrases and words you've learned, from thường to không thường, from thứ Hai to Chủ Nhật, from buổi sáng to buổi chiều.",
+              "questions": [],
+              "example": {
+                "label": "Mẫu",
+                "text": "Mình thường ở nhà vào tối thứ Bảy và tối Chủ Nhật. Mình thường có buổi họp vào sáng thứ Ba. Mình không thường nấu ăn vào tối thứ Sáu."
+              },
+              "rows": 6,
+              "num": 1,
+              "noNum": true
             }
           ]
         }
