@@ -6,7 +6,7 @@
     "doc": "App bo qua key bat dau bang '_'.",
     "todo": "Bai moi (chen vao vi tri 6, cac bai cu lui 1 bai). Da co Tong hop; chua co Nghe / Luyen tap (se bo sung sau).",
     "media": "Thu muc audio/hinh/pdf cua bai nay: audio/b6/nam/sum_<slug>.mp3 (xem todo_audio), images/b6/, pdf/bai-06.pdf.",
-    "todo_audio": "Can thu (Tong hop, audio/b6/nam/sum_<slug>.mp3): sum_khong, sum_mot, sum_hai, sum_ba, sum_bon, sum_nam, sum_sau, sum_bay, sum_tam, sum_chin, sum_muoi, sum_to, sum_ly, sum_cai_muong, sum_doi_dua, sum_nuoc_ep_cam, sum_nuoc_ep_tao, sum_da, sum_nong, sum_duong, sum_cay, sum_them, sum_it, sum_nhieu, sum_tinh_tien, sum_tra_bang_tien_mat, sum_tra_bang_the, sum_cho_minh_hai_to_pho_va_mot_ly_tra_da, sum_cho_minh_them_hai_ly_nuoc_ep_cam, sum_cho_minh_mot_ly_ca_phe_den_it_duong_va_nhieu_da, sum_cho_minh_ba_to_bun_bo_it_cay, sum_cho_minh_tinh_tien, sum_cho_minh_tra_bang_the. Cac trang teach khong dung audio.",
+    "todo_audio": "Can thu (Tong hop, audio/b6/nam/sum_<slug>.mp3): sum_khong, sum_mot, sum_hai, sum_ba, sum_bon, sum_nam, sum_sau, sum_bay, sum_tam, sum_chin, sum_muoi, sum_hai_muoi, sum_ba_muoi, sum_bon_muoi, sum_nam_muoi, sum_sau_muoi, sum_bay_muoi, sum_tam_muoi, sum_chin_muoi, sum_ngan, sum_to, sum_ly, sum_cai_muong, sum_doi_dua, sum_nuoc_ep_cam, sum_nuoc_ep_tao, sum_da, sum_nong, sum_duong, sum_cay, sum_them, sum_it, sum_nhieu, sum_tinh_tien, sum_bao_nhieu_tien, sum_dong, sum_tra_bang_tien_mat, sum_tra_bang_the, sum_cho_minh_hai_to_pho_va_mot_ly_tra_da, sum_cho_minh_them_hai_ly_nuoc_ep_cam, sum_cho_minh_mot_ly_ca_phe_den_it_duong_va_nhieu_da, sum_cho_minh_ba_to_bun_bo_it_cay, sum_cho_minh_tinh_tien, sum_cua_minh_bao_nhieu_tien, sum_cua_anh_chi_nam_muoi_ngan_dong, sum_cho_minh_tra_bang_the.",
     "todo_nghe": "audio/b6/nam: nghe1_01..05.mp3, nghe2_01..04.mp3 - chua thu am (2 bai nghe so chuyen tu bai 7 cu, moi cau 1 trang giong format bai 8; nghe1 = 'chon cau tra loi dung' nhung de la dien so, nhan so hoac chu; nghe2 = nhan 4302 hoac '4 3 0 2'). Da bo nghe2_05, nghe2_06."
   },
   "flow": true,
@@ -179,6 +179,133 @@
               "noNum": true,
               "en": "Six cups of apple juice",
               "vi": "Sáu {{ly::lav}} nước ép táo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chuc",
+      "titleVi": "Số 20-90",
+      "titleEn": "Multiples of ten (20-90)",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "chuc",
+          "label": "Số 20-90",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "MULTIPLES OF TEN",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "Counting multiples of ten is very simple, and it follows this formula:",
+                  "en": "Counting multiples of ten is very simple, and it follows this formula:"
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "[Tens Digit] + {{mươi::pink}}"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "20",
+              "vi": "{{Hai::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "30",
+              "vi": "{{Ba::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "40",
+              "vi": "{{Bốn::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "50",
+              "vi": "{{Năm::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "60",
+              "vi": "{{Sáu::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "70",
+              "vi": "{{Bảy::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "80",
+              "vi": "{{Tám::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "90",
+              "vi": "{{Chín::lav}} {{mươi::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ngàn",
+                  "en": "Thousand",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "1,000",
+              "vi": "{{Một::lav}} {{ngàn::green}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "3,000",
+              "vi": "{{Ba::lav}} {{ngàn::green}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "10,000",
+              "vi": "{{Mười::lav}} {{ngàn::green}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "40,000",
+              "vi": "{{Bốn::lav}} {{mươi::pink}} {{ngàn::green}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "70,000",
+              "vi": "{{Bảy::lav}} {{mươi::pink}} {{ngàn::green}}"
             }
           ]
         }
@@ -758,6 +885,92 @@
               "vi": "{{Cho::lav}} mình thêm hai tô phở bò và {{cho::lav}} mình {{tính tiền::pink}}."
             },
             {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "THE PRICE",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "When making payment, cashiers and waiters will state the price as follows:",
+                  "en": "When making payment, cashiers and waiters will state the price as follows:"
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "{{Của anh/chị::green}} + [Price] + {{đồng::blue}}"
+                },
+                {
+                  "type": "paragraph",
+                  "vi": "= Yours is [Price] dong",
+                  "en": "= Yours is [Price] dong"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Yours::green}} is {{50,000::lav}} {{dong::blue}}.",
+              "vi": "{{Của anh/chị::green}} {{năm mươi ngàn::lav}} {{đồng::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Yours::green}} is {{90,000::lav}} {{dong::blue}}.",
+              "vi": "{{Của anh/chị::green}} {{chín mươi ngàn::lav}} {{đồng::blue}}."
+            },
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "ASKING THE PRICE",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "To ask for the total payment, simply make the price statement into a “how many / how much” question with the question word “{{bao nhiêu tiền::pink}}?”",
+                  "en": "To ask for the total payment, simply make the price statement into a “how many / how much” question with the question word “{{bao nhiêu tiền::pink}}?”"
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "{{Của::green}} + [Your pronoun] + {{bao nhiêu tiền::pink}}?"
+                },
+                {
+                  "type": "paragraph",
+                  "vi": "= Mine is how much money?",
+                  "en": "= Mine is how much money?"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{How much money::pink}} is {{mine::green}}?",
+              "vi": "{{Của::green}} mình/anh/chị {{bao nhiêu tiền::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Can I pay? {{How much money::pink}} is {{mine::green}}?",
+              "vi": "Cho mình tính tiền. {{Của::green}} mình {{bao nhiêu tiền::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Yours::green}} is {{20,000::lav}} {{dong::blue}}.",
+              "vi": "{{Của anh/chị::green}} {{hai mươi ngàn::lav}} {{đồng::blue}}."
+            },
+            {
               "type": "teach",
               "noNum": true,
               "en": "{{Pay::pink}} {{by::green}} {{cash::blue}}",
@@ -800,7 +1013,7 @@
               "noNum": true,
               "title": "Cho em hai tô phở và một ly trà đá.",
               "titleEm": "tổng hợp",
-              "desc": "Count from 0 to 10, order food and drinks, ask for more or less, and pay.",
+              "desc": "Count to 90 and thousands, order food and drinks, ask for more or less, and pay.",
               "audio": "audio/b6/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
@@ -852,6 +1065,45 @@
                     {
                       "vi": "mười",
                       "en": "10"
+                    },
+                    {
+                      "group": "Bội số của mười · Multiples of ten"
+                    },
+                    {
+                      "vi": "hai mươi",
+                      "en": "20"
+                    },
+                    {
+                      "vi": "ba mươi",
+                      "en": "30"
+                    },
+                    {
+                      "vi": "bốn mươi",
+                      "en": "40"
+                    },
+                    {
+                      "vi": "năm mươi",
+                      "en": "50"
+                    },
+                    {
+                      "vi": "sáu mươi",
+                      "en": "60"
+                    },
+                    {
+                      "vi": "bảy mươi",
+                      "en": "70"
+                    },
+                    {
+                      "vi": "tám mươi",
+                      "en": "80"
+                    },
+                    {
+                      "vi": "chín mươi",
+                      "en": "90"
+                    },
+                    {
+                      "vi": "ngàn",
+                      "en": "thousand"
                     },
                     {
                       "group": "Từ vựng · Vocabulary"
@@ -913,6 +1165,14 @@
                       "en": "to pay (the bill)"
                     },
                     {
+                      "vi": "bao nhiêu tiền",
+                      "en": "how much money"
+                    },
+                    {
+                      "vi": "đồng",
+                      "en": "dong (Vietnamese currency)"
+                    },
+                    {
                       "vi": "trả bằng tiền mặt",
                       "en": "to pay by cash"
                     },
@@ -955,6 +1215,21 @@
                       "vi": "{{Trả::green}} + {{bằng::green}} + [Payment]",
                       "en": "Pay by cash or card. “Can I pay by card?” = Cho mình trả bằng thẻ.",
                       "play": false
+                    },
+                    {
+                      "vi": "[Tens Digit] + {{mươi::pink}}",
+                      "en": "Multiples of ten, 20 to 90. “20” = hai mươi. “40,000” = bốn mươi ngàn.",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Của anh/chị::green}} + [Price] + {{đồng::blue}}",
+                      "en": "How cashiers and waiters state the price. “Yours is 50,000 dong.” = Của anh/chị năm mươi ngàn đồng.",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Của::green}} + [Your pronoun] + {{bao nhiêu tiền::pink}}?",
+                      "en": "Ask for the total. “How much money is mine?” = Của mình bao nhiêu tiền?",
+                      "play": false
                     }
                   ],
                   "tone": "yellow"
@@ -982,6 +1257,14 @@
                     {
                       "vi": "Cho mình tính tiền.",
                       "en": "Can I pay?"
+                    },
+                    {
+                      "vi": "Của mình bao nhiêu tiền?",
+                      "en": "How much money is mine?"
+                    },
+                    {
+                      "vi": "Của anh/chị năm mươi ngàn đồng.",
+                      "en": "Yours is 50,000 dong."
                     },
                     {
                       "vi": "Cho mình trả bằng thẻ.",
