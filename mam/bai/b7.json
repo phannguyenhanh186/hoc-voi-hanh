@@ -6,7 +6,7 @@
     "doc": "App bo qua key bat dau bang '_'.",
     "todo": "Bai 7 viet lai: Thu trong tuan, Buoi, Thuong, Tong hop. CHUA CO: Nghe (bo sung sau; 2 bai nghe so da chuyen sang bai 6) va Luyen tap (bo sung sau). Da bo: phat am, so 0-10, ngu phap/doc/viet/noi cu.",
     "media": "audio/b7/nam/sum_<slug>.mp3 (xem todo_audio), pdf/bai-07.pdf. Khong dung hinh.",
-    "todo_audio": "Can thu (Tong hop, audio/b7/nam/sum_<slug>.mp3): sum_thu_hai, sum_thu_ba, sum_thu_tu, sum_thu_nam, sum_thu_sau, sum_thu_bay, sum_chu_nhat, sum_vao, sum_buoi_sang, sum_buoi_trua, sum_buoi_chieu, sum_buoi_toi, sum_co_buoi_hop, sum_thuong, sum_khong_thuong, sum_minh_di_lam_vao_thu_ba, sum_minh_co_buoi_hop_vao_buoi_sang_thu_ba, sum_minh_tap_the_duc_vao_buoi_chieu_thu_sau, sum_minh_di_choi_voi_ban_vao_toi_chu_nhat, sum_minh_thuong_di_cho, sum_minh_khong_thuong_uong_thuoc_vao_buoi_trua."
+    "todo_audio": "Can thu (Tong hop, audio/b7/nam/sum_<slug>.mp3): sum_thu_hai, sum_thu_ba, sum_thu_tu, sum_thu_nam, sum_thu_sau, sum_thu_bay, sum_chu_nhat, sum_vao, sum_buoi_sang, sum_buoi_trua, sum_buoi_chieu, sum_buoi_toi, sum_co_buoi_hop, sum_thuong, sum_khong_thuong, sum_minh_di_lam_vao_thu_ba, sum_minh_co_buoi_hop_vao_buoi_sang_thu_tu, sum_minh_tap_the_duc_vao_buoi_chieu_thu_sau, sum_minh_di_choi_voi_ban_vao_toi_chu_nhat, sum_minh_thuong_di_cho, sum_minh_khong_thuong_uong_thuoc_vao_buoi_trua."
   },
   "sections": [
     {
@@ -586,8 +586,8 @@
                       "en": "I went to work on Tuesday."
                     },
                     {
-                      "vi": "Mình có buổi họp vào buổi sáng thứ Ba.",
-                      "en": "I have a meeting on Tuesday morning."
+                      "vi": "Mình có buổi họp vào buổi sáng thứ Tư.",
+                      "en": "I have a meeting on Wednesday morning."
                     },
                     {
                       "vi": "Mình tập thể dục vào buổi chiều thứ Sáu.",
