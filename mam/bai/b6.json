@@ -211,7 +211,7 @@
                   "audio": "audio/b6/{voice}/nghe1_01.mp3"
                 },
                 {
-                  "template": "Nhà Nhật có {0} người.",
+                  "template": "Nhà của Nhật có {0} người.",
                   "answers": [
                     [
                       "5",
