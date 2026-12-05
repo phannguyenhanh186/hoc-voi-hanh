@@ -4,11 +4,320 @@
   "title": "Sinh nhật của bạn là ngày mấy?",
   "_guide": {
     "doc": "App bo qua key bat dau bang '_'.",
-    "todo_audio": "Giu: nghe1_01..08, nghe2_01..05 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_ngay, sum_thang, sum_nam, sum_vao, sum_tinh, sum_mua, sum_dien_thoai, sum_may_tinh, sum_sinh, sum_ngan, sum_ngan_le, sum_may, sum_minh_di_du_lich_vao_ngay_muoi_bon, sum_minh_tinh_di_sai_gon_vao_thang_bay, sum_co_bay_mua_nha_vao_nam_2025, sum_hom_nay_la_ngay_may, sum_ban_sinh_vao_ngay_may_thang_may_minh_sinh_vao_ngay_hai_muoi_thang_nam, sum_minh_sinh_vao_nam_hai_ngan_le_nam. Cac trang teach khong dung audio. Audio cu pron_*, vocab_*, ex2_*, ex5_*, nghe3_* khong con dung."
+    "todo_audio": "Giu: nghe1_01..08, nghe2_01..05 (phan Nghe). Can thu them (Tong hop, audio/b8/nam/sum_<slug>.mp3): sum_ngay, sum_thang, sum_nam, sum_vao, sum_tinh, sum_mua, sum_dien_thoai, sum_may_tinh, sum_sinh, sum_ngan, sum_ngan_le, sum_may, sum_minh_di_du_lich_vao_ngay_muoi_bon, sum_minh_tinh_di_sai_gon_vao_thang_bay, sum_co_bay_mua_nha_vao_nam_2025, sum_hom_nay_la_ngay_may, sum_ban_sinh_vao_ngay_may_thang_may_minh_sinh_vao_ngay_hai_muoi_thang_nam, sum_minh_sinh_vao_nam_hai_ngan_le_nam. Cac trang teach khong dung audio. Audio cu pron_*, vocab_*, ex2_*, ex5_*, nghe3_* khong con dung. Them (Tong hop - so): sum_muoi, sum_muoi_mot, sum_muoi_lam, sum_hai_muoi, sum_ba_muoi_mot, sum_bon_muoi_tu, sum_nam_muoi_lam, sum_chin_muoi_chin, sum_mot, sum_tu, sum_lam."
   },
   "flow": true,
   "flat": true,
   "sections": [
+    {
+      "id": "so-11-19",
+      "titleVi": "Số 11 – 19",
+      "titleEn": "Numbers 11 – 19",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "so-11-19",
+          "label": "Số 11 – 19",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "11 – 19",
+                  "en": "Numbers 11 to 19"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "Mười",
+                      "en": "Ten",
+                      "tone": "pink"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "[Ones Digit]",
+                      "en": "1 – 9",
+                      "tone": "blue"
+                    }
+                  ]
+                ],
+                "note": "Counting from 11 to 19 in Vietnamese follows this formula: {{Mười::pink}} + [Ones Digit]"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "11",
+              "vi": "{{Mười::pink}} một"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "12",
+              "vi": "{{Mười::pink}} hai"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "13",
+              "vi": "{{Mười::pink}} ba"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "14",
+              "vi": "{{Mười::pink}} bốn"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "mười lăm",
+                  "en": "15 (not “mười năm”)",
+                  "tone": "yellow"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "15",
+              "vi": "{{Mười::pink}} {{lăm::yellow}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "lăm",
+                "tone": "yellow",
+                "text": "For the number 15, you say “mười lăm” instead of “mười năm”. In Vietnamese, the word “năm” also means “year”. Changing it to “lăm” in the unit position avoids confusion with the phrase “ten years” (mười năm). This rule also applies to other double-digit numbers ending in 5 (such as 25, 35, etc.)."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "16",
+              "vi": "{{Mười::pink}} sáu"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "17",
+              "vi": "{{Mười::pink}} bảy"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "18",
+              "vi": "{{Mười::pink}} tám"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "19",
+              "vi": "{{Mười::pink}} chín"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "so-20-99",
+      "titleVi": "Số 20 – 99",
+      "titleEn": "Numbers 20 – 99",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "so-20-99",
+          "label": "Số 20 – 99",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "20 – 99",
+                  "en": "Numbers 20 to 99"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "[Tens Digit]",
+                      "en": "2 – 9",
+                      "tone": "blue"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "mươi",
+                      "en": "ten (tens)",
+                      "tone": "pink"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "[Ones Digit]",
+                      "en": "1 – 9",
+                      "tone": "lav"
+                    }
+                  ]
+                ],
+                "note": "Numbers from 20 to 99 follow a simple formula: [Tens Digit] + {{mươi::pink}} + [Ones Digit]"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "22",
+              "vi": "Hai {{mươi::pink}} hai"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "35",
+              "vi": "Ba {{mươi::pink}} {{lăm::yellow}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "46",
+              "vi": "Bốn {{mươi::pink}} sáu"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "57",
+              "vi": "Năm {{mươi::pink}} bảy"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "89",
+              "vi": "Tám {{mươi::pink}} chín"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "3 changes",
+                "tone": "green",
+                "text": "To form any number in between, attach the single digit (1–9) after “mươi”, but keep these three changes in mind."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "mốt",
+                  "en": "1 (after mươi)",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Ending in 1: mốt",
+                "tone": "green",
+                "text": "When the ones digit is 1, say “mốt” (not “một”)."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "31",
+              "vi": "Ba {{mươi::pink}} {{mốt::green}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "61",
+              "vi": "Sáu {{mươi::pink}} {{mốt::green}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "41",
+              "vi": "Bốn {{mươi::pink}} {{mốt::green}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "tư",
+                  "en": "4 (after mươi)",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Ending in 4: bốn / tư",
+                "tone": "blue",
+                "text": "Both “bốn” and “tư” are correct. “Tư” is very common in daily speech."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "44",
+              "vi": "Bốn {{mươi::pink}} bốn / Bốn {{mươi::pink}} {{tư::blue}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "74",
+              "vi": "Bảy {{mươi::pink}} bốn / Bảy {{mươi::pink}} {{tư::blue}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "24",
+              "vi": "Hai {{mươi::pink}} bốn / Hai {{mươi::pink}} {{tư::blue}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Ending in 5: lăm",
+                "tone": "yellow",
+                "text": "When the ones digit is 5, say “lăm” (not “năm”)."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "85",
+              "vi": "Tám {{mươi::pink}} {{lăm::yellow}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "95",
+              "vi": "Chín {{mươi::pink}} {{lăm::yellow}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "55",
+              "vi": "Năm {{mươi::pink}} {{lăm::yellow}}"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ngay-thang-nam",
       "titleVi": "Ngày - Tháng - Năm",
@@ -763,7 +1072,7 @@
               "noNum": true,
               "title": "Sinh nhật của bạn là ngày mấy?",
               "titleEm": "tổng hợp",
-              "desc": "Say the day, month, and year, talk about plans and birthdays, and ask about dates.",
+              "desc": "Count 11–99, say the day, month, and year, talk about plans and birthdays, and ask about dates.",
               "audio": "audio/b8/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
@@ -819,6 +1128,53 @@
                     {
                       "vi": "mấy",
                       "en": "how many, which (unknown number)"
+                    },
+                    {
+                      "group": "Số · Numbers"
+                    },
+                    {
+                      "vi": "mười",
+                      "en": "ten"
+                    },
+                    {
+                      "vi": "mười một",
+                      "en": "eleven (11)"
+                    },
+                    {
+                      "vi": "mười lăm",
+                      "en": "fifteen (15)"
+                    },
+                    {
+                      "vi": "hai mươi",
+                      "en": "twenty (20)"
+                    },
+                    {
+                      "vi": "ba mươi mốt",
+                      "en": "thirty-one (31)"
+                    },
+                    {
+                      "vi": "bốn mươi tư",
+                      "en": "forty-four (44)"
+                    },
+                    {
+                      "vi": "năm mươi lăm",
+                      "en": "fifty-five (55)"
+                    },
+                    {
+                      "vi": "chín mươi chín",
+                      "en": "ninety-nine (99)"
+                    },
+                    {
+                      "vi": "mốt",
+                      "en": "1 after “mươi” (21, 31, …)"
+                    },
+                    {
+                      "vi": "tư",
+                      "en": "4 after “mươi” (= bốn)"
+                    },
+                    {
+                      "vi": "lăm",
+                      "en": "5 after “mười / mươi” (= năm)"
                     }
                   ]
                 },
@@ -826,6 +1182,21 @@
                   "kind": "table",
                   "label": "Ngữ pháp · Grammar",
                   "rows": [
+                    {
+                      "vi": "{{Mười::pink}} + [Ones Digit]",
+                      "en": "11 – 19. “11” = mười một, “15” = mười lăm.",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Tens Digit] + {{mươi::pink}} + [Ones Digit]",
+                      "en": "20 – 99. “22” = hai mươi hai, “46” = bốn mươi sáu.",
+                      "play": false
+                    },
+                    {
+                      "vi": "…{{mươi mốt::green}} / …{{mươi tư::blue}} / …{{mươi lăm::yellow}}",
+                      "en": "Ending in 1 = mốt, 4 = bốn / tư, 5 = lăm. “31” = ba mươi mốt.",
+                      "play": false
+                    },
                     {
                       "vi": "{{Ngày::pink}} + [Number]",
                       "en": "The day of the month. “the 2nd” = ngày hai.",
@@ -864,6 +1235,22 @@
                   "label": "Ví dụ · Examples",
                   "items": [
                     {
+                      "vi": "Mười lăm",
+                      "en": "15"
+                    },
+                    {
+                      "vi": "Hai mươi tư / hai mươi bốn",
+                      "en": "24"
+                    },
+                    {
+                      "vi": "Ba mươi mốt",
+                      "en": "31"
+                    },
+                    {
+                      "vi": "Năm mươi lăm",
+                      "en": "55"
+                    },
+                    {
                       "vi": "Mình đi du lịch vào ngày mười bốn.",
                       "en": "I went traveling on the 14th."
                     },
@@ -892,7 +1279,7 @@
                 {
                   "kind": "tip",
                   "label": "Mẹo · Tip",
-                  "text": "April is {{tháng Tư}} (not tháng Bốn). Years just over 2000 use {{ngàn lẻ}}: {{hai ngàn lẻ năm}} = 2005."
+                  "text": "Numbers ending in 5 use {{lăm}} (mười lăm = 15, vì “năm” còn là “year”); ending in 1 use {{mốt}} (ba mươi mốt = 31); ending in 4 can be {{bốn}} or {{tư}}. April is {{tháng Tư}} (not tháng Bốn). Years just over 2000 use {{ngàn lẻ}}: {{hai ngàn lẻ năm}} = 2005."
                 }
               ],
               "pdf": "pdf/bai-08.pdf"
