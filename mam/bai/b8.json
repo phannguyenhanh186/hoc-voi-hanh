@@ -128,13 +128,13 @@
     },
     {
       "id": "so-20-99",
-      "titleVi": "Số 20 – 99",
-      "titleEn": "Numbers 20 – 99",
+      "titleVi": "Số 21 – 99",
+      "titleEn": "Numbers 21 – 99",
       "enOnly": true,
       "subtopics": [
         {
           "id": "so-20-99",
-          "label": "Số 20 – 99",
+          "label": "Số 21 – 99",
           "hideLabel": true,
           "exercises": [
             {
@@ -143,8 +143,8 @@
               "diagram": {
                 "kind": "formula",
                 "title": {
-                  "vi": "20 – 99",
-                  "en": "Numbers 20 to 99"
+                  "vi": "21 – 99",
+                  "en": "Numbers 21 to 99"
                 },
                 "rows": [
                   [
@@ -169,7 +169,7 @@
                     }
                   ]
                 ],
-                "note": "Numbers from 20 to 99 follow a simple formula: [Tens Digit] + {{mươi::pink}} + [Ones Digit]"
+                "note": "Numbers from 21 to 99 follow a simple formula: [Tens Digit] + {{mươi::pink}} + [Ones Digit]"
               }
             },
             {
@@ -1141,10 +1141,6 @@
                       "en": "fifteen (15)"
                     },
                     {
-                      "vi": "hai mươi",
-                      "en": "twenty (20)"
-                    },
-                    {
                       "vi": "ba mươi mốt",
                       "en": "thirty-one (31)"
                     },
@@ -1185,7 +1181,7 @@
                     },
                     {
                       "vi": "[Tens Digit] + {{mươi::pink}} + [Ones Digit]",
-                      "en": "20 – 99. “22” = hai mươi hai, “46” = bốn mươi sáu.",
+                      "en": "21 – 99. “22” = hai mươi hai, “46” = bốn mươi sáu.",
                       "play": false
                     },
                     {
