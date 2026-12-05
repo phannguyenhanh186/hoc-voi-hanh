@@ -1133,10 +1133,6 @@
                       "group": "Số · Numbers"
                     },
                     {
-                      "vi": "mười",
-                      "en": "ten"
-                    },
-                    {
                       "vi": "mười một",
                       "en": "eleven (11)"
                     },
@@ -1235,8 +1231,8 @@
                   "label": "Ví dụ · Examples",
                   "items": [
                     {
-                      "vi": "Mười lăm",
-                      "en": "15"
+                      "vi": "Mười ba",
+                      "en": "13"
                     },
                     {
                       "vi": "Hai mươi tư / hai mươi bốn",
