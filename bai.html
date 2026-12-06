@@ -2030,6 +2030,8 @@
             box.appendChild(t);
             sec.appendChild(box);
           });
+        } else if (b.kind === 'exercise' && b.ex && RENDERERS[b.ex.type]) {   // nhúng lại nguyên một bài/trang của mục (vd: bảng chữ cái, giải thích thanh điệu)
+          sec.appendChild(RENDERERS[b.ex.type](b.ex));
         } else if (b.kind === 'tip') {
           sec.className = 'bai-sum-sec';
           const tip = el('div', 'bai-sum-tip');

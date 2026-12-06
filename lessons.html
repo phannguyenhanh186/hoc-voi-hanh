@@ -119,7 +119,7 @@
       // chia chương theo số bài: Chương 1 = Bài 1–10, Chương 2 = Bài 11–20, ...
       const chapters = [];
       lessons.forEach(b => {
-        const i = Math.floor((b.num - 1) / PER_CHAPTER);
+        const i = Math.max(0, Math.floor((b.num - 1) / PER_CHAPTER));   // Bài 0 (phát âm) nằm chung Chương 1
         (chapters[i] = chapters[i] || []).push(b);
       });
       for (let i = 0; i < chapters.length; i++) if (!chapters[i]) chapters[i] = [];
