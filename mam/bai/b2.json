@@ -5,9 +5,9 @@
   "flow": true,
   "flat": true,
   "_guide": {
-    "doc": "Bai 2 viet lai kieu slide (teach) giong bai 1: Di + Verb | Co...khong? | Tong hop. App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
-    "mau_to_hop": "Dai tu = vang (yellow); thoi gian hom nay/hom qua/ngay mai = xanh duong (blue); cum dong tu = xanh la (green); khong/co/Co/Khong = hong (pink); nhung, voi ban = tim (lav).",
-    "todo_audio": "Tong hop can thu (audio/b2/{voice}/<slug>.mp3): sum_di_lam, sum_di_hoc, sum_di_choi, sum_di_an, sum_di_du_lich, sum_di_ca_phe, sum_hom_nay, sum_hom_qua, sum_ngay_mai, sum_nhung, sum_voi_ban, sum_co_khong, sum_co, sum_khong, sum_minh_di_lam, sum_hom_nay_minh_khong_di_hoc, sum_hom_qua_minh_khong_di_choi, sum_hom_nay_minh_di_an_nhung_hom_qua_minh_khong_an_ngoai, sum_ngay_mai_minh_di_an_voi_ban, sum_hom_qua_minh_di_ca_phe_voi_ban, sum_ban_co_di_lam_khong, sum_hom_nay_ban_co_di_choi_voi_ban_khong, sum_co_hom_nay_minh_di_ca_phe_voi_ban, sum_khong_ngay_mai_minh_di_du_lich"
+    "doc": "Bai 2 viet lai kieu slide (teach) giong bai 1: Di + Verb | Co...khong? | O (At) | Tong hop. App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
+    "mau_to_hop": "Dai tu = vang (yellow); thoi gian hom nay/hom qua/ngay mai = xanh duong (blue); cum dong tu = xanh la (green); khong/co/Co/Khong = hong (pink); nhung, voi ban, dia diem (van phong, nha...), va = tim (lav); anh/chi + ten = vang.",
+    "todo_audio": "Tong hop can thu (audio/b2/{voice}/<slug>.mp3): sum_di_lam, sum_di_hoc, sum_di_choi, sum_di_an, sum_di_du_lich, sum_di_ca_phe, sum_hom_nay, sum_hom_qua, sum_ngay_mai, sum_nhung, sum_voi_ban, sum_di_cho, sum_o, sum_van_phong, sum_nha, sum_lam_viec, sum_nau_com_nau_an, sum_benh_vien, sum_sieu_thi, sum_va, sum_anh_ten, sum_chi_ten, sum_co_khong, sum_co, sum_khong, sum_minh_di_lam, sum_hom_nay_minh_khong_di_hoc, sum_hom_qua_minh_khong_di_choi, sum_hom_nay_minh_di_an_nhung_hom_qua_minh_khong_an_ngoai, sum_ngay_mai_minh_di_an_voi_ban, sum_hom_qua_minh_di_ca_phe_voi_ban, sum_ban_co_di_lam_khong, sum_hom_nay_ban_co_di_choi_voi_ban_khong, sum_co_hom_nay_minh_di_ca_phe_voi_ban, sum_khong_ngay_mai_minh_di_du_lich, sum_hom_qua_ban_co_di_cho_khong, sum_co_hom_qua_minh_di_cho, sum_minh_khong_lam_viec_o_van_phong_minh_lam_viec_o_nha, sum_hom_qua_anh_phong_khong_di_choi_voi_ban_anh_phong_o_nha, sum_ngay_mai_chi_nga_di_cho_va_nau_com_o_nha, sum_hom_qua_anh_nam_khong_o_van_phong_anh_nam_o_benh_vien, sum_chi_binh_lam_viec_o_sieu_thi"
   },
   "sections": [
     {
@@ -352,6 +352,29 @@
             {
               "type": "teach",
               "noNum": true,
+              "terms": [
+                {
+                  "vi": "Đi chợ",
+                  "en": "Go to the market / Buy groceries",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Yesterday::blue}}, {{did::pink}} {{you::yellow}} {{go to the market::green}}?",
+              "vi": "{{Hôm qua::blue}} {{bạn::yellow}} {{có::pink}} {{đi chợ::green}} {{không::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Yes::pink}}. {{Yesterday::blue}} {{I::yellow}} {{went to the market::green}}.",
+              "vi": "{{Có::pink}}. {{Hôm qua::blue}} {{mình::yellow}} {{đi chợ::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
               "note": {
                 "title": "Answering “No”",
                 "tone": "pink",
@@ -381,6 +404,185 @@
       ]
     },
     {
+      "id": "o",
+      "titleVi": "Ở",
+      "titleEn": "At",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "o",
+          "label": "Ở",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Ở",
+                  "en": "At",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Văn phòng",
+                  "en": "Office",
+                  "tone": "lav"
+                },
+                {
+                  "vi": "Làm việc",
+                  "en": "Work",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{I::yellow}} {{work::green}} {{at::pink}} the {{office::lav}}.",
+              "vi": "{{Mình::yellow}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}.",
+              "vi": "{{Mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Nhà",
+                  "en": "House / Home",
+                  "tone": "lav"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Today::blue}}, {{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}. {{I::yellow}} {{work::green}} {{at::pink}} {{home::lav}}.",
+              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}. {{Mình::yellow}} {{làm việc::green}} {{ở::pink}} {{nhà::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Older people",
+                "tone": "yellow",
+                "text": "When addressing people older than you, Vietnamese requires pairing a respectful kinship title with their first name."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Anh Hải",
+                  "en": "Brother Hải",
+                  "tone": "yellow"
+                },
+                {
+                  "vi": "Chị Linh",
+                  "en": "Sister Linh",
+                  "tone": "yellow"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Yesterday::blue}}, {{brother Phong::yellow}} {{didn’t::pink}} {{hang out::green}} {{with friends::lav}}, {{brother Phong::yellow}} {{was at::pink}} {{home::lav}}.",
+              "vi": "{{Hôm qua::blue}} {{anh Phong::yellow}} {{không::pink}} {{đi chơi::green}} {{với bạn::lav}}, {{anh Phong::yellow}} {{ở::pink}} {{nhà::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Và",
+                  "en": "And",
+                  "tone": "lav"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Today::blue}}, {{I::yellow}} {{go for a coffee::green}} {{and::lav}} {{eat out::green}} {{with friends::lav}}.",
+              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{đi cà phê::green}} {{và::lav}} {{đi ăn::green}} {{với bạn::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Nấu cơm",
+                  "en": "Cook",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Nấu ăn",
+                "tone": "green",
+                "text": "“Nấu ăn” is also another way to say “to cook”."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Tomorrow::blue}}, {{sister Nga::yellow}} {{won’t::pink}} {{eat out::green}}. {{Sister Nga::yellow}} will {{go to the market::green}} {{and::lav}} {{cook::green}} {{at::pink}} {{home::lav}}.",
+              "vi": "{{Ngày mai::blue}}, {{chị Nga::yellow}} {{không::pink}} {{đi ăn::green}}. {{Chị Nga::yellow}} {{đi chợ::green}} {{và::lav}} {{nấu cơm::green}} {{ở::pink}} {{nhà::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Bệnh viện",
+                  "en": "Hospital",
+                  "tone": "lav"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Yesterday::blue}}, {{brother Nam::yellow}} {{wasn’t at::pink}} the {{office::lav}}. {{Brother Nam::yellow}} {{was at::pink}} the {{hospital::lav}}.",
+              "vi": "{{Hôm qua::blue}} {{anh Nam::yellow}} {{không ở::pink}} {{văn phòng::lav}}. {{Anh Nam::yellow}} {{ở::pink}} {{bệnh viện::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Siêu thị",
+                  "en": "Supermarket",
+                  "tone": "lav"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Sister Bình::yellow}} {{doesn’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}. {{Sister Bình::yellow}} {{works::green}} {{at::pink}} the {{supermarket::lav}}.",
+              "vi": "{{Chị Bình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}. {{Chị Bình::yellow}} {{làm việc::green}} {{ở::pink}} {{siêu thị::lav}}."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tong-hop",
       "titleVi": "Tổng hợp",
       "titleEn": "Summary",
@@ -396,7 +598,7 @@
               "noNum": true,
               "title": "Hôm nay bạn có đi làm không?",
               "titleEm": "tổng hợp",
-              "desc": "Say what you do with Đi + Verb, talk about today, yesterday and tomorrow, say “not” with không, and ask and answer Yes/No questions with có…không?",
+              "desc": "Say what you do with Đi + Verb, talk about today, yesterday and tomorrow, say “not” with không, ask and answer Yes/No questions with có…không?, and say where you are or work with ở.",
               "audio": "audio/b2/{voice}/sum_{slug}.mp3",
               "blocks": [
                 {
@@ -450,6 +652,50 @@
                       "en": "with friends"
                     },
                     {
+                      "vi": "đi chợ",
+                      "en": "go to the market / buy groceries"
+                    },
+                    {
+                      "vi": "ở",
+                      "en": "at"
+                    },
+                    {
+                      "vi": "văn phòng",
+                      "en": "office"
+                    },
+                    {
+                      "vi": "nhà",
+                      "en": "house / home"
+                    },
+                    {
+                      "vi": "làm việc",
+                      "en": "work"
+                    },
+                    {
+                      "vi": "nấu cơm / nấu ăn",
+                      "en": "cook"
+                    },
+                    {
+                      "vi": "bệnh viện",
+                      "en": "hospital"
+                    },
+                    {
+                      "vi": "siêu thị",
+                      "en": "supermarket"
+                    },
+                    {
+                      "vi": "và",
+                      "en": "and"
+                    },
+                    {
+                      "vi": "anh + [tên]",
+                      "en": "brother + first name (older man)"
+                    },
+                    {
+                      "vi": "chị + [tên]",
+                      "en": "sister + first name (older woman)"
+                    },
+                    {
                       "vi": "có … không?",
                       "en": "question frame for Yes/No questions"
                     },
@@ -496,6 +742,21 @@
                     {
                       "vi": "[Subject] + {{có::pink}} + [Verb/Adjective] + {{không::pink}}?",
                       "en": "Yes/No question.  “Bạn có đi làm không?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Subject] + [Verb] + {{ở::pink}} + [Place]",
+                      "en": "Do something at a place.  “Mình làm việc ở văn phòng.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Subject] + {{ở::pink}} + [Place]",
+                      "en": "Be at a place.  “Anh Phong ở nhà.”  (negative: không ở)",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Anh::yellow}} / {{Chị::yellow}} + [First name]",
+                      "en": "Respectful way to address someone older.  “Anh Hải”, “Chị Linh”.",
                       "play": false
                     },
                     {
@@ -553,6 +814,34 @@
                     {
                       "vi": "Không. Ngày mai mình đi du lịch.",
                       "en": "No. Tomorrow I will go traveling."
+                    },
+                    {
+                      "vi": "Hôm qua bạn có đi chợ không?",
+                      "en": "Yesterday, did you go to the market?"
+                    },
+                    {
+                      "vi": "Có. Hôm qua mình đi chợ.",
+                      "en": "Yes. Yesterday I went to the market."
+                    },
+                    {
+                      "vi": "Mình không làm việc ở văn phòng. Mình làm việc ở nhà.",
+                      "en": "I don’t work at the office. I work at home."
+                    },
+                    {
+                      "vi": "Hôm qua anh Phong không đi chơi với bạn, anh Phong ở nhà.",
+                      "en": "Yesterday, brother Phong didn’t hang out with friends, he was at home."
+                    },
+                    {
+                      "vi": "Ngày mai, chị Nga đi chợ và nấu cơm ở nhà.",
+                      "en": "Tomorrow, sister Nga will go to the market and cook at home."
+                    },
+                    {
+                      "vi": "Hôm qua anh Nam không ở văn phòng. Anh Nam ở bệnh viện.",
+                      "en": "Yesterday, brother Nam wasn’t at the office. He was at the hospital."
+                    },
+                    {
+                      "vi": "Chị Bình làm việc ở siêu thị.",
+                      "en": "Sister Bình works at the supermarket."
                     }
                   ]
                 },
