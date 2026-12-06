@@ -30,7 +30,7 @@ const lessonNum = id.replace(/\D/g, '');
     .pdf-brand { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #55535F; margin-bottom: 10px; font-weight: 700; }
     .bai-sum { max-width: none !important; }
     .bai-sum-play, .bai-sum-dlwrap { display: none !important; }
-    .bai-sum-row, .bai-sum-ex, .bai-sum-tip { break-inside: avoid; }
+    .bai-sum-row, .bai-sum-ex, .bai-sum-tip, .bai-tonechart-scroll, .bai-letters, tr { break-inside: avoid; }
     .bai-sum-label, .bai-sum-group { display: block !important; width: fit-content; break-after: avoid; }
   ` });
   await page.emulateMedia({ media: 'print' });
