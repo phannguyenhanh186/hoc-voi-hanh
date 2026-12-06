@@ -1699,7 +1699,9 @@ button.cta-btn { font: inherit; font-family: var(--font-display); font-weight: 7
 /* ===== Bảng danh xưng (pronounPairs) — thiết kế lại giống các dòng của trang Tổng hợp ===== */
 .bai-pairs { max-width: 760px; }
 .bai-pairs-table { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.bai-pairs { container-type: inline-size; width: 100%; }   /* bố cục co theo độ rộng khung bảng (có sidebar), không theo viewport */
 .bai-pairs-headrow, .bai-pairs-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr); }
+.bai-pairs-row { grid-template-columns: var(--pairs-cols, minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr)); }   /* JS đặt --pairs-cols theo số ô: cột "em" hẹp, cột "anh | chị" rộng */
 .bai-pairs-headrow { gap: 0; padding: 0 2px; }
 .bai-pairs-head { padding: 0 8px 2px; text-align: left; }
 .bai-pairs-head-vi { font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
@@ -1714,9 +1716,12 @@ button.cta-btn { font: inherit; font-family: var(--font-display); font-weight: 7
 .bai-pairs-row .bai-pairs-sub.bai-tone-pink { --chip-bg: var(--l-pink); }
 .bai-pairs-row .bai-pairs-example, .bai-pairs-row .bai-pairs-example.bai-tone-lav { display: flex; flex-direction: column; justify-content: center; gap: 2px; background: #fff; border: 0; border-radius: 0; padding: 8px 16px; }
 .bai-pairs-row .bai-pairs-ex-line { flex: none; justify-content: flex-start; text-align: left; padding: 0; font-weight: 600; font-size: 1rem; line-height: 1.4; background: transparent; }
-@media (max-width: 560px) {
+.bai-pairs-row .bai-pairs-sub { padding-left: 6px; padding-right: 6px; }
+.bai-pairs-row .bai-pairs-gloss { white-space: normal; }
+@container (max-width: 560px) {
   .bai-pairs-headrow { display: none; }
-  .bai-pairs-row { grid-template-columns: 1fr 1fr; }
+  .bai-pairs-row { grid-template-columns: var(--pairs-cols-stack, 1fr 1fr); }
+  .bai-pairs-row > .bai-pairs-cell:nth-child(2) { border-right: 0; }
   .bai-pairs-row > .bai-pairs-example { grid-column: 1 / -1; border-right: 0; border-top: 2px solid var(--stroke); }
 }
 
