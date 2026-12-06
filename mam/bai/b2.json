@@ -7,7 +7,7 @@
   "_guide": {
     "doc": "Bai 2 viet lai kieu slide (teach) giong bai 1: Di + Verb | Co...khong? | O (At) | Tong hop. App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
     "mau_to_hop": "Dai tu = vang (yellow); thoi gian hom nay/hom qua/ngay mai = xanh duong (blue); cum dong tu = xanh la (green); khong/co/Co/Khong = hong (pink); nhung, voi ban, dia diem (van phong, nha...), va = tim (lav); anh/chi + ten = vang.",
-    "todo_audio": "Tong hop can thu (audio/b2/{voice}/<slug>.mp3): sum_di_lam, sum_di_hoc, sum_di_choi, sum_di_an, sum_di_du_lich, sum_di_ca_phe, sum_di_cho, sum_hom_nay, sum_hom_qua, sum_ngay_mai, sum_nhung, sum_voi_ban, sum_o, sum_van_phong, sum_nha, sum_lam_viec, sum_nau_an, sum_benh_vien, sum_sieu_thi, sum_va, sum_co, sum_khong, sum_minh_di_lam, sum_hom_nay_minh_khong_di_hoc, sum_hom_qua_minh_khong_di_choi, sum_hom_nay_minh_di_an_nhung_hom_qua_minh_khong_an_ngoai, sum_ngay_mai_minh_di_an_voi_ban, sum_hom_nay_ban_co_di_choi_voi_ban_khong, sum_co_hom_nay_minh_di_ca_phe_voi_ban, sum_khong_ngay_mai_minh_di_du_lich, sum_hom_qua_ban_co_di_cho_khong, sum_co_hom_qua_minh_di_cho, sum_minh_khong_lam_viec_o_van_phong_minh_lam_viec_o_nha, sum_hom_qua_anh_phong_khong_di_choi_voi_ban_anh_phong_o_nha, sum_ngay_mai_chi_nga_di_cho_va_nau_an_o_nha, sum_hom_qua_anh_nam_khong_o_van_phong_anh_nam_o_benh_vien"
+    "todo_audio": "Tong hop can thu (audio/b2/{voice}/<slug>.mp3): sum_di_lam, sum_di_hoc, sum_di_choi, sum_di_an, sum_di_du_lich, sum_di_ca_phe, sum_di_cho, sum_hom_nay, sum_hom_qua, sum_ngay_mai, sum_nhung, sum_voi_ban, sum_o, sum_van_phong, sum_nha, sum_lam_viec, sum_nau_an, sum_benh_vien, sum_sieu_thi, sum_va, sum_co, sum_khong, sum_minh_di_lam, sum_hom_nay_minh_khong_di_hoc, sum_hom_qua_minh_khong_di_choi, sum_hom_nay_minh_di_an_nhung_hom_qua_minh_khong_di_an, sum_ngay_mai_minh_di_an_voi_ban, sum_hom_nay_ban_co_di_choi_voi_ban_khong, sum_co_hom_nay_minh_di_ca_phe_voi_ban, sum_khong_ngay_mai_minh_di_du_lich, sum_hom_qua_ban_co_di_cho_khong, sum_co_hom_qua_minh_di_cho, sum_minh_khong_lam_viec_o_van_phong_minh_lam_viec_o_nha, sum_hom_qua_anh_phong_khong_di_choi_voi_ban_anh_phong_o_nha, sum_ngay_mai_chi_nga_di_cho_va_nau_an_o_nha, sum_hom_qua_anh_nam_khong_o_van_phong_anh_nam_o_benh_vien"
   },
   "sections": [
     {
@@ -168,7 +168,7 @@
               "type": "teach",
               "noNum": true,
               "en": "{{Today::blue}} {{I::yellow}} {{eat out::green}}, {{but::lav}} {{yesterday::blue}} {{I::yellow}} {{didn’t::pink}} {{eat out::green}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{đi ăn::green}} {{nhưng::lav}} {{hôm qua::blue}} {{mình::yellow}} {{không::pink}} {{ăn ngoài::green}}."
+              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{đi ăn::green}} {{nhưng::lav}} {{hôm qua::blue}} {{mình::yellow}} {{không::pink}} {{đi ăn::green}}."
             },
             {
               "type": "teach",
@@ -185,7 +185,7 @@
               "type": "teach",
               "noNum": true,
               "en": "{{Tomorrow::blue}}, {{I::yellow}} {{won’t::pink}} {{eat out::green}}.",
-              "vi": "{{Ngày mai::blue}} {{mình::yellow}} {{không::pink}} {{ăn ngoài::green}}."
+              "vi": "{{Ngày mai::blue}} {{mình::yellow}} {{không::pink}} {{đi ăn::green}}."
             },
             {
               "type": "teach",
@@ -248,7 +248,7 @@
               "type": "teach",
               "noNum": true,
               "en": "{{Today::blue}} {{I::yellow}} {{don’t::pink}} {{go for a coffee::green}}, {{but::lav}} {{I::yellow}} {{eat out::green}} {{with friends::lav}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{đi cà phê::green}}, {{nhưng::lav}} {{mình::yellow}} {{ăn ngoài::green}} {{với bạn::lav}}."
+              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{đi cà phê::green}}, {{nhưng::lav}} {{mình::yellow}} {{đi ăn::green}} {{với bạn::lav}}."
             },
             {
               "type": "teach",
@@ -723,7 +723,7 @@
                     },
                     {
                       "vi": "[Sentence 1] + {{nhưng::lav}} + [Sentence 2]",
-                      "en": "But.  “Hôm nay mình đi ăn nhưng hôm qua mình không ăn ngoài.”",
+                      "en": "But.  “Hôm nay mình đi ăn nhưng hôm qua mình không đi ăn.”",
                       "play": false
                     },
                     {
@@ -780,7 +780,7 @@
                       "en": "Yesterday, I didn’t hang out."
                     },
                     {
-                      "vi": "Hôm nay mình đi ăn nhưng hôm qua mình không ăn ngoài.",
+                      "vi": "Hôm nay mình đi ăn nhưng hôm qua mình không đi ăn.",
                       "en": "Today I eat out, but yesterday I didn’t eat out."
                     },
                     {
