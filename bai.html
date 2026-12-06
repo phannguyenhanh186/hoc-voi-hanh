@@ -639,6 +639,8 @@
         wrap.appendChild(intro);
       }
       const table = el('div', 'bai-pairs-table');
+      const headRow = el('div', 'bai-pairs-headrow');
+      table.appendChild(headRow);
       (ex.columns || []).forEach(function (col) {
         const h = el('div', 'bai-pairs-head');
         if (enOnly && col.en) h.appendChild(el('div', 'bai-pairs-head-vi', col.en));
@@ -646,16 +648,18 @@
           h.appendChild(el('div', 'bai-pairs-head-vi', col.vi || ''));
           if (col.en) h.appendChild(el('div', 'bai-pairs-head-en', col.en));
         }
-        table.appendChild(h);
+        headRow.appendChild(h);
       });
       (ex.rows || []).forEach(function (row) {
-        table.appendChild(buildPairCell(row.self));
-        table.appendChild(buildPairCell(row.other));
-        const exCell = el('div', 'bai-pairs-cell bai-pairs-example bai-tone-lav');
-        (row.examples || []).forEach(function (line) {
-          exCell.appendChild(el('div', 'bai-pairs-ex-line', line));
+        const line = el('div', 'bai-pairs-row');   // mỗi hàng = 1 khung bo tròn có viền đen (giống các dòng trong trang Tổng hợp)
+        line.appendChild(buildPairCell(row.self));
+        line.appendChild(buildPairCell(row.other));
+        const exCell = el('div', 'bai-pairs-cell bai-pairs-example');
+        (row.examples || []).forEach(function (t) {
+          exCell.appendChild(el('div', 'bai-pairs-ex-line', t));
         });
-        table.appendChild(exCell);
+        line.appendChild(exCell);
+        table.appendChild(line);
       });
       wrap.appendChild(table);
       return wrap;
@@ -1924,6 +1928,7 @@
     }
     function renderTeach(ex) {
       const wrap = el('div', 'bai-teach');
+      if (ex.embed && RENDERERS[ex.embed.type]) wrap.appendChild(RENDERERS[ex.embed.type](ex.embed));   // dựng lại 1 phần bảng đã có (vd: pronounPairs chỉ 1 hàng)
       if (ex.diagram) wrap.appendChild(buildTeachDiagram(ex.diagram));
       const termList = ex.terms || (ex.term ? [ex.term] : []);   // từ mới: Về quê = Go back to the hometown (terms = nhiều từ trên 1 trang: Ba = Father, Mẹ = Mother)
       if (termList.length) {
