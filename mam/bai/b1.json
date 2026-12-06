@@ -1,4 +1,9 @@
 {
+  "id": "b1",
+  "num": 1,
+  "title": "Chào bạn, bạn khoẻ không?",
+  "flow": true,
+  "flat": true,
   "_guide": {
     "doc": "Bai hoc kieu 'slide day hoc': sidebar trai = cac section, noi dung ben phai. Trang: bai.html?id=b1&level=mam. App bo qua key bat dau bang '_'.",
     "section": "Moi section co titleVi + titleEn. Co 'subtopics' thi hien danh sach muc con ben duoi; khong co thi bam vao se hien 'dang soan'.",
@@ -8,1548 +13,1008 @@
     "exercise.photoVocab": "Anh + chu thich + 1 nut nghe cho ca bai ('audio' la duong dan file). 'num' = so bai in trong sach.",
     "exercise.photoOrder": "Nghe va danh so hinh. Moi item co 'example' (so cho san, khoa) hoac 'answer' (dap an, dien so 1-6). Chua co 'answer' thi khong hien nut Kiem tra.",
     "exercise.pronounPairs": "Bang 'danh xung theo cap' (tu xung / xung ho / vi du), khong tuong tac, khong dap an. 'intro' = doan gioi thieu (khung vang). 'columns' = 3 tieu de cot {vi,en}. 'rows' = danh sach hang; moi hang co 'self' va 'other' (mang 1-2 item {text, tone: yellow|blue|pink} - 2 item thi chia doi o, mau khac nhau) va 'examples' (mang cau vi du, nen tim).",
-    "noNum": "Them 'noNum': true vao bat ky exercise nao de an so bai (khung tron so) tren tieu de - dung cho noi dung tham khao khong phai bai tap co dem so."
+    "noNum": "Them 'noNum': true vao bat ky exercise nao de an so bai (khung tron so) tren tieu de - dung cho noi dung tham khao khong phai bai tap co dem so.",
+    "todo_audio": "Bai 1 viet lai: cac trang teach khong dung audio. Tong hop can thu (audio/b1/{voice}/<slug>.mp3): sum_minh, sum_ban, sum_em, sum_anh, sum_chi, sum_chao, sum_khoe, sum_khong, sum_con, sum_cam_on, sum_xin_loi, sum_ten, sum_la, sum_giao_vien, sum_ky_su, sum_bac_si, sum_nhan_vien_van_phong, sum_chao_anh, sum_chao_em, sum_ban_khoe_khong, sum_em_khoe_con_chi, sum_minh_khoe_cam_on_ban, sum_xin_loi_anh_ten_la_gi, sum_minh_ten_la_linh_con_ban, sum_em_la_giao_vien."
   },
-  "id": "b1",
-  "num": 1,
-  "title": "Chào bạn, bạn khoẻ không?",
   "sections": [
     {
-      "id": "phat-am",
-      "titleVi": "Phát âm",
-      "titleEn": "Pronunciation",
-      "subtopics": [
-        {
-          "id": "bang-chu-cai",
-          "label": "Bảng chữ cái (Alphabet)",
-          "exercises": [
-            {
-              "type": "letters",
-              "instructionVi": "Nghe và lặp lại bảng chữ cái sau.",
-              "instructionEn": "Listen and repeat the following alphabet.",
-              "audio": "audio/b1/{voice}/pron_{key}.mp3",
-              "rows": [
-                [
-                  "a",
-                  "ă",
-                  "â",
-                  "b",
-                  "c",
-                  "d",
-                  "đ",
-                  "e",
-                  "ê"
-                ],
-                [
-                  "g",
-                  "h",
-                  "i",
-                  "k",
-                  "l",
-                  "m",
-                  "n",
-                  "o",
-                  "ô"
-                ],
-                [
-                  "ơ",
-                  "p",
-                  "q",
-                  "r",
-                  "s",
-                  "t",
-                  "u",
-                  "ư",
-                  "v"
-                ],
-                [
-                  "x",
-                  "y"
-                ]
-              ]
-            },
-            {
-              "type": "sounds",
-              "instructionVi": "Nghe và lặp lại các vần sau.",
-              "instructionEn": "Listen and repeat the following sounds.",
-              "columns": [
-                [
-                  {
-                    "tone": "yellow",
-                    "rows": [
-                      [
-                        "a",
-                        "ba",
-                        "ra"
-                      ],
-                      [
-                        "ă"
-                      ],
-                      [
-                        "â"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "pink",
-                    "rows": [
-                      [
-                        "e",
-                        "be",
-                        "xe"
-                      ],
-                      [
-                        "ê",
-                        "tê",
-                        "mê"
-                      ],
-                      [
-                        "i",
-                        "đi",
-                        "bi"
-                      ]
-                    ]
-                  }
-                ],
-                [
-                  {
-                    "tone": "blue",
-                    "rows": [
-                      [
-                        "o",
-                        "to",
-                        "lo"
-                      ],
-                      [
-                        "ô",
-                        "cô",
-                        "tô"
-                      ],
-                      [
-                        "ơ",
-                        "bơ",
-                        "mơ"
-                      ]
-                    ]
-                  },
-                  {
-                    "tone": "violet",
-                    "rows": [
-                      [
-                        "u",
-                        "xu",
-                        "vu"
-                      ],
-                      [
-                        "ư",
-                        "tư",
-                        "dư"
-                      ],
-                      [
-                        "y",
-                        "ly"
-                      ]
-                    ]
-                  }
-                ]
-              ],
-              "audio": "audio/b1/{voice}/pron_{key}.mp3"
-            },
-            {
-              "type": "listenPick",
-              "instructionVi": "Nghe và khoanh tròn âm đúng.",
-              "instructionEn": "Listen and circle the correct sounds.",
-              "audio": "audio/b1/{voice}/pron_{key}.mp3",
-              "items": [
-                {
-                  "options": [
-                    "ca",
-                    "co",
-                    "cô",
-                    "cơ"
-                  ],
-                  "answer": "cô"
-                },
-                {
-                  "options": [
-                    "be",
-                    "bê",
-                    "bu",
-                    "bư"
-                  ],
-                  "answer": "bê"
-                },
-                {
-                  "options": [
-                    "đi",
-                    "đa",
-                    "đo",
-                    "đô"
-                  ],
-                  "answer": "đi"
-                },
-                {
-                  "options": [
-                    "tu",
-                    "tư",
-                    "tô",
-                    "tơ"
-                  ],
-                  "answer": "tư"
-                },
-                {
-                  "options": [
-                    "lu",
-                    "lư",
-                    "la",
-                    "li"
-                  ],
-                  "answer": "la"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "thanh-dieu",
-          "label": "Thanh điệu (Tones)",
-          "exercises": [
-            {
-              "type": "grammarNote",
-              "noNum": true,
-              "instructionVi": "",
-              "blocks": [
-                {
-                  "type": "heading",
-                  "text": "1. Pitches and Formation",
-                  "tone": "purple"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Vietnamese is a tonal language with 6 tones and 5 tone marks."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "There are various ways to translate the name of these tones. The table below combines two approaches; one is the literal translation, and the other is based on the pitches when forming the tone:"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Literal Translation and Pitch Contours of Vietnamese Tones"
-                },
-                {
-                  "type": "table",
-                  "columns": [
-                    "Vietnamese tone",
-                    "Literal translation",
-                    "Pitch contour / formation"
-                  ],
-                  "rows": [
-                    [
-                      "Thanh ngang",
-                      "Level tone",
-                      "Mid-level tone"
-                    ],
-                    [
-                      "Thanh sắc",
-                      "Sharp tone",
-                      "High-rising tone"
-                    ],
-                    [
-                      "Thanh huyền",
-                      "Grave tone",
-                      "Low-falling tone"
-                    ],
-                    [
-                      "Thanh hỏi",
-                      "Question tone",
-                      "Low-rising tone"
-                    ],
-                    [
-                      "Thanh ngã",
-                      "Tilde tone / Broken tone",
-                      "Rising-broken tone"
-                    ],
-                    [
-                      "Thanh nặng",
-                      "Heavy tone",
-                      "Low-falling or low-dropping tone"
-                    ]
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "text": "The diagram below shows the pitch level when forming the tones:"
-                },
-                {
-                  "type": "toneChart",
-                  "tones": [
-                    {
-                      "name": "Ngang",
-                      "letter": "a",
-                      "path": "M12 70 L88 70",
-                      "color": "#C6C9FF"
-                    },
-                    {
-                      "name": "Huyền",
-                      "letter": "à",
-                      "path": "M14 70 Q40 70 86 90",
-                      "color": "#FFC6EF"
-                    },
-                    {
-                      "name": "Hỏi",
-                      "letter": "ả",
-                      "path": "M12 88 C26 128 50 128 88 84",
-                      "color": "#E6FFC6"
-                    },
-                    {
-                      "name": "Ngã",
-                      "letter": "ã",
-                      "path": "M12 88 C26 128 50 128 88 84",
-                      "color": "#C6FFF9"
-                    },
-                    {
-                      "name": "Sắc",
-                      "letter": "á",
-                      "path": "M22 72 L78 10",
-                      "color": "#FFC6C7"
-                    },
-                    {
-                      "name": "Nặng",
-                      "letter": "ạ",
-                      "path": "M30 126 L70 136",
-                      "color": "#FFFDC6"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "text": "2. How to write tone marks in a word",
-                  "tone": "purple"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "When writing tone marks in a word, make sure to put them on a vowel, not a consonant:"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "If there is only one vowel, the tone mark is put on that vowel."
-                },
-                {
-                  "type": "wordChips",
-                  "tone": "lav",
-                  "items": [
-                    "Đã",
-                    "Mình",
-                    "Bạn",
-                    "Có",
-                    "Cảm"
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "text": "If there are two or three vowels, but no consonant at the end, the tone mark is put on the second to last vowel."
-                },
-                {
-                  "type": "wordChips",
-                  "tone": "lav",
-                  "items": [
-                    "Hòa",
-                    "Kiểu",
-                    "Phải",
-                    "Mỗi",
-                    "Loại"
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "text": "If there are two or three vowels, and there is a consonant at the end, the tone mark is put on the last vowel."
-                },
-                {
-                  "type": "wordChips",
-                  "tone": "lav",
-                  "items": [
-                    "Tiếng",
-                    "Việt",
-                    "Nguyễn",
-                    "Quỳnh"
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "text": "3. Importance of Tones and Tone Marks",
-                  "tone": "purple"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "The use of tones is extremely important, as a different tone may cause the word to have an entirely new meaning. For example:"
-                },
-                {
-                  "type": "table",
-                  "columns": [
-                    "Word",
-                    "Meaning"
-                  ],
-                  "rows": [
-                    [
-                      "Ma",
-                      "Ghost"
-                    ],
-                    [
-                      "Mà",
-                      "But"
-                    ],
-                    [
-                      "Má",
-                      "Mother / Cheek"
-                    ],
-                    [
-                      "Mả",
-                      "Grave"
-                    ],
-                    [
-                      "Mã",
-                      "Horse (Chinese origin), Appearance"
-                    ],
-                    [
-                      "Mạ",
-                      "Young rice stalk, Coating"
-                    ]
-                  ],
-                  "sysFont": true
-                }
-              ]
-            },
-            {
-              "type": "tones",
-              "instructionVi": "Nghe và lặp lại các kết hợp có thanh điệu.",
-              "instructionEn": "Listen and repeat combinations with tones.",
-              "audio": "audio/b1/{voice}/pron_{key}.mp3",
-              "rows": [
-                {
-                  "label": "thanh ngang (-)",
-                  "tone": "lav",
-                  "words": [
-                    "ly",
-                    "to",
-                    "đi",
-                    "đi"
-                  ]
-                },
-                {
-                  "label": "thanh sắc (´)",
-                  "tone": "lav",
-                  "words": [
-                    "bố",
-                    "chú",
-                    "cố",
-                    "phí"
-                  ]
-                },
-                {
-                  "label": "thanh huyền (`)",
-                  "tone": "lav",
-                  "words": [
-                    "mà",
-                    "từ",
-                    "là",
-                    "về"
-                  ]
-                },
-                {
-                  "label": "thanh hỏi (ʾ)",
-                  "tone": "pink",
-                  "words": [
-                    "lẻ",
-                    "tủ",
-                    "phở",
-                    "nhỏ"
-                  ]
-                },
-                {
-                  "label": "thanh ngã (~)",
-                  "tone": "pink",
-                  "words": [
-                    "đã",
-                    "cũ",
-                    "sẽ",
-                    "lỡ"
-                  ]
-                },
-                {
-                  "label": "thanh nặng (.)",
-                  "tone": "lav",
-                  "words": [
-                    "mẹ",
-                    "tệ",
-                    "bộ",
-                    "tự"
-                  ]
-                }
-              ],
-              "num": 4
-            },
-            {
-              "type": "fillNames",
-              "instructionVi": "Nghe và hoàn thành các câu bằng tên bạn nghe được.",
-              "instructionEn": "Listen and complete the sentences with the names you hear.",
-              "items": [
-                {
-                  "before": "Chào bạn, mình là ",
-                  "after": ".",
-                  "answers": [
-                    "Chi"
-                  ],
-                  "audio": "audio/b1/{voice}/ex5_01.mp3"
-                },
-                {
-                  "before": "Chào chị, em tên là ",
-                  "after": ".",
-                  "answers": [
-                    "Vi",
-                    "Vy"
-                  ],
-                  "audio": "audio/b1/{voice}/ex5_02.mp3"
-                },
-                {
-                  "before": "Chào em, anh tên là ",
-                  "after": ".",
-                  "answers": [
-                    "Phú"
-                  ],
-                  "audio": "audio/b1/{voice}/ex5_03.mp3"
-                },
-                {
-                  "before": "Chào cô, con tên là ",
-                  "after": ".",
-                  "answers": [
-                    "Thư"
-                  ],
-                  "audio": "audio/b1/{voice}/ex5_04.mp3"
-                },
-                {
-                  "before": "Chào ông, con tên là ",
-                  "after": ".",
-                  "answers": [
-                    "Nga"
-                  ],
-                  "audio": "audio/b1/{voice}/ex5_05.mp3"
-                }
-              ],
-              "num": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tu-vung",
-      "titleVi": "Từ vựng",
-      "titleEn": "Vocabulary",
-      "subtopics": [
-        {
-          "id": "nghe-nghiep",
-          "label": "Nghề nghiệp (Jobs)",
-          "exercises": [
-            {
-              "type": "photoVocab",
-              "instructionVi": "Nghe và lặp lại.",
-              "instructionEn": "Listen and repeat.",
-              "items": [
-                {
-                  "img": "images/b1/bai6/ha.jpg",
-                  "caption": "Giáo viên",
-                  "audio": "audio/b1/{voice}/vocab_giao-vien.mp3"
-                },
-                {
-                  "img": "images/b1/bai6/phu.jpg",
-                  "caption": "Bác sĩ",
-                  "audio": "audio/b1/{voice}/vocab_bac-si.mp3"
-                },
-                {
-                  "img": "images/b1/bai6/tu.jpg",
-                  "caption": "Kỹ sư",
-                  "audio": "audio/b1/{voice}/vocab_ky-su.mp3"
-                }
-              ],
-              "big": true,
-              "num": 6
-            },
-            {
-              "type": "photoSentenceFill",
-              "instructionVi": "Hoàn thành các câu.",
-              "instructionEn": "Complete the sentences.",
-              "items": [
-                {
-                  "img": "images/b1/bai6/ha.jpg",
-                  "name": "Hà",
-                  "en": "Ms. Hà is a teacher.",
-                  "template": "→ Cô Hà là {0}.",
-                  "answers": [
-                    [
-                      "giáo viên"
-                    ]
-                  ]
-                },
-                {
-                  "img": "images/b1/bai6/phu.jpg",
-                  "name": "Phú",
-                  "en": "Mr. Phú is a doctor.",
-                  "template": "→ Anh Phú là {0}.",
-                  "answers": [
-                    [
-                      "bác sĩ"
-                    ]
-                  ]
-                },
-                {
-                  "img": "images/b1/bai6/tu.jpg",
-                  "name": "Tú",
-                  "en": "Tú is an engineer.",
-                  "template": "→ Tú là {0}.",
-                  "answers": [
-                    [
-                      "kỹ sư"
-                    ]
-                  ]
-                }
-              ],
-              "num": 6
-            },
-            {
-              "type": "photoVocab",
-              "instructionVi": "Nghe và lặp lại.",
-              "instructionEn": "Listen and repeat.",
-              "items": [
-                {
-                  "img": "images/b1/bai6/chi.jpg",
-                  "caption": "Công an",
-                  "audio": "audio/b1/{voice}/vocab_cong-an.mp3"
-                },
-                {
-                  "img": "images/b1/bai6/an.jpg",
-                  "caption": "Nhân viên văn phòng",
-                  "audio": "audio/b1/{voice}/vocab_nhan-vien-van-phong.mp3"
-                },
-                {
-                  "img": "images/b1/bai6/my.jpg",
-                  "caption": "Ca sĩ",
-                  "audio": "audio/b1/{voice}/vocab_ca-si.mp3"
-                }
-              ],
-              "big": true,
-              "num": 6
-            },
-            {
-              "type": "photoSentenceFill",
-              "instructionVi": "Hoàn thành các câu.",
-              "instructionEn": "Complete the sentences.",
-              "items": [
-                {
-                  "img": "images/b1/bai6/chi.jpg",
-                  "name": "Chi",
-                  "en": "Ms. Chi is a police officer.",
-                  "template": "→ Chị Chi là {0}.",
-                  "answers": [
-                    [
-                      "công an"
-                    ]
-                  ]
-                },
-                {
-                  "img": "images/b1/bai6/an.jpg",
-                  "name": "An",
-                  "en": "Mr. An is an office staff.",
-                  "template": "→ Anh An là {0}.",
-                  "answers": [
-                    [
-                      "nhân viên văn phòng"
-                    ]
-                  ]
-                },
-                {
-                  "img": "images/b1/bai6/my.jpg",
-                  "name": "My",
-                  "en": "My is a singer.",
-                  "template": "→ My là {0}.",
-                  "answers": [
-                    [
-                      "ca sĩ"
-                    ]
-                  ]
-                }
-              ],
-              "num": 6
-            },
-            {
-              "type": "photoOrder",
-              "num": 7,
-              "instructionVi": "Nghe và đánh số các hình theo thứ tự bạn nghe được.",
-              "instructionEn": "Listen and number the pictures in the order you hear.",
-              "audio": "audio/b1/{voice}/vocab_ex7.mp3",
-              "items": [
-                {
-                  "img": "images/b1/bai7/cong-an.jpg",
-                  "caption": "Chi, công an",
-                  "answer": null
-                },
-                {
-                  "img": "images/b1/bai7/ky-su.jpg",
-                  "caption": "Tú, kỹ sư",
-                  "example": 1
-                },
-                {
-                  "img": "images/b1/bai7/ca-si.jpg",
-                  "caption": "My, ca sĩ",
-                  "answer": null
-                },
-                {
-                  "img": "images/b1/bai7/bac-si.jpg",
-                  "caption": "Phú, bác sĩ",
-                  "answer": null
-                },
-                {
-                  "img": "images/b1/bai7/giao-vien.jpg",
-                  "caption": "Hà, giáo viên.",
-                  "answer": null
-                },
-                {
-                  "img": "images/b1/bai7/nhan-vien-van-phong.jpg",
-                  "caption": "An, nhân viên văn phòng",
-                  "answer": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ngu-phap",
-      "titleVi": "Ngữ pháp",
-      "titleEn": "Grammar",
+      "id": "danh-xung",
+      "titleVi": "Danh xưng",
+      "titleEn": "Pronouns",
+      "enOnly": true,
       "subtopics": [
         {
           "id": "danh-xung",
-          "label": "Danh xưng (Pronouns)",
+          "label": "Danh xưng",
+          "hideLabel": true,
           "exercises": [
             {
-              "type": "pronounPairs",
+              "type": "teach",
               "noNum": true,
-              "instructionVi": "",
-              "intro": {
-                "vi": "Danh xưng tiếng Việt đi theo cặp. Từ xưng hô thay đổi tùy theo bạn đang nói chuyện với ai.",
-                "en": "Vietnamese address terms come in pairs. Pronouns change depending on the gender and age of whom you're speaking with."
-              },
-              "columns": [
+              "note": {
+                "title": "Pronouns",
+                "tone": "lav",
+                "text": "Vietnamese address terms come in pairs. Pronouns change depending on the gender and age of whom you're speaking with."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
                 {
-                  "vi": "your pronoun",
-                  "en": "your pronoun"
+                  "vi": "Mình",
+                  "en": "I",
+                  "tone": "yellow"
                 },
                 {
-                  "vi": "2P pronoun",
-                  "en": "2P pronoun"
-                },
-                {
-                  "vi": "ví dụ",
-                  "en": "example"
-                }
-              ],
-              "rows": [
-                {
-                  "self": [
-                    {
-                      "text": "mình",
-                      "tone": "yellow"
-                    }
-                  ],
-                  "other": [
-                    {
-                      "text": "bạn (friend)",
-                      "tone": "yellow"
-                    }
-                  ],
-                  "examples": [
-                    "Bạn tên là gì?",
-                    "Mình tên là Minh."
-                  ]
-                },
-                {
-                  "self": [
-                    {
-                      "text": "em (younger sibling)",
-                      "tone": "yellow"
-                    }
-                  ],
-                  "other": [
-                    {
-                      "text": "anh (older brother)",
-                      "tone": "blue"
-                    },
-                    {
-                      "text": "chị (older sister)",
-                      "tone": "pink"
-                    }
-                  ],
-                  "examples": [
-                    "Chào anh. Em là Nhi.",
-                    "Em tên là Hà. Còn chị?"
-                  ]
-                },
-                {
-                  "self": [
-                    {
-                      "text": "anh (older brother)",
-                      "tone": "blue"
-                    },
-                    {
-                      "text": "chị (older sister)",
-                      "tone": "pink"
-                    }
-                  ],
-                  "other": [
-                    {
-                      "text": "em (younger sibling)",
-                      "tone": "yellow"
-                    }
-                  ],
-                  "examples": [
-                    "Anh khoẻ, cám ơn em.",
-                    "Chào em, anh là Nam."
-                  ]
-                },
-                {
-                  "self": [
-                    {
-                      "text": "con (niece/nephew)",
-                      "tone": "yellow"
-                    }
-                  ],
-                  "other": [
-                    {
-                      "text": "chú (uncle)",
-                      "tone": "blue"
-                    },
-                    {
-                      "text": "cô (aunt)",
-                      "tone": "pink"
-                    }
-                  ],
-                  "examples": [
-                    "Chào cô. Con tên là Vy.",
-                    "Con khoẻ. Còn chú?"
-                  ]
-                },
-                {
-                  "self": [
-                    {
-                      "text": "chú (uncle)",
-                      "tone": "blue"
-                    },
-                    {
-                      "text": "cô (aunt)",
-                      "tone": "pink"
-                    }
-                  ],
-                  "other": [
-                    {
-                      "text": "con (niece/nephew)",
-                      "tone": "yellow"
-                    }
-                  ],
-                  "examples": [
-                    "Cảm ơn con. Cô khoẻ.",
-                    "Chào con. Chú tên là Tân."
-                  ]
+                  "vi": "Bạn",
+                  "en": "You",
+                  "tone": "yellow"
                 }
               ]
             },
             {
-              "type": "dialogueFill",
-              "instructionVi": "Hoàn thành các câu bằng đại từ thích hợp.",
-              "instructionEn": "Complete the sentences with the appropriate pronoun.",
-              "lines": [
-                {
-                  "speaker": "1  A:",
-                  "template": "Chào anh.",
-                  "answers": []
-                },
-                {
-                  "speaker": "   B:",
-                  "template": "Chào {0}.",
-                  "answers": [
-                    [
-                      "em"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "2  A:",
-                  "template": "{0} tên là gì?",
-                  "answers": [
-                    [
-                      "Bạn"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "   B:",
-                  "template": "Mình tên là Bình.",
-                  "answers": []
-                },
-                {
-                  "speaker": "3  A:",
-                  "template": "{0} tên là gì?",
-                  "answers": [
-                    [
-                      "Bạn"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "   B:",
-                  "template": "Mình tên là Bình.",
-                  "answers": []
-                },
-                {
-                  "speaker": "4  A:",
-                  "template": "{0} có khoẻ không?",
-                  "answers": [
-                    [
-                      "Cô"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "   B:",
-                  "template": "Cô khoẻ, cám ơn {0}.",
-                  "answers": [
-                    [
-                      "con"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "5  A:",
-                  "template": "{0} tên là Linh. Còn chị?",
-                  "answers": [
-                    [
-                      "Em"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "   B:",
-                  "template": "{0} tên là Phương.",
-                  "answers": [
-                    [
-                      "Chị"
-                    ]
-                  ]
-                }
-              ],
-              "framed": true,
-              "num": 10
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Neutral pair",
+                "tone": "yellow",
+                "text": "This is a neutral pronoun pair primarily between equals or peers. You can also use this pair whenever you assume someone is around your age (a waiter, a cashier, a customer, a passer-by, etc.)."
+              }
             },
             {
-              "type": "wordBankFill",
-              "instructionVi": "Giới thiệu tên những người sau sử dụng danh xưng thích hợp.",
-              "instructionEn": "Introduce the people below using the appropriate pronouns.",
-              "words": [
-                "anh",
-                "chị",
-                "cô",
-                "chú"
-              ],
-              "items": [
+              "type": "teach",
+              "noNum": true,
+              "embed": {
+                "type": "pronounPairs",
+                "columns": [
+                  {
+                    "vi": "your pronoun",
+                    "en": "your pronoun"
+                  },
+                  {
+                    "vi": "2P pronoun",
+                    "en": "2P pronoun"
+                  },
+                  {
+                    "vi": "ví dụ",
+                    "en": "example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "self": [
+                      {
+                        "text": "mình",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "bạn (friend)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "examples": [
+                      "Bạn tên là gì?",
+                      "Mình tên là Minh."
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
                 {
-                  "img": "images/b1/bai11/ha.jpg",
-                  "name": "Hà",
-                  "template": "{0}",
-                  "answers": "chị"
-                },
-                {
-                  "img": "images/b1/bai11/binh.jpg",
-                  "name": "Bình",
-                  "template": "{0}",
-                  "answers": "chú"
-                },
-                {
-                  "img": "images/b1/bai11/minh.jpg",
-                  "name": "Minh",
-                  "template": "{0}",
-                  "answers": "anh"
-                },
-                {
-                  "img": "images/b1/bai11/lien.jpg",
-                  "name": "Liên",
-                  "template": "{0}",
-                  "answers": "cô"
+                  "vi": "Chào",
+                  "en": "Hi / Hello",
+                  "tone": "pink"
                 }
-              ],
-              "num": 11
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "chào vs xin chào",
+                "tone": "pink",
+                "text": "Unlike the textbook phrase “xin chào”, which is reserved for formal speeches, TV broadcasts, or addressing large groups, pairing “chào” with the right pronoun shows warmth and respect for the listener’s age and social relationship to you."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say hi to a waiter in a cafe?",
+              "vi": "{{Chào::pink}} {{bạn::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say hi to a passer-by before asking them for help?",
+              "vi": "{{Chào::pink}} {{bạn::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Em",
+                  "en": "I",
+                  "tone": "yellow"
+                },
+                {
+                  "viHl": "{{Anh::blue}} / {{Chị::pink}}",
+                  "vi": "Anh / Chị",
+                  "en": "You",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Showing respect",
+                "tone": "blue",
+                "text": "Once you find out the other person is even a year or two older, you can switch to this pair to show proper respect. If the other person is a male, consider him as your older brother (Anh). Otherwise, consider her as your older sister."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "embed": {
+                "type": "pronounPairs",
+                "columns": [
+                  {
+                    "vi": "your pronoun",
+                    "en": "your pronoun"
+                  },
+                  {
+                    "vi": "2P pronoun",
+                    "en": "2P pronoun"
+                  },
+                  {
+                    "vi": "ví dụ",
+                    "en": "example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "self": [
+                      {
+                        "text": "em (younger sibling)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "anh (older brother)",
+                        "tone": "blue"
+                      },
+                      {
+                        "text": "chị (older sister)",
+                        "tone": "pink"
+                      }
+                    ],
+                    "examples": [
+                      "Chào anh. Em là Nhi.",
+                      "Em tên là Hà. Còn chị?"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say hi to a man who you guess is at least a year older than you?",
+              "vi": "{{Chào::pink}} {{anh::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Chào = goodbye",
+                "tone": "pink",
+                "text": "“Chào” also means goodbye."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say goodbye to a woman who is 5 years older than you?",
+              "vi": "{{Chào::pink}} {{chị::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "viHl": "{{Anh::blue}} / {{Chị::pink}}",
+                  "vi": "Anh / Chị",
+                  "en": "I",
+                  "tone": "blue"
+                },
+                {
+                  "vi": "Em",
+                  "en": "You",
+                  "tone": "yellow"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "note": {
+                "title": "Talking to someone younger",
+                "tone": "yellow",
+                "text": "However, if the other person is/might be younger than you, call yourself Anh/Chị and consider them as your younger sibling (Em)."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "embed": {
+                "type": "pronounPairs",
+                "columns": [
+                  {
+                    "vi": "your pronoun",
+                    "en": "your pronoun"
+                  },
+                  {
+                    "vi": "2P pronoun",
+                    "en": "2P pronoun"
+                  },
+                  {
+                    "vi": "ví dụ",
+                    "en": "example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "self": [
+                      {
+                        "text": "anh (older brother)",
+                        "tone": "blue"
+                      },
+                      {
+                        "text": "chị (older sister)",
+                        "tone": "pink"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "em (younger sibling)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "examples": [
+                      "Anh khoẻ, cám ơn em.",
+                      "Chào em, anh là Nam."
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say goodbye to someone who is 3 years younger than you?",
+              "vi": "{{Chào::pink}} {{em::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "How are you?",
+                  "en": "How are you?"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "[The other pronoun]",
+                      "en": "you",
+                      "tone": "lav"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "khoẻ",
+                      "en": "fine, healthy",
+                      "tone": "green"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "không?",
+                      "en": "yes/no question word",
+                      "tone": "pink"
+                    }
+                  ]
+                ],
+                "note": "To ask “How are you”, say [The other pronoun] + {{khoẻ::green}} {{không::pink}}?"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "khoẻ",
+                  "en": "fine, healthy",
+                  "tone": "green"
+                },
+                {
+                  "vi": "không?",
+                  "en": "question word for Yes/No questions",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to ask “How are you?” and the other person is someone who is younger than you?",
+              "vi": "{{em::yellow}} {{khoẻ::green}} {{không::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to ask “How are you?” and the other person is one of your peers?",
+              "vi": "{{bạn::yellow}} {{khoẻ::green}} {{không::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "I’m fine",
+                  "en": "I’m fine / I’m good"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "[Your pronoun]",
+                      "en": "I",
+                      "tone": "lav"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "khoẻ",
+                      "en": "fine, healthy",
+                      "tone": "green"
+                    }
+                  ]
+                ],
+                "note": "To answer “I’m fine / I’m good”, say [Your pronoun] + {{khoẻ::green}}. Which literally means “I’m healthy”."
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “I’m good” to a person who is older than you?",
+              "vi": "{{Em::yellow}} {{khoẻ::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “I’m good” to a person who is younger than you?",
+              "vi": "{{Anh::blue}} / {{Chị::pink}} {{khoẻ::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "How about you?",
+                  "en": "How about you?"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "Còn",
+                      "en": "And / How about",
+                      "tone": "yellow"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "[The other pronoun]",
+                      "en": "you",
+                      "tone": "lav"
+                    }
+                  ]
+                ],
+                "note": "To ask “How about you?”, say {{Còn::yellow}} + [The other person’s pronoun]?"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “I’m fine. How about you?”, and the other person is a woman older than you?",
+              "vi": "{{Em::yellow}} {{khoẻ::green}}. {{Còn::yellow}} {{chị::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “I’m fine. How about you?”, and the other person is a man older than you?",
+              "vi": "{{Em::yellow}} {{khoẻ::green}}. {{Còn::yellow}} {{anh::blue}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "Thank you",
+                  "en": "Thank you"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "Cám ơn",
+                      "en": "Thank you",
+                      "tone": "green"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "[The other pronoun]",
+                      "en": "you",
+                      "tone": "lav"
+                    }
+                  ]
+                ],
+                "note": "To say “Thank you”, say {{Cám ơn::green}} + [The other person’s pronoun]"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “I’m fine. Thank you.”, and the other person is someone who you assume to be around your age?",
+              "vi": "{{Mình::yellow}} {{khoẻ::green}}. {{Cám ơn::green}} {{bạn::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “I’m fine. Thank you.”, and the other person is someone who is younger than you?",
+              "vi": "{{Anh::blue}} / {{Chị::pink}} {{khoẻ::green}}. {{Cám ơn::green}} {{em::yellow}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "Asking for a name",
+                  "en": "What’s your name?"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "[The other pronoun]",
+                      "en": "you",
+                      "tone": "lav"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "tên là gì?",
+                      "en": "name is what?",
+                      "tone": "pink"
+                    }
+                  ]
+                ],
+                "note": "To ask for someone’s name, say [The other person’s pronoun] + {{tên là gì::pink}}?"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to ask for the name of a person who you think is around your age?",
+              "vi": "{{Bạn::yellow}} {{tên là gì::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "Sorry",
+                  "en": "Sorry / Excuse me"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "Xin lỗi",
+                      "en": "Sorry",
+                      "tone": "yellow"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "[The other pronoun]",
+                      "en": "you",
+                      "tone": "lav"
+                    }
+                  ]
+                ],
+                "note": "To say “Sorry”, use {{Xin lỗi::yellow}} + [The other person’s pronoun]"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “Sorry, what’s your name?”, and the other person is a man who looks older than you?",
+              "vi": "{{Xin lỗi::yellow}}, {{anh::blue}} {{tên là gì::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “Sorry, what’s your name?”, and the other person is a woman who looks older than you?",
+              "vi": "{{Xin lỗi::yellow}}, {{chị::pink}} {{tên là gì::pink}}?"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "gioi-thieu",
+      "titleVi": "Giới thiệu bản thân",
+      "titleEn": "Introducing yourself",
+      "enOnly": true,
+      "subtopics": [
         {
-          "id": "chao-hoi",
-          "label": "Chào hỏi (Greetings)",
+          "id": "gioi-thieu",
+          "label": "Giới thiệu bản thân",
+          "hideLabel": true,
           "exercises": [
             {
-              "type": "grammarNote",
+              "type": "teach",
               "noNum": true,
-              "instructionVi": "",
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "Introducing your name",
+                  "en": "My name is …"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "[Your pronoun]",
+                      "en": "I",
+                      "tone": "lav"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "tên là",
+                      "en": "name is",
+                      "tone": "pink"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "[Your name]",
+                      "en": "Linh",
+                      "tone": "green"
+                    }
+                  ]
+                ],
+                "note": "To introduce your name, say [Your pronoun] + {{tên là::pink}} + [Your name]"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Let’s use the name Linh as an example. How to say “My name’s Linh”, and you’re assuming you’re at the same age as the other person?",
+              "vi": "{{Mình::yellow}} {{tên là::pink}} Linh."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “My name’s Linh. And you?”, and the other person is younger than you?",
+              "vi": "{{Anh::blue}} / {{Chị::pink}} {{tên là::pink}} Linh. {{Còn::yellow}} {{em::yellow}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “My name’s Linh. And you?”, and the other person is older than you?",
+              "vi": "{{Em::yellow}} {{tên là::pink}} Linh. {{Còn::yellow}} {{anh::blue}} / {{chị::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "How to say “My name’s Linh. And you?”, and the other person is at the same age as you?",
+              "vi": "{{Mình::yellow}} {{tên là::pink}} Linh. {{Còn::yellow}} {{bạn::yellow}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "diagram": {
+                "kind": "formula",
+                "title": {
+                  "vi": "Talking about your job",
+                  "en": "I am a …"
+                },
+                "rows": [
+                  [
+                    {
+                      "vi": "[Your pronoun]",
+                      "en": "I",
+                      "tone": "lav"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "là",
+                      "en": "to be",
+                      "tone": "pink"
+                    }
+                  ],
+                  [
+                    {
+                      "vi": "[Job]",
+                      "en": "job",
+                      "tone": "green"
+                    }
+                  ]
+                ],
+                "note": "To talk about your job, say: [Your pronoun] + {{là::pink}} + [Job]"
+              }
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Giáo viên",
+                  "en": "Teacher",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Say “I’m a teacher” as if you’re talking to a person older than you.",
+              "vi": "{{Em::yellow}} {{là::pink}} {{giáo viên::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Kỹ sư",
+                  "en": "Engineer",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Say “I’m an engineer” as if you’re talking to a peer.",
+              "vi": "{{Mình::yellow}} {{là::pink}} {{kỹ sư::green}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Bác sĩ",
+                  "en": "Doctor",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Say “I’m a doctor. And you?” as if you’re talking to a person younger than you.",
+              "vi": "{{Anh::blue}} / {{Chị::pink}} {{là::pink}} {{bác sĩ::green}}. {{Còn::yellow}} {{em::yellow}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Nhân viên văn phòng",
+                  "en": "Office worker",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "Say “I’m an office worker. How about you?” to someone you just met and you assume they’re around your age.",
+              "vi": "{{Mình::yellow}} {{là::pink}} {{nhân viên văn phòng::green}}. {{Còn::yellow}} {{bạn::yellow}}?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tong-hop",
+      "titleVi": "Tổng hợp",
+      "titleEn": "Summary",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "tong-hop",
+          "label": "Tổng hợp",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "summary",
+              "noNum": true,
+              "title": "Chào bạn, bạn khoẻ không?",
+              "titleEm": "tổng hợp",
+              "desc": "Greet people with the right pronouns, ask how they are, ask and say names, and talk about jobs.",
+              "audio": "audio/b1/{voice}/sum_{slug}.mp3",
+              "pdf": "pdf/bai-01.pdf",
               "blocks": [
                 {
-                  "type": "heading",
-                  "vi": "Chào hỏi cơ bản",
-                  "en": "Basic Vietnamese Greetings",
-                  "tone": "purple"
-                },
-                {
-                  "type": "structure",
-                  "vi": "Chào + [{{2P Pronoun::blue}}] – Hello / Goodbye\nCám ơn + [{{2P Pronoun::blue}}] – Thank you\nXin lỗi + [{{2P Pronoun::blue}}] – Sorry",
-                  "en": "Chào + [{{2P Pronoun::blue}}] – Hello / Goodbye\nCám ơn + [{{2P Pronoun::blue}}] – Thank you\nXin lỗi + [{{2P Pronoun::blue}}] – Sorry"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "[{{2P Pronoun::blue}}] refers to the person you are talking to.",
-                  "italic": true
-                },
-                {
-                  "type": "note",
-                  "title": "Culture Note:",
-                  "text": "These greetings are usually followed by the other person's pronoun to sound more natural and polite."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "To ask \"How are you?\", use:"
-                },
-                {
-                  "type": "structure",
-                  "vi": "[{{2P Pronoun::blue}}] + khỏe không?",
-                  "en": "[{{2P Pronoun::blue}}] + khỏe không?"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "The pronoun refers to the person you are talking to."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "To say \"I'm fine / I'm good\", use:"
-                },
-                {
-                  "type": "structure",
-                  "vi": "[{{Your Pronoun::pink}}] + khỏe.",
-                  "en": "[{{Your Pronoun::pink}}] + khỏe."
-                },
-                {
-                  "type": "note",
-                  "title": "Cultural Note:",
-                  "bullets": [
-                    "{{Khỏe::lav}} means healthy or well.",
-                    "{{Không::green}} is used at the end a question to form a yes/no question.",
-                    "You can add {{cảm ơn::lav}} (thank you) to make your answer more polite: Mình {{khỏe::lav}}, {{cảm ơn::lav}}!"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "writeAnswer",
-              "num": 16,
-              "instructionVi": "Viết câu phù hợp cho từng tình huống.",
-              "instructionEn": "Write the appropriate sentence for each situation.",
-              "noteTitleVi": "Gợi ý",
-              "noteVi": "Chào / Cám ơn / Xin lỗi + danh xưng của người nghe. Khi trả lời “… khoẻ không?”, dùng chính danh xưng người kia gọi bạn để tự xưng.",
-              "noteTitleEn": "Hint",
-              "noteEn": "Chào / Cám ơn / Xin lỗi + the pronoun of the person you are talking to. When answering “… khoẻ không?”, refer to yourself with the same word the other person used to address you.",
-              "items": [
-                {
-                  "question": "How to say hello to someone who is like your younger sibling?",
-                  "answers": [
-                    "chào em",
-                    "xin chào em"
-                  ],
-                  "model": "Chào em."
-                },
-                {
-                  "question": "How to say hello to someone who's like your older brother?",
-                  "answers": [
-                    "chào anh",
-                    "xin chào anh"
-                  ],
-                  "model": "Chào anh."
-                },
-                {
-                  "question": "How to say thank you to someone who is like your older sister?",
-                  "answers": [
-                    "cám ơn chị",
-                    "cảm ơn chị"
-                  ],
-                  "model": "Cám ơn chị."
-                },
-                {
-                  "question": "How to say thank you to someone who's like your aunt?",
-                  "answers": [
-                    "cám ơn cô",
-                    "cảm ơn cô"
-                  ],
-                  "model": "Cám ơn cô."
-                },
-                {
-                  "question": "How to say sorry to someone who's like your uncle?",
-                  "answers": [
-                    "xin lỗi chú"
-                  ],
-                  "model": "Xin lỗi chú."
-                },
-                {
-                  "question": "How to say goodbye to someone who is like your niece or nephew?",
-                  "answers": [
-                    "chào con"
-                  ],
-                  "model": "Chào con."
-                },
-                {
-                  "question": "How to say goodbye to someone who's like your friend?",
-                  "answers": [
-                    "chào bạn"
-                  ],
-                  "model": "Chào bạn."
-                },
-                {
-                  "question": "How to ask how someone is and that person is like your younger sibling?",
-                  "answers": [
-                    "em khoẻ không",
-                    "em khỏe không"
-                  ],
-                  "model": "Em khoẻ không?"
-                },
-                {
-                  "question": "How to ask how someone is and that person is like your older sister?",
-                  "answers": [
-                    "chị khoẻ không",
-                    "chị khỏe không"
-                  ],
-                  "model": "Chị khoẻ không?"
-                },
-                {
-                  "question": "When someone asks \"Em khoẻ không?\", how would you answer?",
-                  "answers": [
-                    "em khoẻ",
-                    "em khỏe",
-                    "em khoẻ cám ơn",
-                    "em khoẻ cảm ơn",
-                    "em khỏe cám ơn",
-                    "em khỏe cảm ơn"
-                  ],
-                  "model": "Em khoẻ."
-                },
-                {
-                  "question": "When someone asks \"Con khoẻ không?\", how would you answer?",
-                  "answers": [
-                    "con khoẻ",
-                    "con khỏe",
-                    "con khoẻ cám ơn",
-                    "con khoẻ cảm ơn",
-                    "con khỏe cám ơn",
-                    "con khỏe cảm ơn"
-                  ],
-                  "model": "Con khoẻ."
-                },
-                {
-                  "question": "When someone asks \"Bạn khoẻ không?\", how would you answer?",
-                  "pronouns": [
-                    "mình",
-                    "tôi",
-                    "tớ"
-                  ],
-                  "answers": [
-                    "{p} khoẻ",
-                    "{p} khỏe",
-                    "{p} khoẻ cám ơn",
-                    "{p} khoẻ cảm ơn",
-                    "{p} khỏe cám ơn",
-                    "{p} khỏe cảm ơn"
-                  ],
-                  "model": "{p} khoẻ."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "nghe",
-      "titleVi": "Nghe",
-      "titleEn": "Listening",
-      "subtopics": [
-        {
-          "id": "chao-hoi",
-          "label": "Chào hỏi (Greetings)",
-          "exercises": [
-            {
-              "type": "dialogueFill",
-              "num": 8,
-              "instructionVi": "Nghe và hoàn thành câu.",
-              "instructionEn": "Listen and complete the sentence.",
-              "audio": "audio/b1/{voice}/listen_ex8.mp3",
-              "lines": [
-                {
-                  "speaker": "Ann:",
-                  "template": "{0} bạn.",
-                  "answers": [
-                    [
-                      "Chào"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Tú:",
-                  "template": "Chào {0}. Xin lỗi, bạn {1} là gì?",
-                  "answers": [
-                    [
-                      "bạn"
-                    ],
-                    [
-                      "tên"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Ann:",
-                  "template": "{0} tên là Ann.",
-                  "answers": [
-                    [
-                      "Mình"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Tú:",
-                  "template": "Chào Ann. Bạn {0} không?",
-                  "answers": [
-                    [
-                      "khoẻ",
-                      "khỏe"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Ann:",
-                  "template": "Mình {0}. Bạn {1} là gì?",
-                  "answers": [
-                    [
-                      "khoẻ",
-                      "khỏe"
-                    ],
-                    [
-                      "tên"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Tú:",
-                  "template": "{0} tên {1} Tú.",
-                  "answers": [
-                    [
-                      "Mình"
-                    ],
-                    [
-                      "là"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Ann:",
-                  "template": "Tứ?",
-                  "answers": []
-                },
-                {
-                  "speaker": "Tú:",
-                  "template": "Không, Tú.",
-                  "answers": []
-                },
-                {
-                  "speaker": "Ann:",
-                  "template": "À, {0} {1} bạn.",
-                  "answers": [
-                    [
-                      "xin"
-                    ],
-                    [
-                      "lỗi"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Tú:",
-                  "template": "Không sao.",
-                  "answers": []
-                }
-              ]
-            },
-            {
-              "type": "audioChoice",
-              "num": 9,
-              "instructionVi": "Nghe và chọn câu trả lời đúng.",
-              "instructionEn": "Listen and choose the correct answer.",
-              "audio": "audio/b1/{voice}/listen_ex9.mp3",
-              "items": [
-                {
-                  "audio": "audio/b1/{voice}/listen_ex9_01.mp3",
-                  "options": [
-                    "Anh làm giáo viên.",
-                    "Anh làm nhân viên."
-                  ],
-                  "answer": "a"
-                },
-                {
-                  "audio": "audio/b1/{voice}/listen_ex9_02.mp3",
-                  "options": [
-                    "Chị Lâm làm bác sĩ.",
-                    "Chị Lan làm kỹ sư."
-                  ],
-                  "answer": "a"
-                },
-                {
-                  "audio": "audio/b1/{voice}/listen_ex9_03.mp3",
-                  "options": [
-                    "Em làm công an.",
-                    "Em làm nhân viên."
-                  ],
-                  "answer": "b"
-                },
-                {
-                  "audio": "audio/b1/{voice}/listen_ex9_04.mp3",
-                  "options": [
-                    "Chú Nam làm bác sĩ.",
-                    "Chú Nam làm ca sĩ."
-                  ],
-                  "answer": "b"
-                },
-                {
-                  "audio": "audio/b1/{voice}/listen_ex9_05.mp3",
-                  "options": [
-                    "Mẹ của mình làm giáo viên.",
-                    "Mẹ của mình làm kỹ sư."
-                  ],
-                  "answer": "b"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "viet",
-      "titleVi": "Viết",
-      "titleEn": "Writing",
-      "subtopics": [
-        {
-          "id": "danh-xung",
-          "label": "Danh xưng (Pronouns)",
-          "exercises": [
-            {
-              "type": "chooseWord",
-              "num": 13,
-              "instructionVi": "Chọn từ đúng.",
-              "instructionEn": "Choose the correct words.",
-              "items": [
-                {
-                  "template": "Chào {0}.",
-                  "blanks": [
+                  "kind": "table",
+                  "rows": [
                     {
-                      "options": [
-                        "chi",
-                        "chị"
-                      ],
-                      "answer": "chị"
-                    }
-                  ]
-                },
-                {
-                  "template": "Chào anh, anh {0} là gì?",
-                  "blanks": [
-                    {
-                      "options": [
-                        "ten",
-                        "tên"
-                      ],
-                      "answer": "tên"
-                    }
-                  ]
-                },
-                {
-                  "template": "Bạn có {0} không?",
-                  "blanks": [
-                    {
-                      "options": [
-                        "khoé",
-                        "khoẻ"
-                      ],
-                      "answer": "khoẻ"
-                    }
-                  ]
-                },
-                {
-                  "template": "Xin {0}, cô là Mai đúng không?",
-                  "blanks": [
-                    {
-                      "options": [
-                        "lỗi",
-                        "lổi"
-                      ],
-                      "answer": "lỗi"
-                    }
-                  ]
-                },
-                {
-                  "template": "Đây là {0} Bình.",
-                  "blanks": [
-                    {
-                      "options": [
-                        "chủ",
-                        "chú"
-                      ],
-                      "answer": "chú"
-                    }
-                  ]
-                },
-                {
-                  "template": "Bà {0}, {1} ơn con.",
-                  "blanks": [
-                    {
-                      "options": [
-                        "khoé",
-                        "khoẻ"
-                      ],
-                      "answer": "khoẻ"
+                      "group": "Danh xưng · Pronouns"
                     },
                     {
-                      "options": [
-                        "cạm",
-                        "cám"
-                      ],
-                      "answer": "cám"
+                      "vi": "mình",
+                      "en": "I (neutral, between peers)"
+                    },
+                    {
+                      "vi": "bạn",
+                      "en": "you (neutral, between peers)"
+                    },
+                    {
+                      "vi": "em",
+                      "en": "I (to someone older) / you (younger person)"
+                    },
+                    {
+                      "vi": "anh",
+                      "en": "you (older man) / I (man, to someone younger)"
+                    },
+                    {
+                      "vi": "chị",
+                      "en": "you (older woman) / I (woman, to someone younger)"
+                    },
+                    {
+                      "group": "Từ vựng · Vocabulary"
+                    },
+                    {
+                      "vi": "chào",
+                      "en": "hi / hello / goodbye"
+                    },
+                    {
+                      "vi": "khoẻ",
+                      "en": "fine, healthy"
+                    },
+                    {
+                      "vi": "không?",
+                      "en": "question word for Yes/No questions"
+                    },
+                    {
+                      "vi": "còn",
+                      "en": "and / how about"
+                    },
+                    {
+                      "vi": "cám ơn",
+                      "en": "thank you"
+                    },
+                    {
+                      "vi": "xin lỗi",
+                      "en": "sorry / excuse me"
+                    },
+                    {
+                      "vi": "tên",
+                      "en": "name"
+                    },
+                    {
+                      "vi": "là",
+                      "en": "to be"
+                    },
+                    {
+                      "vi": "giáo viên",
+                      "en": "teacher"
+                    },
+                    {
+                      "vi": "kỹ sư",
+                      "en": "engineer"
+                    },
+                    {
+                      "vi": "bác sĩ",
+                      "en": "doctor"
+                    },
+                    {
+                      "vi": "nhân viên văn phòng",
+                      "en": "office worker"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "type": "dialogueFill",
-              "num": 14,
-              "instructionVi": "Hoàn thành đoạn hội thoại sau.",
-              "instructionEn": "Complete the following dialogue.",
-              "lines": [
-                {
-                  "speaker": "Nam:",
-                  "template": "Chào bạn.",
-                  "answers": []
                 },
                 {
-                  "speaker": "Hoa:",
-                  "template": "Chào bạn. Xin lỗi, bạn tên là {0}?",
-                  "answers": [
-                    [
-                      "gì"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Nam:",
-                  "template": "{0} tên là Nam. Còn {1} tên là {2}?",
-                  "answers": [
-                    [
-                      "Mình"
+                  "kind": "exercise",
+                  "label": "Danh xưng · Pronouns",
+                  "ex": {
+                    "type": "pronounPairs",
+                    "columns": [
+                      {
+                        "vi": "your pronoun",
+                        "en": "your pronoun"
+                      },
+                      {
+                        "vi": "2P pronoun",
+                        "en": "2P pronoun"
+                      },
+                      {
+                        "vi": "ví dụ",
+                        "en": "example"
+                      }
                     ],
-                    [
-                      "bạn"
-                    ],
-                    [
-                      "gì"
+                    "rows": [
+                      {
+                        "self": [
+                          {
+                            "text": "mình",
+                            "tone": "yellow"
+                          }
+                        ],
+                        "other": [
+                          {
+                            "text": "bạn (friend)",
+                            "tone": "yellow"
+                          }
+                        ],
+                        "examples": [
+                          "Bạn tên là gì?",
+                          "Mình tên là Minh."
+                        ]
+                      },
+                      {
+                        "self": [
+                          {
+                            "text": "em (younger sibling)",
+                            "tone": "yellow"
+                          }
+                        ],
+                        "other": [
+                          {
+                            "text": "anh (older brother)",
+                            "tone": "blue"
+                          },
+                          {
+                            "text": "chị (older sister)",
+                            "tone": "pink"
+                          }
+                        ],
+                        "examples": [
+                          "Chào anh. Em là Nhi.",
+                          "Em tên là Hà. Còn chị?"
+                        ]
+                      },
+                      {
+                        "self": [
+                          {
+                            "text": "anh (older brother)",
+                            "tone": "blue"
+                          },
+                          {
+                            "text": "chị (older sister)",
+                            "tone": "pink"
+                          }
+                        ],
+                        "other": [
+                          {
+                            "text": "em (younger sibling)",
+                            "tone": "yellow"
+                          }
+                        ],
+                        "examples": [
+                          "Anh khoẻ, cám ơn em.",
+                          "Chào em, anh là Nam."
+                        ]
+                      }
                     ]
+                  }
+                },
+                {
+                  "kind": "table",
+                  "label": "Ngữ pháp · Grammar",
+                  "tone": "yellow",
+                  "rows": [
+                    {
+                      "vi": "[The other pronoun] + {{khoẻ::green}} {{không::pink}}?",
+                      "en": "How are you?  “Bạn khoẻ không?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Your pronoun] + {{khoẻ::green}}",
+                      "en": "I’m fine.  “Em khoẻ.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Còn::yellow}} + [The other pronoun]?",
+                      "en": "How about you?  “Còn chị?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Cám ơn::green}} + [The other pronoun]",
+                      "en": "Thank you.  “Cám ơn bạn.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Xin lỗi::yellow}} + [The other pronoun]",
+                      "en": "Sorry / Excuse me.  “Xin lỗi, anh …”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[The other pronoun] + {{tên là gì::pink}}?",
+                      "en": "What’s your name?  “Bạn tên là gì?”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Your pronoun] + {{tên là::pink}} + [Your name]",
+                      "en": "My name is …  “Mình tên là Linh.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Your pronoun] + {{là::pink}} + [Job]",
+                      "en": "I’m a …  “Em là giáo viên.”",
+                      "play": false
+                    }
                   ]
                 },
                 {
-                  "speaker": "Hoa:",
-                  "template": "{0} tên là Hoa.",
-                  "answers": [
-                    [
-                      "Mình"
-                    ]
+                  "kind": "examples",
+                  "label": "Ví dụ · Examples",
+                  "items": [
+                    {
+                      "vi": "Chào anh.",
+                      "en": "Hi / Goodbye (to an older man)"
+                    },
+                    {
+                      "vi": "Chào em.",
+                      "en": "Hi / Goodbye (to someone younger)"
+                    },
+                    {
+                      "vi": "Bạn khoẻ không?",
+                      "en": "How are you? (to a peer)"
+                    },
+                    {
+                      "vi": "Em khoẻ. Còn chị?",
+                      "en": "I’m fine. How about you? (to an older woman)"
+                    },
+                    {
+                      "vi": "Mình khoẻ. Cám ơn bạn.",
+                      "en": "I’m fine. Thank you. (to a peer)"
+                    },
+                    {
+                      "vi": "Xin lỗi, anh tên là gì?",
+                      "en": "Sorry, what’s your name? (to an older man)"
+                    },
+                    {
+                      "vi": "Mình tên là Linh. Còn bạn?",
+                      "en": "My name’s Linh. And you? (to a peer)"
+                    },
+                    {
+                      "vi": "Em là giáo viên.",
+                      "en": "I’m a teacher. (to someone older)"
+                    }
                   ]
                 },
                 {
-                  "speaker": "Nam:",
-                  "template": "{0} có khoẻ không?",
-                  "answers": [
-                    [
-                      "Bạn"
-                    ]
-                  ]
-                },
-                {
-                  "speaker": "Hoa:",
-                  "template": "{0}, {1}.",
-                  "answers": [
-                    [
-                      "Khoẻ",
-                      "Khỏe"
-                    ],
-                    [
-                      "cám ơn",
-                      "cảm ơn"
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "noi",
-      "titleVi": "Nói",
-      "titleEn": "Speaking",
-      "subtopics": [
-        {
-          "id": "chao-hoi",
-          "label": "Chào hỏi (Greetings)",
-          "exercises": [
-            {
-              "type": "openIntro",
-              "num": 15,
-              "instructionVi": "Giới thiệu tên những người sau sử dụng danh xưng và nghề nghiệp thích hợp.",
-              "instructionEn": "Introduce the people below using the appropriate pronouns and jobs.",
-              "items": [
-                {
-                  "img": "images/b1/bai12/giang.jpg",
-                  "name": "Giang",
-                  "example": "Đây là chị Giang. Chị Giang làm bác sĩ."
-                },
-                {
-                  "img": "images/b1/bai12/mai.jpg",
-                  "name": "Mai"
-                },
-                {
-                  "img": "images/b1/bai12/chi.jpg",
-                  "name": "Chi"
-                },
-                {
-                  "img": "images/b1/bai12/sang.jpg",
-                  "name": "Sang"
-                },
-                {
-                  "img": "images/b1/bai12/hai.jpg",
-                  "name": "Hải"
-                },
-                {
-                  "img": "images/b1/bai12/thu.jpg",
-                  "name": "Thu"
+                  "kind": "tip",
+                  "label": "Mẹo · Tip",
+                  "text": "Not sure about age? Use {{mình}} – {{bạn}}. Once you know the other person is older, call yourself {{em}} and them {{anh}} / {{chị}}. If they are younger, call yourself {{anh}} / {{chị}} and them {{em}}."
                 }
               ]
             }
@@ -1557,5 +1022,1553 @@
         }
       ]
     }
-  ]
+  ],
+  "_archive": {
+    "note": "Noi dung cu cua bai 1 (truoc khi lam lai). App bo qua.",
+    "sections": [
+      {
+        "id": "phat-am",
+        "titleVi": "Phát âm",
+        "titleEn": "Pronunciation",
+        "subtopics": [
+          {
+            "id": "bang-chu-cai",
+            "label": "Bảng chữ cái (Alphabet)",
+            "exercises": [
+              {
+                "type": "letters",
+                "instructionVi": "Nghe và lặp lại bảng chữ cái sau.",
+                "instructionEn": "Listen and repeat the following alphabet.",
+                "audio": "audio/b1/{voice}/pron_{key}.mp3",
+                "rows": [
+                  [
+                    "a",
+                    "ă",
+                    "â",
+                    "b",
+                    "c",
+                    "d",
+                    "đ",
+                    "e",
+                    "ê"
+                  ],
+                  [
+                    "g",
+                    "h",
+                    "i",
+                    "k",
+                    "l",
+                    "m",
+                    "n",
+                    "o",
+                    "ô"
+                  ],
+                  [
+                    "ơ",
+                    "p",
+                    "q",
+                    "r",
+                    "s",
+                    "t",
+                    "u",
+                    "ư",
+                    "v"
+                  ],
+                  [
+                    "x",
+                    "y"
+                  ]
+                ]
+              },
+              {
+                "type": "sounds",
+                "instructionVi": "Nghe và lặp lại các vần sau.",
+                "instructionEn": "Listen and repeat the following sounds.",
+                "columns": [
+                  [
+                    {
+                      "tone": "yellow",
+                      "rows": [
+                        [
+                          "a",
+                          "ba",
+                          "ra"
+                        ],
+                        [
+                          "ă"
+                        ],
+                        [
+                          "â"
+                        ]
+                      ]
+                    },
+                    {
+                      "tone": "pink",
+                      "rows": [
+                        [
+                          "e",
+                          "be",
+                          "xe"
+                        ],
+                        [
+                          "ê",
+                          "tê",
+                          "mê"
+                        ],
+                        [
+                          "i",
+                          "đi",
+                          "bi"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    {
+                      "tone": "blue",
+                      "rows": [
+                        [
+                          "o",
+                          "to",
+                          "lo"
+                        ],
+                        [
+                          "ô",
+                          "cô",
+                          "tô"
+                        ],
+                        [
+                          "ơ",
+                          "bơ",
+                          "mơ"
+                        ]
+                      ]
+                    },
+                    {
+                      "tone": "violet",
+                      "rows": [
+                        [
+                          "u",
+                          "xu",
+                          "vu"
+                        ],
+                        [
+                          "ư",
+                          "tư",
+                          "dư"
+                        ],
+                        [
+                          "y",
+                          "ly"
+                        ]
+                      ]
+                    }
+                  ]
+                ],
+                "audio": "audio/b1/{voice}/pron_{key}.mp3"
+              },
+              {
+                "type": "listenPick",
+                "instructionVi": "Nghe và khoanh tròn âm đúng.",
+                "instructionEn": "Listen and circle the correct sounds.",
+                "audio": "audio/b1/{voice}/pron_{key}.mp3",
+                "items": [
+                  {
+                    "options": [
+                      "ca",
+                      "co",
+                      "cô",
+                      "cơ"
+                    ],
+                    "answer": "cô"
+                  },
+                  {
+                    "options": [
+                      "be",
+                      "bê",
+                      "bu",
+                      "bư"
+                    ],
+                    "answer": "bê"
+                  },
+                  {
+                    "options": [
+                      "đi",
+                      "đa",
+                      "đo",
+                      "đô"
+                    ],
+                    "answer": "đi"
+                  },
+                  {
+                    "options": [
+                      "tu",
+                      "tư",
+                      "tô",
+                      "tơ"
+                    ],
+                    "answer": "tư"
+                  },
+                  {
+                    "options": [
+                      "lu",
+                      "lư",
+                      "la",
+                      "li"
+                    ],
+                    "answer": "la"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "thanh-dieu",
+            "label": "Thanh điệu (Tones)",
+            "exercises": [
+              {
+                "type": "grammarNote",
+                "noNum": true,
+                "instructionVi": "",
+                "blocks": [
+                  {
+                    "type": "heading",
+                    "text": "1. Pitches and Formation",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Vietnamese is a tonal language with 6 tones and 5 tone marks."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "There are various ways to translate the name of these tones. The table below combines two approaches; one is the literal translation, and the other is based on the pitches when forming the tone:"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "Literal Translation and Pitch Contours of Vietnamese Tones"
+                  },
+                  {
+                    "type": "table",
+                    "columns": [
+                      "Vietnamese tone",
+                      "Literal translation",
+                      "Pitch contour / formation"
+                    ],
+                    "rows": [
+                      [
+                        "Thanh ngang",
+                        "Level tone",
+                        "Mid-level tone"
+                      ],
+                      [
+                        "Thanh sắc",
+                        "Sharp tone",
+                        "High-rising tone"
+                      ],
+                      [
+                        "Thanh huyền",
+                        "Grave tone",
+                        "Low-falling tone"
+                      ],
+                      [
+                        "Thanh hỏi",
+                        "Question tone",
+                        "Low-rising tone"
+                      ],
+                      [
+                        "Thanh ngã",
+                        "Tilde tone / Broken tone",
+                        "Rising-broken tone"
+                      ],
+                      [
+                        "Thanh nặng",
+                        "Heavy tone",
+                        "Low-falling or low-dropping tone"
+                      ]
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "The diagram below shows the pitch level when forming the tones:"
+                  },
+                  {
+                    "type": "toneChart",
+                    "tones": [
+                      {
+                        "name": "Ngang",
+                        "letter": "a",
+                        "path": "M12 70 L88 70",
+                        "color": "#C6C9FF"
+                      },
+                      {
+                        "name": "Huyền",
+                        "letter": "à",
+                        "path": "M14 70 Q40 70 86 90",
+                        "color": "#FFC6EF"
+                      },
+                      {
+                        "name": "Hỏi",
+                        "letter": "ả",
+                        "path": "M12 88 C26 128 50 128 88 84",
+                        "color": "#E6FFC6"
+                      },
+                      {
+                        "name": "Ngã",
+                        "letter": "ã",
+                        "path": "M12 88 C26 128 50 128 88 84",
+                        "color": "#C6FFF9"
+                      },
+                      {
+                        "name": "Sắc",
+                        "letter": "á",
+                        "path": "M22 72 L78 10",
+                        "color": "#FFC6C7"
+                      },
+                      {
+                        "name": "Nặng",
+                        "letter": "ạ",
+                        "path": "M30 126 L70 136",
+                        "color": "#FFFDC6"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "heading",
+                    "text": "2. How to write tone marks in a word",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "When writing tone marks in a word, make sure to put them on a vowel, not a consonant:"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "If there is only one vowel, the tone mark is put on that vowel."
+                  },
+                  {
+                    "type": "wordChips",
+                    "tone": "lav",
+                    "items": [
+                      "Đã",
+                      "Mình",
+                      "Bạn",
+                      "Có",
+                      "Cảm"
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "If there are two or three vowels, but no consonant at the end, the tone mark is put on the second to last vowel."
+                  },
+                  {
+                    "type": "wordChips",
+                    "tone": "lav",
+                    "items": [
+                      "Hòa",
+                      "Kiểu",
+                      "Phải",
+                      "Mỗi",
+                      "Loại"
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "If there are two or three vowels, and there is a consonant at the end, the tone mark is put on the last vowel."
+                  },
+                  {
+                    "type": "wordChips",
+                    "tone": "lav",
+                    "items": [
+                      "Tiếng",
+                      "Việt",
+                      "Nguyễn",
+                      "Quỳnh"
+                    ]
+                  },
+                  {
+                    "type": "heading",
+                    "text": "3. Importance of Tones and Tone Marks",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "The use of tones is extremely important, as a different tone may cause the word to have an entirely new meaning. For example:"
+                  },
+                  {
+                    "type": "table",
+                    "columns": [
+                      "Word",
+                      "Meaning"
+                    ],
+                    "rows": [
+                      [
+                        "Ma",
+                        "Ghost"
+                      ],
+                      [
+                        "Mà",
+                        "But"
+                      ],
+                      [
+                        "Má",
+                        "Mother / Cheek"
+                      ],
+                      [
+                        "Mả",
+                        "Grave"
+                      ],
+                      [
+                        "Mã",
+                        "Horse (Chinese origin), Appearance"
+                      ],
+                      [
+                        "Mạ",
+                        "Young rice stalk, Coating"
+                      ]
+                    ],
+                    "sysFont": true
+                  }
+                ]
+              },
+              {
+                "type": "tones",
+                "instructionVi": "Nghe và lặp lại các kết hợp có thanh điệu.",
+                "instructionEn": "Listen and repeat combinations with tones.",
+                "audio": "audio/b1/{voice}/pron_{key}.mp3",
+                "rows": [
+                  {
+                    "label": "thanh ngang (-)",
+                    "tone": "lav",
+                    "words": [
+                      "ly",
+                      "to",
+                      "đi",
+                      "đi"
+                    ]
+                  },
+                  {
+                    "label": "thanh sắc (´)",
+                    "tone": "lav",
+                    "words": [
+                      "bố",
+                      "chú",
+                      "cố",
+                      "phí"
+                    ]
+                  },
+                  {
+                    "label": "thanh huyền (`)",
+                    "tone": "lav",
+                    "words": [
+                      "mà",
+                      "từ",
+                      "là",
+                      "về"
+                    ]
+                  },
+                  {
+                    "label": "thanh hỏi (ʾ)",
+                    "tone": "pink",
+                    "words": [
+                      "lẻ",
+                      "tủ",
+                      "phở",
+                      "nhỏ"
+                    ]
+                  },
+                  {
+                    "label": "thanh ngã (~)",
+                    "tone": "pink",
+                    "words": [
+                      "đã",
+                      "cũ",
+                      "sẽ",
+                      "lỡ"
+                    ]
+                  },
+                  {
+                    "label": "thanh nặng (.)",
+                    "tone": "lav",
+                    "words": [
+                      "mẹ",
+                      "tệ",
+                      "bộ",
+                      "tự"
+                    ]
+                  }
+                ],
+                "num": 4
+              },
+              {
+                "type": "fillNames",
+                "instructionVi": "Nghe và hoàn thành các câu bằng tên bạn nghe được.",
+                "instructionEn": "Listen and complete the sentences with the names you hear.",
+                "items": [
+                  {
+                    "before": "Chào bạn, mình là ",
+                    "after": ".",
+                    "answers": [
+                      "Chi"
+                    ],
+                    "audio": "audio/b1/{voice}/ex5_01.mp3"
+                  },
+                  {
+                    "before": "Chào chị, em tên là ",
+                    "after": ".",
+                    "answers": [
+                      "Vi",
+                      "Vy"
+                    ],
+                    "audio": "audio/b1/{voice}/ex5_02.mp3"
+                  },
+                  {
+                    "before": "Chào em, anh tên là ",
+                    "after": ".",
+                    "answers": [
+                      "Phú"
+                    ],
+                    "audio": "audio/b1/{voice}/ex5_03.mp3"
+                  },
+                  {
+                    "before": "Chào cô, con tên là ",
+                    "after": ".",
+                    "answers": [
+                      "Thư"
+                    ],
+                    "audio": "audio/b1/{voice}/ex5_04.mp3"
+                  },
+                  {
+                    "before": "Chào ông, con tên là ",
+                    "after": ".",
+                    "answers": [
+                      "Nga"
+                    ],
+                    "audio": "audio/b1/{voice}/ex5_05.mp3"
+                  }
+                ],
+                "num": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tu-vung",
+        "titleVi": "Từ vựng",
+        "titleEn": "Vocabulary",
+        "subtopics": [
+          {
+            "id": "nghe-nghiep",
+            "label": "Nghề nghiệp (Jobs)",
+            "exercises": [
+              {
+                "type": "photoVocab",
+                "instructionVi": "Nghe và lặp lại.",
+                "instructionEn": "Listen and repeat.",
+                "items": [
+                  {
+                    "img": "images/b1/bai6/ha.jpg",
+                    "caption": "Giáo viên",
+                    "audio": "audio/b1/{voice}/vocab_giao-vien.mp3"
+                  },
+                  {
+                    "img": "images/b1/bai6/phu.jpg",
+                    "caption": "Bác sĩ",
+                    "audio": "audio/b1/{voice}/vocab_bac-si.mp3"
+                  },
+                  {
+                    "img": "images/b1/bai6/tu.jpg",
+                    "caption": "Kỹ sư",
+                    "audio": "audio/b1/{voice}/vocab_ky-su.mp3"
+                  }
+                ],
+                "big": true,
+                "num": 6
+              },
+              {
+                "type": "photoSentenceFill",
+                "instructionVi": "Hoàn thành các câu.",
+                "instructionEn": "Complete the sentences.",
+                "items": [
+                  {
+                    "img": "images/b1/bai6/ha.jpg",
+                    "name": "Hà",
+                    "en": "Ms. Hà is a teacher.",
+                    "template": "→ Cô Hà là {0}.",
+                    "answers": [
+                      [
+                        "giáo viên"
+                      ]
+                    ]
+                  },
+                  {
+                    "img": "images/b1/bai6/phu.jpg",
+                    "name": "Phú",
+                    "en": "Mr. Phú is a doctor.",
+                    "template": "→ Anh Phú là {0}.",
+                    "answers": [
+                      [
+                        "bác sĩ"
+                      ]
+                    ]
+                  },
+                  {
+                    "img": "images/b1/bai6/tu.jpg",
+                    "name": "Tú",
+                    "en": "Tú is an engineer.",
+                    "template": "→ Tú là {0}.",
+                    "answers": [
+                      [
+                        "kỹ sư"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 6
+              },
+              {
+                "type": "photoVocab",
+                "instructionVi": "Nghe và lặp lại.",
+                "instructionEn": "Listen and repeat.",
+                "items": [
+                  {
+                    "img": "images/b1/bai6/chi.jpg",
+                    "caption": "Công an",
+                    "audio": "audio/b1/{voice}/vocab_cong-an.mp3"
+                  },
+                  {
+                    "img": "images/b1/bai6/an.jpg",
+                    "caption": "Nhân viên văn phòng",
+                    "audio": "audio/b1/{voice}/vocab_nhan-vien-van-phong.mp3"
+                  },
+                  {
+                    "img": "images/b1/bai6/my.jpg",
+                    "caption": "Ca sĩ",
+                    "audio": "audio/b1/{voice}/vocab_ca-si.mp3"
+                  }
+                ],
+                "big": true,
+                "num": 6
+              },
+              {
+                "type": "photoSentenceFill",
+                "instructionVi": "Hoàn thành các câu.",
+                "instructionEn": "Complete the sentences.",
+                "items": [
+                  {
+                    "img": "images/b1/bai6/chi.jpg",
+                    "name": "Chi",
+                    "en": "Ms. Chi is a police officer.",
+                    "template": "→ Chị Chi là {0}.",
+                    "answers": [
+                      [
+                        "công an"
+                      ]
+                    ]
+                  },
+                  {
+                    "img": "images/b1/bai6/an.jpg",
+                    "name": "An",
+                    "en": "Mr. An is an office staff.",
+                    "template": "→ Anh An là {0}.",
+                    "answers": [
+                      [
+                        "nhân viên văn phòng"
+                      ]
+                    ]
+                  },
+                  {
+                    "img": "images/b1/bai6/my.jpg",
+                    "name": "My",
+                    "en": "My is a singer.",
+                    "template": "→ My là {0}.",
+                    "answers": [
+                      [
+                        "ca sĩ"
+                      ]
+                    ]
+                  }
+                ],
+                "num": 6
+              },
+              {
+                "type": "photoOrder",
+                "num": 7,
+                "instructionVi": "Nghe và đánh số các hình theo thứ tự bạn nghe được.",
+                "instructionEn": "Listen and number the pictures in the order you hear.",
+                "audio": "audio/b1/{voice}/vocab_ex7.mp3",
+                "items": [
+                  {
+                    "img": "images/b1/bai7/cong-an.jpg",
+                    "caption": "Chi, công an",
+                    "answer": null
+                  },
+                  {
+                    "img": "images/b1/bai7/ky-su.jpg",
+                    "caption": "Tú, kỹ sư",
+                    "example": 1
+                  },
+                  {
+                    "img": "images/b1/bai7/ca-si.jpg",
+                    "caption": "My, ca sĩ",
+                    "answer": null
+                  },
+                  {
+                    "img": "images/b1/bai7/bac-si.jpg",
+                    "caption": "Phú, bác sĩ",
+                    "answer": null
+                  },
+                  {
+                    "img": "images/b1/bai7/giao-vien.jpg",
+                    "caption": "Hà, giáo viên.",
+                    "answer": null
+                  },
+                  {
+                    "img": "images/b1/bai7/nhan-vien-van-phong.jpg",
+                    "caption": "An, nhân viên văn phòng",
+                    "answer": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ngu-phap",
+        "titleVi": "Ngữ pháp",
+        "titleEn": "Grammar",
+        "subtopics": [
+          {
+            "id": "danh-xung",
+            "label": "Danh xưng (Pronouns)",
+            "exercises": [
+              {
+                "type": "pronounPairs",
+                "noNum": true,
+                "instructionVi": "",
+                "intro": {
+                  "vi": "Danh xưng tiếng Việt đi theo cặp. Từ xưng hô thay đổi tùy theo bạn đang nói chuyện với ai.",
+                  "en": "Vietnamese address terms come in pairs. Pronouns change depending on the gender and age of whom you're speaking with."
+                },
+                "columns": [
+                  {
+                    "vi": "your pronoun",
+                    "en": "your pronoun"
+                  },
+                  {
+                    "vi": "2P pronoun",
+                    "en": "2P pronoun"
+                  },
+                  {
+                    "vi": "ví dụ",
+                    "en": "example"
+                  }
+                ],
+                "rows": [
+                  {
+                    "self": [
+                      {
+                        "text": "mình",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "bạn (friend)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "examples": [
+                      "Bạn tên là gì?",
+                      "Mình tên là Minh."
+                    ]
+                  },
+                  {
+                    "self": [
+                      {
+                        "text": "em (younger sibling)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "anh (older brother)",
+                        "tone": "blue"
+                      },
+                      {
+                        "text": "chị (older sister)",
+                        "tone": "pink"
+                      }
+                    ],
+                    "examples": [
+                      "Chào anh. Em là Nhi.",
+                      "Em tên là Hà. Còn chị?"
+                    ]
+                  },
+                  {
+                    "self": [
+                      {
+                        "text": "anh (older brother)",
+                        "tone": "blue"
+                      },
+                      {
+                        "text": "chị (older sister)",
+                        "tone": "pink"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "em (younger sibling)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "examples": [
+                      "Anh khoẻ, cám ơn em.",
+                      "Chào em, anh là Nam."
+                    ]
+                  },
+                  {
+                    "self": [
+                      {
+                        "text": "con (niece/nephew)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "chú (uncle)",
+                        "tone": "blue"
+                      },
+                      {
+                        "text": "cô (aunt)",
+                        "tone": "pink"
+                      }
+                    ],
+                    "examples": [
+                      "Chào cô. Con tên là Vy.",
+                      "Con khoẻ. Còn chú?"
+                    ]
+                  },
+                  {
+                    "self": [
+                      {
+                        "text": "chú (uncle)",
+                        "tone": "blue"
+                      },
+                      {
+                        "text": "cô (aunt)",
+                        "tone": "pink"
+                      }
+                    ],
+                    "other": [
+                      {
+                        "text": "con (niece/nephew)",
+                        "tone": "yellow"
+                      }
+                    ],
+                    "examples": [
+                      "Cảm ơn con. Cô khoẻ.",
+                      "Chào con. Chú tên là Tân."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "dialogueFill",
+                "instructionVi": "Hoàn thành các câu bằng đại từ thích hợp.",
+                "instructionEn": "Complete the sentences with the appropriate pronoun.",
+                "lines": [
+                  {
+                    "speaker": "1  A:",
+                    "template": "Chào anh.",
+                    "answers": []
+                  },
+                  {
+                    "speaker": "   B:",
+                    "template": "Chào {0}.",
+                    "answers": [
+                      [
+                        "em"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "2  A:",
+                    "template": "{0} tên là gì?",
+                    "answers": [
+                      [
+                        "Bạn"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "   B:",
+                    "template": "Mình tên là Bình.",
+                    "answers": []
+                  },
+                  {
+                    "speaker": "3  A:",
+                    "template": "{0} tên là gì?",
+                    "answers": [
+                      [
+                        "Bạn"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "   B:",
+                    "template": "Mình tên là Bình.",
+                    "answers": []
+                  },
+                  {
+                    "speaker": "4  A:",
+                    "template": "{0} có khoẻ không?",
+                    "answers": [
+                      [
+                        "Cô"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "   B:",
+                    "template": "Cô khoẻ, cám ơn {0}.",
+                    "answers": [
+                      [
+                        "con"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "5  A:",
+                    "template": "{0} tên là Linh. Còn chị?",
+                    "answers": [
+                      [
+                        "Em"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "   B:",
+                    "template": "{0} tên là Phương.",
+                    "answers": [
+                      [
+                        "Chị"
+                      ]
+                    ]
+                  }
+                ],
+                "framed": true,
+                "num": 10
+              },
+              {
+                "type": "wordBankFill",
+                "instructionVi": "Giới thiệu tên những người sau sử dụng danh xưng thích hợp.",
+                "instructionEn": "Introduce the people below using the appropriate pronouns.",
+                "words": [
+                  "anh",
+                  "chị",
+                  "cô",
+                  "chú"
+                ],
+                "items": [
+                  {
+                    "img": "images/b1/bai11/ha.jpg",
+                    "name": "Hà",
+                    "template": "{0}",
+                    "answers": "chị"
+                  },
+                  {
+                    "img": "images/b1/bai11/binh.jpg",
+                    "name": "Bình",
+                    "template": "{0}",
+                    "answers": "chú"
+                  },
+                  {
+                    "img": "images/b1/bai11/minh.jpg",
+                    "name": "Minh",
+                    "template": "{0}",
+                    "answers": "anh"
+                  },
+                  {
+                    "img": "images/b1/bai11/lien.jpg",
+                    "name": "Liên",
+                    "template": "{0}",
+                    "answers": "cô"
+                  }
+                ],
+                "num": 11
+              }
+            ]
+          },
+          {
+            "id": "chao-hoi",
+            "label": "Chào hỏi (Greetings)",
+            "exercises": [
+              {
+                "type": "grammarNote",
+                "noNum": true,
+                "instructionVi": "",
+                "blocks": [
+                  {
+                    "type": "heading",
+                    "vi": "Chào hỏi cơ bản",
+                    "en": "Basic Vietnamese Greetings",
+                    "tone": "purple"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "Chào + [{{2P Pronoun::blue}}] – Hello / Goodbye\nCám ơn + [{{2P Pronoun::blue}}] – Thank you\nXin lỗi + [{{2P Pronoun::blue}}] – Sorry",
+                    "en": "Chào + [{{2P Pronoun::blue}}] – Hello / Goodbye\nCám ơn + [{{2P Pronoun::blue}}] – Thank you\nXin lỗi + [{{2P Pronoun::blue}}] – Sorry"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "[{{2P Pronoun::blue}}] refers to the person you are talking to.",
+                    "italic": true
+                  },
+                  {
+                    "type": "note",
+                    "title": "Culture Note:",
+                    "text": "These greetings are usually followed by the other person's pronoun to sound more natural and polite."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "To ask \"How are you?\", use:"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "[{{2P Pronoun::blue}}] + khỏe không?",
+                    "en": "[{{2P Pronoun::blue}}] + khỏe không?"
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "The pronoun refers to the person you are talking to."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "To say \"I'm fine / I'm good\", use:"
+                  },
+                  {
+                    "type": "structure",
+                    "vi": "[{{Your Pronoun::pink}}] + khỏe.",
+                    "en": "[{{Your Pronoun::pink}}] + khỏe."
+                  },
+                  {
+                    "type": "note",
+                    "title": "Cultural Note:",
+                    "bullets": [
+                      "{{Khỏe::lav}} means healthy or well.",
+                      "{{Không::green}} is used at the end a question to form a yes/no question.",
+                      "You can add {{cảm ơn::lav}} (thank you) to make your answer more polite: Mình {{khỏe::lav}}, {{cảm ơn::lav}}!"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "writeAnswer",
+                "num": 16,
+                "instructionVi": "Viết câu phù hợp cho từng tình huống.",
+                "instructionEn": "Write the appropriate sentence for each situation.",
+                "noteTitleVi": "Gợi ý",
+                "noteVi": "Chào / Cám ơn / Xin lỗi + danh xưng của người nghe. Khi trả lời “… khoẻ không?”, dùng chính danh xưng người kia gọi bạn để tự xưng.",
+                "noteTitleEn": "Hint",
+                "noteEn": "Chào / Cám ơn / Xin lỗi + the pronoun of the person you are talking to. When answering “… khoẻ không?”, refer to yourself with the same word the other person used to address you.",
+                "items": [
+                  {
+                    "question": "How to say hello to someone who is like your younger sibling?",
+                    "answers": [
+                      "chào em",
+                      "xin chào em"
+                    ],
+                    "model": "Chào em."
+                  },
+                  {
+                    "question": "How to say hello to someone who's like your older brother?",
+                    "answers": [
+                      "chào anh",
+                      "xin chào anh"
+                    ],
+                    "model": "Chào anh."
+                  },
+                  {
+                    "question": "How to say thank you to someone who is like your older sister?",
+                    "answers": [
+                      "cám ơn chị",
+                      "cảm ơn chị"
+                    ],
+                    "model": "Cám ơn chị."
+                  },
+                  {
+                    "question": "How to say thank you to someone who's like your aunt?",
+                    "answers": [
+                      "cám ơn cô",
+                      "cảm ơn cô"
+                    ],
+                    "model": "Cám ơn cô."
+                  },
+                  {
+                    "question": "How to say sorry to someone who's like your uncle?",
+                    "answers": [
+                      "xin lỗi chú"
+                    ],
+                    "model": "Xin lỗi chú."
+                  },
+                  {
+                    "question": "How to say goodbye to someone who is like your niece or nephew?",
+                    "answers": [
+                      "chào con"
+                    ],
+                    "model": "Chào con."
+                  },
+                  {
+                    "question": "How to say goodbye to someone who's like your friend?",
+                    "answers": [
+                      "chào bạn"
+                    ],
+                    "model": "Chào bạn."
+                  },
+                  {
+                    "question": "How to ask how someone is and that person is like your younger sibling?",
+                    "answers": [
+                      "em khoẻ không",
+                      "em khỏe không"
+                    ],
+                    "model": "Em khoẻ không?"
+                  },
+                  {
+                    "question": "How to ask how someone is and that person is like your older sister?",
+                    "answers": [
+                      "chị khoẻ không",
+                      "chị khỏe không"
+                    ],
+                    "model": "Chị khoẻ không?"
+                  },
+                  {
+                    "question": "When someone asks \"Em khoẻ không?\", how would you answer?",
+                    "answers": [
+                      "em khoẻ",
+                      "em khỏe",
+                      "em khoẻ cám ơn",
+                      "em khoẻ cảm ơn",
+                      "em khỏe cám ơn",
+                      "em khỏe cảm ơn"
+                    ],
+                    "model": "Em khoẻ."
+                  },
+                  {
+                    "question": "When someone asks \"Con khoẻ không?\", how would you answer?",
+                    "answers": [
+                      "con khoẻ",
+                      "con khỏe",
+                      "con khoẻ cám ơn",
+                      "con khoẻ cảm ơn",
+                      "con khỏe cám ơn",
+                      "con khỏe cảm ơn"
+                    ],
+                    "model": "Con khoẻ."
+                  },
+                  {
+                    "question": "When someone asks \"Bạn khoẻ không?\", how would you answer?",
+                    "pronouns": [
+                      "mình",
+                      "tôi",
+                      "tớ"
+                    ],
+                    "answers": [
+                      "{p} khoẻ",
+                      "{p} khỏe",
+                      "{p} khoẻ cám ơn",
+                      "{p} khoẻ cảm ơn",
+                      "{p} khỏe cám ơn",
+                      "{p} khỏe cảm ơn"
+                    ],
+                    "model": "{p} khoẻ."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nghe",
+        "titleVi": "Nghe",
+        "titleEn": "Listening",
+        "subtopics": [
+          {
+            "id": "chao-hoi",
+            "label": "Chào hỏi (Greetings)",
+            "exercises": [
+              {
+                "type": "dialogueFill",
+                "num": 8,
+                "instructionVi": "Nghe và hoàn thành câu.",
+                "instructionEn": "Listen and complete the sentence.",
+                "audio": "audio/b1/{voice}/listen_ex8.mp3",
+                "lines": [
+                  {
+                    "speaker": "Ann:",
+                    "template": "{0} bạn.",
+                    "answers": [
+                      [
+                        "Chào"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Tú:",
+                    "template": "Chào {0}. Xin lỗi, bạn {1} là gì?",
+                    "answers": [
+                      [
+                        "bạn"
+                      ],
+                      [
+                        "tên"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Ann:",
+                    "template": "{0} tên là Ann.",
+                    "answers": [
+                      [
+                        "Mình"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Tú:",
+                    "template": "Chào Ann. Bạn {0} không?",
+                    "answers": [
+                      [
+                        "khoẻ",
+                        "khỏe"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Ann:",
+                    "template": "Mình {0}. Bạn {1} là gì?",
+                    "answers": [
+                      [
+                        "khoẻ",
+                        "khỏe"
+                      ],
+                      [
+                        "tên"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Tú:",
+                    "template": "{0} tên {1} Tú.",
+                    "answers": [
+                      [
+                        "Mình"
+                      ],
+                      [
+                        "là"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Ann:",
+                    "template": "Tứ?",
+                    "answers": []
+                  },
+                  {
+                    "speaker": "Tú:",
+                    "template": "Không, Tú.",
+                    "answers": []
+                  },
+                  {
+                    "speaker": "Ann:",
+                    "template": "À, {0} {1} bạn.",
+                    "answers": [
+                      [
+                        "xin"
+                      ],
+                      [
+                        "lỗi"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Tú:",
+                    "template": "Không sao.",
+                    "answers": []
+                  }
+                ]
+              },
+              {
+                "type": "audioChoice",
+                "num": 9,
+                "instructionVi": "Nghe và chọn câu trả lời đúng.",
+                "instructionEn": "Listen and choose the correct answer.",
+                "audio": "audio/b1/{voice}/listen_ex9.mp3",
+                "items": [
+                  {
+                    "audio": "audio/b1/{voice}/listen_ex9_01.mp3",
+                    "options": [
+                      "Anh làm giáo viên.",
+                      "Anh làm nhân viên."
+                    ],
+                    "answer": "a"
+                  },
+                  {
+                    "audio": "audio/b1/{voice}/listen_ex9_02.mp3",
+                    "options": [
+                      "Chị Lâm làm bác sĩ.",
+                      "Chị Lan làm kỹ sư."
+                    ],
+                    "answer": "a"
+                  },
+                  {
+                    "audio": "audio/b1/{voice}/listen_ex9_03.mp3",
+                    "options": [
+                      "Em làm công an.",
+                      "Em làm nhân viên."
+                    ],
+                    "answer": "b"
+                  },
+                  {
+                    "audio": "audio/b1/{voice}/listen_ex9_04.mp3",
+                    "options": [
+                      "Chú Nam làm bác sĩ.",
+                      "Chú Nam làm ca sĩ."
+                    ],
+                    "answer": "b"
+                  },
+                  {
+                    "audio": "audio/b1/{voice}/listen_ex9_05.mp3",
+                    "options": [
+                      "Mẹ của mình làm giáo viên.",
+                      "Mẹ của mình làm kỹ sư."
+                    ],
+                    "answer": "b"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "viet",
+        "titleVi": "Viết",
+        "titleEn": "Writing",
+        "subtopics": [
+          {
+            "id": "danh-xung",
+            "label": "Danh xưng (Pronouns)",
+            "exercises": [
+              {
+                "type": "chooseWord",
+                "num": 13,
+                "instructionVi": "Chọn từ đúng.",
+                "instructionEn": "Choose the correct words.",
+                "items": [
+                  {
+                    "template": "Chào {0}.",
+                    "blanks": [
+                      {
+                        "options": [
+                          "chi",
+                          "chị"
+                        ],
+                        "answer": "chị"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Chào anh, anh {0} là gì?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "ten",
+                          "tên"
+                        ],
+                        "answer": "tên"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Bạn có {0} không?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "khoé",
+                          "khoẻ"
+                        ],
+                        "answer": "khoẻ"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Xin {0}, cô là Mai đúng không?",
+                    "blanks": [
+                      {
+                        "options": [
+                          "lỗi",
+                          "lổi"
+                        ],
+                        "answer": "lỗi"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Đây là {0} Bình.",
+                    "blanks": [
+                      {
+                        "options": [
+                          "chủ",
+                          "chú"
+                        ],
+                        "answer": "chú"
+                      }
+                    ]
+                  },
+                  {
+                    "template": "Bà {0}, {1} ơn con.",
+                    "blanks": [
+                      {
+                        "options": [
+                          "khoé",
+                          "khoẻ"
+                        ],
+                        "answer": "khoẻ"
+                      },
+                      {
+                        "options": [
+                          "cạm",
+                          "cám"
+                        ],
+                        "answer": "cám"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "dialogueFill",
+                "num": 14,
+                "instructionVi": "Hoàn thành đoạn hội thoại sau.",
+                "instructionEn": "Complete the following dialogue.",
+                "lines": [
+                  {
+                    "speaker": "Nam:",
+                    "template": "Chào bạn.",
+                    "answers": []
+                  },
+                  {
+                    "speaker": "Hoa:",
+                    "template": "Chào bạn. Xin lỗi, bạn tên là {0}?",
+                    "answers": [
+                      [
+                        "gì"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Nam:",
+                    "template": "{0} tên là Nam. Còn {1} tên là {2}?",
+                    "answers": [
+                      [
+                        "Mình"
+                      ],
+                      [
+                        "bạn"
+                      ],
+                      [
+                        "gì"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Hoa:",
+                    "template": "{0} tên là Hoa.",
+                    "answers": [
+                      [
+                        "Mình"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Nam:",
+                    "template": "{0} có khoẻ không?",
+                    "answers": [
+                      [
+                        "Bạn"
+                      ]
+                    ]
+                  },
+                  {
+                    "speaker": "Hoa:",
+                    "template": "{0}, {1}.",
+                    "answers": [
+                      [
+                        "Khoẻ",
+                        "Khỏe"
+                      ],
+                      [
+                        "cám ơn",
+                        "cảm ơn"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "noi",
+        "titleVi": "Nói",
+        "titleEn": "Speaking",
+        "subtopics": [
+          {
+            "id": "chao-hoi",
+            "label": "Chào hỏi (Greetings)",
+            "exercises": [
+              {
+                "type": "openIntro",
+                "num": 15,
+                "instructionVi": "Giới thiệu tên những người sau sử dụng danh xưng và nghề nghiệp thích hợp.",
+                "instructionEn": "Introduce the people below using the appropriate pronouns and jobs.",
+                "items": [
+                  {
+                    "img": "images/b1/bai12/giang.jpg",
+                    "name": "Giang",
+                    "example": "Đây là chị Giang. Chị Giang làm bác sĩ."
+                  },
+                  {
+                    "img": "images/b1/bai12/mai.jpg",
+                    "name": "Mai"
+                  },
+                  {
+                    "img": "images/b1/bai12/chi.jpg",
+                    "name": "Chi"
+                  },
+                  {
+                    "img": "images/b1/bai12/sang.jpg",
+                    "name": "Sang"
+                  },
+                  {
+                    "img": "images/b1/bai12/hai.jpg",
+                    "name": "Hải"
+                  },
+                  {
+                    "img": "images/b1/bai12/thu.jpg",
+                    "name": "Thu"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }
