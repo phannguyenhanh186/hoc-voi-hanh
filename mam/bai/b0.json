@@ -1,0 +1,830 @@
+{
+  "id": "b0",
+  "num": 0,
+  "title": "Phát âm",
+  "flat": true,
+  "_guide": {
+    "doc": "Bai 0 - Phat am. Tai su dung bai tap Bang chu cai + Thanh dieu cua b1 (audio van tro toi audio/b1/...). App bo qua key bat dau bang _.",
+    "todo_audio": "Tong hop dung lai audio/b1/{voice}/pron_<key>.mp3 (bang chu cai), khong can thu them."
+  },
+  "sections": [
+    {
+      "id": "chu-cai",
+      "titleVi": "Chữ cái",
+      "titleEn": "Alphabet",
+      "subtopics": [
+        {
+          "id": "chu-cai",
+          "label": "Chữ cái",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "letters",
+              "instructionVi": "Nghe và lặp lại bảng chữ cái sau.",
+              "instructionEn": "Listen and repeat the following alphabet.",
+              "audio": "audio/b1/{voice}/pron_{key}.mp3",
+              "rows": [
+                [
+                  "a",
+                  "ă",
+                  "â",
+                  "b",
+                  "c",
+                  "d",
+                  "đ",
+                  "e",
+                  "ê"
+                ],
+                [
+                  "g",
+                  "h",
+                  "i",
+                  "k",
+                  "l",
+                  "m",
+                  "n",
+                  "o",
+                  "ô"
+                ],
+                [
+                  "ơ",
+                  "p",
+                  "q",
+                  "r",
+                  "s",
+                  "t",
+                  "u",
+                  "ư",
+                  "v"
+                ],
+                [
+                  "x",
+                  "y"
+                ]
+              ]
+            },
+            {
+              "type": "sounds",
+              "instructionVi": "Nghe và lặp lại các vần sau.",
+              "instructionEn": "Listen and repeat the following sounds.",
+              "columns": [
+                [
+                  {
+                    "tone": "yellow",
+                    "rows": [
+                      [
+                        "a",
+                        "ba",
+                        "ra"
+                      ],
+                      [
+                        "ă"
+                      ],
+                      [
+                        "â"
+                      ]
+                    ]
+                  },
+                  {
+                    "tone": "pink",
+                    "rows": [
+                      [
+                        "e",
+                        "be",
+                        "xe"
+                      ],
+                      [
+                        "ê",
+                        "tê",
+                        "mê"
+                      ],
+                      [
+                        "i",
+                        "đi",
+                        "bi"
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "tone": "blue",
+                    "rows": [
+                      [
+                        "o",
+                        "to",
+                        "lo"
+                      ],
+                      [
+                        "ô",
+                        "cô",
+                        "tô"
+                      ],
+                      [
+                        "ơ",
+                        "bơ",
+                        "mơ"
+                      ]
+                    ]
+                  },
+                  {
+                    "tone": "violet",
+                    "rows": [
+                      [
+                        "u",
+                        "xu",
+                        "vu"
+                      ],
+                      [
+                        "ư",
+                        "tư",
+                        "dư"
+                      ],
+                      [
+                        "y",
+                        "ly"
+                      ]
+                    ]
+                  }
+                ]
+              ],
+              "audio": "audio/b1/{voice}/pron_{key}.mp3"
+            },
+            {
+              "type": "listenPick",
+              "instructionVi": "Nghe và khoanh tròn âm đúng.",
+              "instructionEn": "Listen and circle the correct sounds.",
+              "audio": "audio/b1/{voice}/pron_{key}.mp3",
+              "items": [
+                {
+                  "options": [
+                    "ca",
+                    "co",
+                    "cô",
+                    "cơ"
+                  ],
+                  "answer": "cô"
+                },
+                {
+                  "options": [
+                    "be",
+                    "bê",
+                    "bu",
+                    "bư"
+                  ],
+                  "answer": "bê"
+                },
+                {
+                  "options": [
+                    "đi",
+                    "đa",
+                    "đo",
+                    "đô"
+                  ],
+                  "answer": "đi"
+                },
+                {
+                  "options": [
+                    "tu",
+                    "tư",
+                    "tô",
+                    "tơ"
+                  ],
+                  "answer": "tư"
+                },
+                {
+                  "options": [
+                    "lu",
+                    "lư",
+                    "la",
+                    "li"
+                  ],
+                  "answer": "la"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thanh-dieu",
+      "titleVi": "Thanh điệu",
+      "titleEn": "Tones",
+      "subtopics": [
+        {
+          "id": "thanh-dieu",
+          "label": "Thanh điệu",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "1. Pitches and Formation",
+                  "tone": "purple"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Vietnamese is a tonal language with 6 tones and 5 tone marks."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "There are various ways to translate the name of these tones. The table below combines two approaches; one is the literal translation, and the other is based on the pitches when forming the tone:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Literal Translation and Pitch Contours of Vietnamese Tones"
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "Vietnamese tone",
+                    "Literal translation",
+                    "Pitch contour / formation"
+                  ],
+                  "rows": [
+                    [
+                      "Thanh ngang",
+                      "Level tone",
+                      "Mid-level tone"
+                    ],
+                    [
+                      "Thanh sắc",
+                      "Sharp tone",
+                      "High-rising tone"
+                    ],
+                    [
+                      "Thanh huyền",
+                      "Grave tone",
+                      "Low-falling tone"
+                    ],
+                    [
+                      "Thanh hỏi",
+                      "Question tone",
+                      "Low-rising tone"
+                    ],
+                    [
+                      "Thanh ngã",
+                      "Tilde tone / Broken tone",
+                      "Rising-broken tone"
+                    ],
+                    [
+                      "Thanh nặng",
+                      "Heavy tone",
+                      "Low-falling or low-dropping tone"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The diagram below shows the pitch level when forming the tones:"
+                },
+                {
+                  "type": "toneChart",
+                  "tones": [
+                    {
+                      "name": "Ngang",
+                      "letter": "a",
+                      "path": "M12 70 L88 70",
+                      "color": "#C6C9FF"
+                    },
+                    {
+                      "name": "Huyền",
+                      "letter": "à",
+                      "path": "M14 70 Q40 70 86 90",
+                      "color": "#FFC6EF"
+                    },
+                    {
+                      "name": "Hỏi",
+                      "letter": "ả",
+                      "path": "M12 88 C26 128 50 128 88 84",
+                      "color": "#E6FFC6"
+                    },
+                    {
+                      "name": "Ngã",
+                      "letter": "ã",
+                      "path": "M12 88 C26 128 50 128 88 84",
+                      "color": "#C6FFF9"
+                    },
+                    {
+                      "name": "Sắc",
+                      "letter": "á",
+                      "path": "M22 72 L78 10",
+                      "color": "#FFC6C7"
+                    },
+                    {
+                      "name": "Nặng",
+                      "letter": "ạ",
+                      "path": "M30 126 L70 136",
+                      "color": "#FFFDC6"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "2. How to write tone marks in a word",
+                  "tone": "purple"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "When writing tone marks in a word, make sure to put them on a vowel, not a consonant:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If there is only one vowel, the tone mark is put on that vowel."
+                },
+                {
+                  "type": "wordChips",
+                  "tone": "lav",
+                  "items": [
+                    "Đã",
+                    "Mình",
+                    "Bạn",
+                    "Có",
+                    "Cảm"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If there are two or three vowels, but no consonant at the end, the tone mark is put on the second to last vowel."
+                },
+                {
+                  "type": "wordChips",
+                  "tone": "lav",
+                  "items": [
+                    "Hòa",
+                    "Kiểu",
+                    "Phải",
+                    "Mỗi",
+                    "Loại"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If there are two or three vowels, and there is a consonant at the end, the tone mark is put on the last vowel."
+                },
+                {
+                  "type": "wordChips",
+                  "tone": "lav",
+                  "items": [
+                    "Tiếng",
+                    "Việt",
+                    "Nguyễn",
+                    "Quỳnh"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "3. Importance of Tones and Tone Marks",
+                  "tone": "purple"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The use of tones is extremely important, as a different tone may cause the word to have an entirely new meaning. For example:"
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "Word",
+                    "Meaning"
+                  ],
+                  "rows": [
+                    [
+                      "Ma",
+                      "Ghost"
+                    ],
+                    [
+                      "Mà",
+                      "But"
+                    ],
+                    [
+                      "Má",
+                      "Mother / Cheek"
+                    ],
+                    [
+                      "Mả",
+                      "Grave"
+                    ],
+                    [
+                      "Mã",
+                      "Horse (Chinese origin), Appearance"
+                    ],
+                    [
+                      "Mạ",
+                      "Young rice stalk, Coating"
+                    ]
+                  ],
+                  "sysFont": true
+                }
+              ]
+            },
+            {
+              "type": "tones",
+              "instructionVi": "Nghe và lặp lại các kết hợp có thanh điệu.",
+              "instructionEn": "Listen and repeat combinations with tones.",
+              "audio": "audio/b1/{voice}/pron_{key}.mp3",
+              "rows": [
+                {
+                  "label": "thanh ngang (-)",
+                  "tone": "lav",
+                  "words": [
+                    "ly",
+                    "to",
+                    "đi",
+                    "đi"
+                  ]
+                },
+                {
+                  "label": "thanh sắc (´)",
+                  "tone": "lav",
+                  "words": [
+                    "bố",
+                    "chú",
+                    "cố",
+                    "phí"
+                  ]
+                },
+                {
+                  "label": "thanh huyền (`)",
+                  "tone": "lav",
+                  "words": [
+                    "mà",
+                    "từ",
+                    "là",
+                    "về"
+                  ]
+                },
+                {
+                  "label": "thanh hỏi (ʾ)",
+                  "tone": "pink",
+                  "words": [
+                    "lẻ",
+                    "tủ",
+                    "phở",
+                    "nhỏ"
+                  ]
+                },
+                {
+                  "label": "thanh ngã (~)",
+                  "tone": "pink",
+                  "words": [
+                    "đã",
+                    "cũ",
+                    "sẽ",
+                    "lỡ"
+                  ]
+                },
+                {
+                  "label": "thanh nặng (.)",
+                  "tone": "lav",
+                  "words": [
+                    "mẹ",
+                    "tệ",
+                    "bộ",
+                    "tự"
+                  ]
+                }
+              ],
+              "num": 4
+            },
+            {
+              "type": "fillNames",
+              "instructionVi": "Nghe và hoàn thành các câu bằng tên bạn nghe được.",
+              "instructionEn": "Listen and complete the sentences with the names you hear.",
+              "items": [
+                {
+                  "before": "Chào bạn, mình là ",
+                  "after": ".",
+                  "answers": [
+                    "Chi"
+                  ],
+                  "audio": "audio/b1/{voice}/ex5_01.mp3"
+                },
+                {
+                  "before": "Chào chị, em tên là ",
+                  "after": ".",
+                  "answers": [
+                    "Vi",
+                    "Vy"
+                  ],
+                  "audio": "audio/b1/{voice}/ex5_02.mp3"
+                },
+                {
+                  "before": "Chào em, anh tên là ",
+                  "after": ".",
+                  "answers": [
+                    "Phú"
+                  ],
+                  "audio": "audio/b1/{voice}/ex5_03.mp3"
+                },
+                {
+                  "before": "Chào cô, con tên là ",
+                  "after": ".",
+                  "answers": [
+                    "Thư"
+                  ],
+                  "audio": "audio/b1/{voice}/ex5_04.mp3"
+                },
+                {
+                  "before": "Chào ông, con tên là ",
+                  "after": ".",
+                  "answers": [
+                    "Nga"
+                  ],
+                  "audio": "audio/b1/{voice}/ex5_05.mp3"
+                }
+              ],
+              "num": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tong-hop",
+      "titleVi": "Tổng hợp",
+      "titleEn": "Summary",
+      "subtopics": [
+        {
+          "id": "tong-hop",
+          "label": "Tổng hợp",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "summary",
+              "noNum": true,
+              "title": "Phát âm",
+              "titleEm": "tổng hợp",
+              "desc": "The Vietnamese alphabet and the 6 tones.",
+              "pdf": "pdf/bai-00.pdf",
+              "blocks": [
+                {
+                  "kind": "exercise",
+                  "label": "Chữ cái · Alphabet",
+                  "ex": {
+                    "type": "letters",
+                    "instructionVi": "Nghe và lặp lại bảng chữ cái sau.",
+                    "instructionEn": "Listen and repeat the following alphabet.",
+                    "audio": "audio/b1/{voice}/pron_{key}.mp3",
+                    "rows": [
+                      [
+                        "a",
+                        "ă",
+                        "â",
+                        "b",
+                        "c",
+                        "d",
+                        "đ",
+                        "e",
+                        "ê"
+                      ],
+                      [
+                        "g",
+                        "h",
+                        "i",
+                        "k",
+                        "l",
+                        "m",
+                        "n",
+                        "o",
+                        "ô"
+                      ],
+                      [
+                        "ơ",
+                        "p",
+                        "q",
+                        "r",
+                        "s",
+                        "t",
+                        "u",
+                        "ư",
+                        "v"
+                      ],
+                      [
+                        "x",
+                        "y"
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "kind": "exercise",
+                  "label": "Thanh điệu · Tones",
+                  "ex": {
+                    "type": "grammarNote",
+                    "noNum": true,
+                    "instructionVi": "",
+                    "blocks": [
+                      {
+                        "type": "heading",
+                        "text": "1. Pitches and Formation",
+                        "tone": "purple"
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "Vietnamese is a tonal language with 6 tones and 5 tone marks."
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "There are various ways to translate the name of these tones. The table below combines two approaches; one is the literal translation, and the other is based on the pitches when forming the tone:"
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "Literal Translation and Pitch Contours of Vietnamese Tones"
+                      },
+                      {
+                        "type": "table",
+                        "columns": [
+                          "Vietnamese tone",
+                          "Literal translation",
+                          "Pitch contour / formation"
+                        ],
+                        "rows": [
+                          [
+                            "Thanh ngang",
+                            "Level tone",
+                            "Mid-level tone"
+                          ],
+                          [
+                            "Thanh sắc",
+                            "Sharp tone",
+                            "High-rising tone"
+                          ],
+                          [
+                            "Thanh huyền",
+                            "Grave tone",
+                            "Low-falling tone"
+                          ],
+                          [
+                            "Thanh hỏi",
+                            "Question tone",
+                            "Low-rising tone"
+                          ],
+                          [
+                            "Thanh ngã",
+                            "Tilde tone / Broken tone",
+                            "Rising-broken tone"
+                          ],
+                          [
+                            "Thanh nặng",
+                            "Heavy tone",
+                            "Low-falling or low-dropping tone"
+                          ]
+                        ]
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "The diagram below shows the pitch level when forming the tones:"
+                      },
+                      {
+                        "type": "toneChart",
+                        "tones": [
+                          {
+                            "name": "Ngang",
+                            "letter": "a",
+                            "path": "M12 70 L88 70",
+                            "color": "#C6C9FF"
+                          },
+                          {
+                            "name": "Huyền",
+                            "letter": "à",
+                            "path": "M14 70 Q40 70 86 90",
+                            "color": "#FFC6EF"
+                          },
+                          {
+                            "name": "Hỏi",
+                            "letter": "ả",
+                            "path": "M12 88 C26 128 50 128 88 84",
+                            "color": "#E6FFC6"
+                          },
+                          {
+                            "name": "Ngã",
+                            "letter": "ã",
+                            "path": "M12 88 C26 128 50 128 88 84",
+                            "color": "#C6FFF9"
+                          },
+                          {
+                            "name": "Sắc",
+                            "letter": "á",
+                            "path": "M22 72 L78 10",
+                            "color": "#FFC6C7"
+                          },
+                          {
+                            "name": "Nặng",
+                            "letter": "ạ",
+                            "path": "M30 126 L70 136",
+                            "color": "#FFFDC6"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "heading",
+                        "text": "2. How to write tone marks in a word",
+                        "tone": "purple"
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "When writing tone marks in a word, make sure to put them on a vowel, not a consonant:"
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "If there is only one vowel, the tone mark is put on that vowel."
+                      },
+                      {
+                        "type": "wordChips",
+                        "tone": "lav",
+                        "items": [
+                          "Đã",
+                          "Mình",
+                          "Bạn",
+                          "Có",
+                          "Cảm"
+                        ]
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "If there are two or three vowels, but no consonant at the end, the tone mark is put on the second to last vowel."
+                      },
+                      {
+                        "type": "wordChips",
+                        "tone": "lav",
+                        "items": [
+                          "Hòa",
+                          "Kiểu",
+                          "Phải",
+                          "Mỗi",
+                          "Loại"
+                        ]
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "If there are two or three vowels, and there is a consonant at the end, the tone mark is put on the last vowel."
+                      },
+                      {
+                        "type": "wordChips",
+                        "tone": "lav",
+                        "items": [
+                          "Tiếng",
+                          "Việt",
+                          "Nguyễn",
+                          "Quỳnh"
+                        ]
+                      },
+                      {
+                        "type": "heading",
+                        "text": "3. Importance of Tones and Tone Marks",
+                        "tone": "purple"
+                      },
+                      {
+                        "type": "paragraph",
+                        "text": "The use of tones is extremely important, as a different tone may cause the word to have an entirely new meaning. For example:"
+                      },
+                      {
+                        "type": "table",
+                        "columns": [
+                          "Word",
+                          "Meaning"
+                        ],
+                        "rows": [
+                          [
+                            "Ma",
+                            "Ghost"
+                          ],
+                          [
+                            "Mà",
+                            "But"
+                          ],
+                          [
+                            "Má",
+                            "Mother / Cheek"
+                          ],
+                          [
+                            "Mả",
+                            "Grave"
+                          ],
+                          [
+                            "Mã",
+                            "Horse (Chinese origin), Appearance"
+                          ],
+                          [
+                            "Mạ",
+                            "Young rice stalk, Coating"
+                          ]
+                        ],
+                        "sysFont": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
