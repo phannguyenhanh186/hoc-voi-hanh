@@ -1695,6 +1695,33 @@ button.cta-btn { font: inherit; font-family: var(--font-display); font-weight: 7
 .bai-pairs-sub { flex-direction: column; text-align: center; gap: 1px; }
 .bai-pairs-gloss { display: block; font-size: .72rem; font-style: italic; font-weight: 400; color: var(--muted); opacity: .85; white-space: nowrap; line-height: 1.2; }
 
+
+/* ===== Bảng danh xưng (pronounPairs) — thiết kế lại giống các dòng của trang Tổng hợp ===== */
+.bai-pairs { max-width: 760px; }
+.bai-pairs-table { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.bai-pairs-headrow, .bai-pairs-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr); }
+.bai-pairs-headrow { gap: 0; padding: 0 2px; }
+.bai-pairs-head { padding: 0 8px 2px; text-align: left; }
+.bai-pairs-head-vi { font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.bai-pairs-head-en { display: none; }
+.bai-pairs-row { border: 2px solid var(--stroke); border-radius: 14px; overflow: hidden; background: #fff; break-inside: avoid; }
+.bai-pairs-row > .bai-pairs-cell { gap: 0; border-right: 2px solid var(--stroke); min-width: 0; }
+.bai-pairs-row > .bai-pairs-cell:last-child { border-right: 0; }
+.bai-pairs-row .bai-pairs-sub { border: 0; border-radius: 0; padding: 12px 10px; background: var(--chip-bg, var(--l-yellow)); font-size: 1.1rem; }
+.bai-pairs-row .bai-pairs-sub + .bai-pairs-sub { border-left: 2px solid var(--stroke); }
+.bai-pairs-row .bai-pairs-sub.bai-tone-yellow { --chip-bg: var(--l-yellow); }
+.bai-pairs-row .bai-pairs-sub.bai-tone-blue { --chip-bg: var(--l-sky); }
+.bai-pairs-row .bai-pairs-sub.bai-tone-pink { --chip-bg: var(--l-pink); }
+.bai-pairs-row .bai-pairs-example, .bai-pairs-row .bai-pairs-example.bai-tone-lav { display: flex; flex-direction: column; justify-content: center; gap: 2px; background: #fff; border: 0; border-radius: 0; padding: 8px 16px; }
+.bai-pairs-row .bai-pairs-ex-line { flex: none; justify-content: flex-start; text-align: left; padding: 0; font-weight: 600; font-size: 1rem; line-height: 1.4; background: transparent; }
+@media (max-width: 560px) {
+  .bai-pairs-headrow { display: none; }
+  .bai-pairs-row { grid-template-columns: 1fr 1fr; }
+  .bai-pairs-row > .bai-pairs-example { grid-column: 1 / -1; border-right: 0; border-top: 2px solid var(--stroke); }
+}
+
+.bai-sum-sec .bai-pairs { max-width: none; }   /* trong trang Tổng hợp: bảng rộng bằng các dòng khác */
+
 /* Bài 8/9 (b3): sắp xếp từ + viết câu trả lời */
 .bai-order-list, .bai-write-list { display: flex; flex-direction: column; gap: 22px; }
 .bai-order-row { display: flex; gap: 14px; align-items: flex-start; }
