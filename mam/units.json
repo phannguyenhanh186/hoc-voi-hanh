@@ -9,6 +9,13 @@
   "selfStudy": [],
   "lessons": [
     {
+      "id": "b0",
+      "num": 0,
+      "title": "Phát âm",
+      "page": "bai.html",
+      "status": "ready"
+    },
+    {
       "id": "b1",
       "num": 1,
       "title": "Chào bạn, bạn có khoẻ không?",
