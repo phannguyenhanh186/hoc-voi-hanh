@@ -654,6 +654,11 @@
         const line = el('div', 'bai-pairs-row');   // mỗi hàng = 1 khung bo tròn có viền đen (giống các dòng trong trang Tổng hợp)
         line.appendChild(buildPairCell(row.self));
         line.appendChild(buildPairCell(row.other));
+        // Chia độ rộng theo số ô: cột chỉ có 1 ô (vd. "em") hẹp lại, cột có 2 ô (anh | chị) rộng ra -> không bị che khi thu nhỏ browser
+        const nS = Math.max(1, (row.self || []).length), nO = Math.max(1, (row.other || []).length);
+        const wS = (2 * nS / (nS + nO)).toFixed(3), wO = (2 * nO / (nS + nO)).toFixed(3);
+        line.style.setProperty('--pairs-cols', 'minmax(0, ' + wS + 'fr) minmax(0, ' + wO + 'fr) minmax(0, 1.5fr)');
+        line.style.setProperty('--pairs-cols-stack', 'minmax(0, ' + wS + 'fr) minmax(0, ' + wO + 'fr)');
         const exCell = el('div', 'bai-pairs-cell bai-pairs-example');
         (row.examples || []).forEach(function (t) {
           exCell.appendChild(el('div', 'bai-pairs-ex-line', t));
