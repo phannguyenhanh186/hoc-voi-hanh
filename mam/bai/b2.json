@@ -7,7 +7,7 @@
   "_guide": {
     "doc": "Bai 2 viet lai kieu slide (teach) giong bai 1: Di + Verb | Co...khong? | O (At) | Tong hop. App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
     "mau_to_hop": "Dai tu = vang (yellow); thoi gian hom nay/hom qua/ngay mai = xanh duong (blue); cum dong tu = xanh la (green); khong/co/Co/Khong = hong (pink); nhung, voi ban, dia diem (van phong, nha...), va = tim (lav); anh/chi + ten = vang.",
-    "todo_audio": "Tong hop can thu (audio/b2/{voice}/<slug>.mp3): sum_di_lam, sum_di_hoc, sum_di_choi, sum_di_an, sum_di_du_lich, sum_di_ca_phe, sum_hom_nay, sum_hom_qua, sum_ngay_mai, sum_nhung, sum_voi_ban, sum_di_cho, sum_o, sum_van_phong, sum_nha, sum_lam_viec, sum_nau_com_nau_an, sum_benh_vien, sum_sieu_thi, sum_va, sum_anh_ten, sum_chi_ten, sum_co_khong, sum_co, sum_khong, sum_minh_di_lam, sum_hom_nay_minh_khong_di_hoc, sum_hom_qua_minh_khong_di_choi, sum_hom_nay_minh_di_an_nhung_hom_qua_minh_khong_an_ngoai, sum_ngay_mai_minh_di_an_voi_ban, sum_hom_qua_minh_di_ca_phe_voi_ban, sum_ban_co_di_lam_khong, sum_hom_nay_ban_co_di_choi_voi_ban_khong, sum_co_hom_nay_minh_di_ca_phe_voi_ban, sum_khong_ngay_mai_minh_di_du_lich, sum_hom_qua_ban_co_di_cho_khong, sum_co_hom_qua_minh_di_cho, sum_minh_khong_lam_viec_o_van_phong_minh_lam_viec_o_nha, sum_hom_qua_anh_phong_khong_di_choi_voi_ban_anh_phong_o_nha, sum_ngay_mai_chi_nga_di_cho_va_nau_com_o_nha, sum_hom_qua_anh_nam_khong_o_van_phong_anh_nam_o_benh_vien, sum_chi_binh_lam_viec_o_sieu_thi"
+    "todo_audio": "Tong hop can thu (audio/b2/{voice}/<slug>.mp3): sum_di_lam, sum_di_hoc, sum_di_choi, sum_di_an, sum_di_du_lich, sum_di_ca_phe, sum_di_cho, sum_hom_nay, sum_hom_qua, sum_ngay_mai, sum_nhung, sum_voi_ban, sum_o, sum_van_phong, sum_nha, sum_lam_viec, sum_nau_an, sum_benh_vien, sum_sieu_thi, sum_va, sum_co, sum_khong, sum_minh_di_lam, sum_hom_nay_minh_khong_di_hoc, sum_hom_qua_minh_khong_di_choi, sum_hom_nay_minh_di_an_nhung_hom_qua_minh_khong_an_ngoai, sum_ngay_mai_minh_di_an_voi_ban, sum_hom_nay_ban_co_di_choi_voi_ban_khong, sum_co_hom_nay_minh_di_ca_phe_voi_ban, sum_khong_ngay_mai_minh_di_du_lich, sum_hom_qua_ban_co_di_cho_khong, sum_co_hom_qua_minh_di_cho, sum_minh_khong_lam_viec_o_van_phong_minh_lam_viec_o_nha, sum_hom_qua_anh_phong_khong_di_choi_voi_ban_anh_phong_o_nha, sum_ngay_mai_chi_nga_di_cho_va_nau_an_o_nha, sum_hom_qua_anh_nam_khong_o_van_phong_anh_nam_o_benh_vien"
   },
   "sections": [
     {
@@ -450,8 +450,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}.",
-              "vi": "{{Mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
+              "en": "{{Do::pink}} {{you::yellow}} {{work::green}} {{at::pink}} the {{office::lav}}?",
+              "vi": "{{Bạn::yellow}} {{có::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}} {{không::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{No::pink}}. {{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}.",
+              "vi": "{{Không::pink}}. {{Mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
             },
             {
               "type": "teach",
@@ -467,8 +473,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}. {{I::yellow}} {{work::green}} {{at::pink}} {{home::lav}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}. {{Mình::yellow}} {{làm việc::green}} {{ở::pink}} {{nhà::lav}}."
+              "en": "{{Today::blue}}, {{do::pink}} {{you::yellow}} {{work::green}} {{at::pink}} {{home::lav}}?",
+              "vi": "{{Hôm nay::blue}} {{bạn::yellow}} {{có::pink}} {{làm việc::green}} {{ở::pink}} {{nhà::lav}} {{không::pink}}?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{No::pink}}. {{Today::blue}}, {{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} {{home::lav}}. {{I::yellow}} {{work::green}} {{at::pink}} the {{office::lav}}.",
+              "vi": "{{Không::pink}}. {{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{nhà::lav}}. {{Mình::yellow}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
             },
             {
               "type": "teach",
@@ -523,32 +535,6 @@
               "noNum": true,
               "terms": [
                 {
-                  "vi": "Nấu cơm",
-                  "en": "Cook",
-                  "tone": "green"
-                }
-              ]
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "note": {
-                "title": "Nấu ăn",
-                "tone": "green",
-                "text": "“Nấu ăn” is also another way to say “to cook”."
-              }
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "en": "{{Tomorrow::blue}}, {{sister Nga::yellow}} {{won’t::pink}} {{eat out::green}}. {{Sister Nga::yellow}} will {{go to the market::green}} {{and::lav}} {{cook::green}} {{at::pink}} {{home::lav}}.",
-              "vi": "{{Ngày mai::blue}}, {{chị Nga::yellow}} {{không::pink}} {{đi ăn::green}}. {{Chị Nga::yellow}} {{đi chợ::green}} {{và::lav}} {{nấu cơm::green}} {{ở::pink}} {{nhà::lav}}."
-            },
-            {
-              "type": "teach",
-              "noNum": true,
-              "terms": [
-                {
                   "vi": "Bệnh viện",
                   "en": "Hospital",
                   "tone": "lav"
@@ -577,6 +563,23 @@
               "noNum": true,
               "en": "{{Sister Bình::yellow}} {{doesn’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}. {{Sister Bình::yellow}} {{works::green}} {{at::pink}} the {{supermarket::lav}}.",
               "vi": "{{Chị Bình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}. {{Chị Bình::yellow}} {{làm việc::green}} {{ở::pink}} {{siêu thị::lav}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "Nấu ăn",
+                  "en": "Cook",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Tomorrow::blue}}, {{sister Nga::yellow}} {{won’t::pink}} {{eat out::green}}. {{Sister Nga::yellow}} will {{go to the market::green}} {{and::lav}} {{cook::green}} {{at::pink}} {{home::lav}}.",
+              "vi": "{{Ngày mai::blue}}, {{chị Nga::yellow}} {{không::pink}} {{đi ăn::green}}. {{Chị Nga::yellow}} {{đi chợ::green}} {{và::lav}} {{nấu ăn::green}} {{ở::pink}} {{nhà::lav}}."
             }
           ]
         }
@@ -600,6 +603,7 @@
               "titleEm": "tổng hợp",
               "desc": "Say what you do with Đi + Verb, talk about today, yesterday and tomorrow, say “not” with không, ask and answer Yes/No questions with có…không?, and say where you are or work with ở.",
               "audio": "audio/b2/{voice}/sum_{slug}.mp3",
+              "pdf": "pdf/bai-02.pdf",
               "blocks": [
                 {
                   "kind": "table",
@@ -632,6 +636,10 @@
                       "en": "go for a coffee"
                     },
                     {
+                      "vi": "đi chợ",
+                      "en": "go to the market / buy groceries"
+                    },
+                    {
                       "vi": "hôm nay",
                       "en": "today"
                     },
@@ -652,10 +660,6 @@
                       "en": "with friends"
                     },
                     {
-                      "vi": "đi chợ",
-                      "en": "go to the market / buy groceries"
-                    },
-                    {
                       "vi": "ở",
                       "en": "at"
                     },
@@ -672,7 +676,7 @@
                       "en": "work"
                     },
                     {
-                      "vi": "nấu cơm / nấu ăn",
+                      "vi": "nấu ăn",
                       "en": "cook"
                     },
                     {
@@ -686,18 +690,6 @@
                     {
                       "vi": "và",
                       "en": "and"
-                    },
-                    {
-                      "vi": "anh + [tên]",
-                      "en": "brother + first name (older man)"
-                    },
-                    {
-                      "vi": "chị + [tên]",
-                      "en": "sister + first name (older woman)"
-                    },
-                    {
-                      "vi": "có … không?",
-                      "en": "question frame for Yes/No questions"
                     },
                     {
                       "vi": "có",
@@ -796,14 +788,6 @@
                       "en": "Tomorrow, I will eat out with friends."
                     },
                     {
-                      "vi": "Hôm qua mình đi cà phê với bạn.",
-                      "en": "Yesterday, I went out for a coffee with friends."
-                    },
-                    {
-                      "vi": "Bạn có đi làm không?",
-                      "en": "Do you work?"
-                    },
-                    {
                       "vi": "Hôm nay bạn có đi chơi với bạn không?",
                       "en": "Today, do you hang out with friends?"
                     },
@@ -832,16 +816,12 @@
                       "en": "Yesterday, brother Phong didn’t hang out with friends, he was at home."
                     },
                     {
-                      "vi": "Ngày mai, chị Nga đi chợ và nấu cơm ở nhà.",
+                      "vi": "Ngày mai, chị Nga đi chợ và nấu ăn ở nhà.",
                       "en": "Tomorrow, sister Nga will go to the market and cook at home."
                     },
                     {
                       "vi": "Hôm qua anh Nam không ở văn phòng. Anh Nam ở bệnh viện.",
                       "en": "Yesterday, brother Nam wasn’t at the office. He was at the hospital."
-                    },
-                    {
-                      "vi": "Chị Bình làm việc ở siêu thị.",
-                      "en": "Sister Bình works at the supermarket."
                     }
                   ]
                 },
@@ -851,6 +831,34 @@
                   "text": "The verb does not change with time. {{Hôm nay}}, {{hôm qua}} and {{ngày mai}} tell you when it happens: “đi làm” can mean go, went or will go to work."
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noi",
+      "titleVi": "Luyện tập",
+      "titleEn": "Practice",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "noi",
+          "label": "Luyện tập",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "writeParagraph",
+              "instructionVi": "",
+              "instructionEn": "Talk about what you did today and yesterday, and what you will do tomorrow. Do you work at the office today or at home?",
+              "questions": [],
+              "example": {
+                "label": "Mẫu",
+                "text": "Hôm qua mình làm việc ở văn phòng, nhưng hôm nay mình làm việc ở nhà. Hôm qua mình nấu cơm ở nhà. Ngày mai mình đi cà phê và đi chơi với bạn."
+              },
+              "rows": 6,
+              "num": 1,
+              "noNum": true
             }
           ]
         }
