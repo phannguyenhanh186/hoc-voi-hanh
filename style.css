@@ -1526,7 +1526,9 @@ button.cta-btn { font: inherit; font-family: var(--font-display); font-weight: 7
 @media (max-width: 640px) { .bai-tones { grid-template-columns: minmax(110px, 1.8fr) repeat(4, minmax(0, 1fr)); gap: 6px; } .bai-label { font-size: .9rem; } }
 
 .bai-fill { display: grid; gap: 14px; max-width: 640px; }
-.bai-fill-row { display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center; }
+.bai-fill-row { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: center; }
+.bai-fill-line { min-width: 0; overflow-wrap: anywhere; }
+.bai-blank { max-width: 100%; box-sizing: border-box; }
 .bai-fill-line { font-size: 1.15rem; line-height: 1.9; color: var(--ink); }
 .bai-blank {
   width: 9ch; margin: 0 4px; padding: 2px 6px; font: inherit; color: var(--ink); text-align: center;
@@ -2008,7 +2010,8 @@ a.lesson-row:hover { background: #FAFAF7; }
 .bai-sec-en { color: var(--muted); }
 .gram2-content-title { font-weight: 700; font-size: 1.1rem; margin: 16px 0 14px; padding-top: 14px; border-top: 2px solid rgba(27,27,40,.15); }
 @media (max-width: 720px) {
-  .gram2-body { grid-template-columns: 1fr; }
+  .gram2-body { grid-template-columns: minmax(0, 1fr); }   /* minmax(0,..): nội dung rộng không đẩy khung tràn khỏi màn hình */
+  .gram2-sidebar, .gram2-content { min-width: 0; }
   .bai-sec-big { font-size: 2.6rem; }
   .bai-sec-name { font-size: 1.3rem; }
 }
@@ -2074,7 +2077,7 @@ a.lesson-row:hover { background: #FAFAF7; }
 .bai-grammar-bullets { margin: 6px 0 12px; }
 
 /* ---------- Trang dạy từng bước (teach) ---------- */
-.bai-teach { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 10px 0 6px; height: 360px; box-sizing: border-box; justify-content: center; text-align: center; }
+.bai-teach { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 10px 0 6px; min-height: 360px; box-sizing: border-box; justify-content: center; text-align: center; }
 .bai-teach-diagram { display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; }
 .bai-teach-dhead { display: flex; align-items: baseline; gap: 12px; font-family: var(--font-display); }
 .bai-teach-dhead-vi { font-size: 2rem; font-weight: 700; }
