@@ -5,9 +5,9 @@
   "flow": true,
   "flat": true,
   "_guide": {
-    "doc": "Bai 3 viet lai kieu slide (teach) giong bai 1-2: Thich | Thich gi? | Nghe (moi trang 1 cau) | Tong hop. App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
+    "doc": "Bai 3 viet lai kieu slide (teach) giong bai 1-2: Thich | An & Uong | Thich gi? | Nghe (moi trang 1 cau) | Tong hop. App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
     "mau_to_hop": "Chu ngu = vang; thich = hong; khong = xanh duong; do an/uong/hanh dong = xanh la; nhung, va, voi, co...khong, gi = tim.",
-    "todo_audio": "Nghe giu nguyen file cu (audio/b3/{voice}/listen_ex7_01..04, listen_ex8_01..04). Tong hop can thu (audio/b3/{voice}/<slug>.mp3): sum_thich, sum_thit_bo, sum_pho_bo, sum_thit_ga, sum_com_ga, sum_an, sum_canh, sum_voi, sum_rau, sum_trai_cay, sum_uong, sum_ca_phe, sum_ca_phe_den, sum_ca_phe_sua, sum_tra, sum_bun, sum_gi, sum_minh_thich_pho, sum_minh_thich_di_choi_va_di_an_voi_ban, sum_anh_phong_thich_thit_bo, sum_chi_linh_khong_thich_thit_ga, sum_anh_nam_khong_thich_com_ga_nhung_anh_nam_thich_com_bo, sum_minh_thich_an_com_ga_voi_canh, sum_anh_minh_thich_an_com_voi_canh_va_rau, sum_minh_khong_thich_an_rau_nhung_minh_thich_an_trai_cay, sum_chi_hoa_khong_thich_uong_ca_phe_den, sum_ban_co_thich_uong_ca_phe_den_khong, sum_khong_nhung_minh_thich_uong_tra, sum_anh_nam_co_thich_pho_bo_khong, sum_co_anh_nam_thich_an_pho_bo_va_bun_bo, sum_ban_thich_gi, sum_anh_hoang_thich_an_gi, sum_ban_thich_uong_gi, sum_chi_giang_thich_an_va_uong_gi, sum_chi_giang_thich_an_trai_cay_va_uong_tra"
+    "todo_audio": "Nghe giu nguyen file cu (audio/b3/{voice}/listen_ex7_01..04, listen_ex8_01..04). Tong hop can thu (audio/b3/{voice}/<slug>.mp3): sum_thich, sum_an, sum_thit_bo, sum_pho_bo, sum_thit_ga, sum_com_ga, sum_bun, sum_canh, sum_rau, sum_trai_cay, sum_uong, sum_ca_phe, sum_ca_phe_den, sum_ca_phe_sua, sum_tra, sum_voi, sum_gi, sum_minh_thich_pho_bo, sum_minh_thich_di_choi_va_di_an_voi_ban, sum_chi_linh_khong_thich_thit_ga, sum_anh_minh_thich_an_com_voi_canh_va_rau, sum_minh_khong_thich_an_rau_nhung_minh_thich_an_trai_cay, sum_ban_co_thich_uong_ca_phe_den_khong, sum_khong_nhung_minh_thich_uong_tra, sum_anh_nam_co_thich_pho_bo_khong, sum_co_anh_nam_thich_an_pho_bo_va_bun_bo, sum_ban_thich_gi, sum_anh_hoang_thich_an_gi, sum_ban_thich_uong_gi, sum_chi_giang_thich_an_va_uong_gi, sum_chi_giang_thich_an_trai_cay_va_uong_tra"
   },
   "sections": [
     {
@@ -186,7 +186,22 @@
               "noNum": true,
               "en": "{{I::yellow}} {{don’t::blue}} {{like::pink}} {{beef::green}}, {{but::lav}} {{I::yellow}} {{like::pink}} {{chicken::green}}.",
               "vi": "{{Mình::yellow}} {{không::blue}} {{thích::pink}} {{thịt bò::green}}, {{nhưng::lav}} {{mình::yellow}} {{thích::pink}} {{thịt gà::green}}."
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "an-uong",
+      "titleVi": "Ăn & Uống",
+      "titleEn": "Eat & Drink",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "an-uong",
+          "label": "Ăn & Uống",
+          "hideLabel": true,
+          "exercises": [
             {
               "type": "teach",
               "noNum": true,
@@ -836,6 +851,10 @@
                       "en": "like"
                     },
                     {
+                      "vi": "ăn",
+                      "en": "eat"
+                    },
+                    {
                       "vi": "thịt bò",
                       "en": "beef"
                     },
@@ -852,16 +871,12 @@
                       "en": "chicken rice"
                     },
                     {
-                      "vi": "ăn",
-                      "en": "eat"
+                      "vi": "bún",
+                      "en": "rice noodles"
                     },
                     {
                       "vi": "canh",
                       "en": "soup"
-                    },
-                    {
-                      "vi": "với",
-                      "en": "with"
                     },
                     {
                       "vi": "rau",
@@ -892,8 +907,8 @@
                       "en": "tea"
                     },
                     {
-                      "vi": "bún",
-                      "en": "rice noodles"
+                      "vi": "với",
+                      "en": "with"
                     },
                     {
                       "vi": "gì",
@@ -908,7 +923,7 @@
                   "rows": [
                     {
                       "vi": "{{Thích::pink}} + [Noun]/[Verb]",
-                      "en": "Like.  “Thích” does not change according to the subject.  “Mình thích phở.”",
+                      "en": "Like.  “Thích” does not change according to the subject.  “Mình thích phở bò.”",
                       "play": false
                     },
                     {
@@ -943,28 +958,16 @@
                   "label": "Ví dụ · Examples",
                   "items": [
                     {
-                      "vi": "Mình thích phở.",
-                      "en": "I like phở."
+                      "vi": "Mình thích phở bò.",
+                      "en": "I like beef phở."
                     },
                     {
                       "vi": "Mình thích đi chơi và đi ăn với bạn.",
                       "en": "I like hanging out and eating out with friends."
                     },
                     {
-                      "vi": "Anh Phong thích thịt bò.",
-                      "en": "Brother Phong likes beef."
-                    },
-                    {
                       "vi": "Chị Linh không thích thịt gà.",
                       "en": "Sister Linh doesn’t like chicken."
-                    },
-                    {
-                      "vi": "Anh Nam không thích cơm gà, nhưng anh Nam thích cơm bò.",
-                      "en": "Brother Nam doesn’t like chicken rice, but brother Nam likes beef rice."
-                    },
-                    {
-                      "vi": "Mình thích ăn cơm gà với canh.",
-                      "en": "I like eating chicken rice with soup."
                     },
                     {
                       "vi": "Anh Minh thích ăn cơm với canh và rau.",
@@ -973,10 +976,6 @@
                     {
                       "vi": "Mình không thích ăn rau, nhưng mình thích ăn trái cây.",
                       "en": "I don’t like eating vegetables, but I like eating fruits."
-                    },
-                    {
-                      "vi": "Chị Hoa không thích uống cà phê đen.",
-                      "en": "Sister Hoa doesn’t like drinking black coffee."
                     },
                     {
                       "vi": "Bạn có thích uống cà phê đen không?",
