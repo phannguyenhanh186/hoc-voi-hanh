@@ -7,7 +7,7 @@
   "_guide": {
     "doc": "Bai 5 viet lai kieu slide (teach) giong bai 1-4: Dang | Dang lam gi? | Dau? | Tong hop (da bo bai nghe cu). App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
     "mau_to_hop": "Chu ngu = vang; bay gio = xanh duong; dang/is/are = hong; hanh dong = xanh la; noi chon, gi/dau, va = tim.",
-    "todo_audio": "Tong hop can thu (audio/b5/{voice}/<slug>.mp3): sum_dang, sum_bay_gio, sum_lam_gi, sum_an_trua, sum_dau, sum_quan_an, sum_quan_ca_phe, sum_khach_san, sum_di_toi, sum_san_bay, sum_ve_nha, sum_minh_dang_lam_viec_o_van_phong, sum_chi_nga_dang_lam_viec_o_benh_vien, sum_bay_gio_chi_vy_dang_di_cho_o_sieu_thi, sum_ban_dang_lam_gi, sum_anh_nam_dang_lam_gi, sum_bay_gio_chi_nhung_dang_nau_com_va_tap_the_duc, sum_bay_gio_minh_dang_uong_thuoc_va_an_trua, sum_bay_gio_ban_dang_o_dau, sum_bay_gio_ha_dang_o_quan_an, sum_bay_gio_van_dang_ngu_o_khach_san, sum_bay_gio_ban_dang_lam_gi_va_o_dau, sum_bay_gio_ban_dang_di_dau, sum_minh_dang_di_toi_khach_san, sum_bay_gio_anh_cong_dang_di_toi_san_bay, sum_bay_gio_huong_dang_ve_nha, sum_bay_gio_phuong_dang_tam_o_khach_san"
+    "todo_audio": "Tong hop can thu (audio/b5/{voice}/<slug>.mp3): sum_bay_gio, sum_dang, sum_lam_gi, sum_dau, sum_an_trua, sum_di_toi, sum_quan_an, sum_quan_ca_phe, sum_khach_san, sum_san_bay, sum_ve_nha, sum_minh_dang_lam_viec_o_van_phong, sum_bay_gio_chi_vy_dang_di_cho_o_sieu_thi, sum_ban_dang_lam_gi, sum_bay_gio_minh_dang_uong_thuoc_va_an_trua, sum_bay_gio_ban_dang_o_dau, sum_bay_gio_ha_dang_o_quan_an, sum_bay_gio_van_dang_ngu_o_khach_san, sum_bay_gio_ban_dang_lam_gi_va_o_dau, sum_bay_gio_ban_dang_di_dau, sum_bay_gio_huong_dang_ve_nha"
   },
   "sections": [
     {
@@ -462,24 +462,28 @@
                       "group": "Từ vựng · Vocabulary"
                     },
                     {
-                      "vi": "đang",
-                      "en": "is / am / are + verb-ing"
-                    },
-                    {
                       "vi": "bây giờ",
                       "en": "now"
+                    },
+                    {
+                      "vi": "đang",
+                      "en": "is / am / are + verb-ing"
                     },
                     {
                       "vi": "làm gì",
                       "en": "what (to do)"
                     },
                     {
+                      "vi": "đâu",
+                      "en": "where"
+                    },
+                    {
                       "vi": "ăn trưa",
                       "en": "eat lunch"
                     },
                     {
-                      "vi": "đâu",
-                      "en": "where"
+                      "vi": "đi tới",
+                      "en": "head to (somewhere)"
                     },
                     {
                       "vi": "quán ăn",
@@ -492,10 +496,6 @@
                     {
                       "vi": "khách sạn",
                       "en": "hotel"
-                    },
-                    {
-                      "vi": "đi tới",
-                      "en": "head to (somewhere)"
                     },
                     {
                       "vi": "sân bay",
@@ -548,24 +548,12 @@
                       "en": "I’m working at the office."
                     },
                     {
-                      "vi": "Chị Nga đang làm việc ở bệnh viện.",
-                      "en": "Sister Nga is working at the hospital."
-                    },
-                    {
                       "vi": "Bây giờ chị Vy đang đi chợ ở siêu thị.",
                       "en": "Now, sister Vy is buying groceries at the supermarket."
                     },
                     {
                       "vi": "Bạn đang làm gì?",
                       "en": "What are you doing?"
-                    },
-                    {
-                      "vi": "Anh Nam đang làm gì?",
-                      "en": "What is brother Nam doing?"
-                    },
-                    {
-                      "vi": "Bây giờ chị Nhung đang nấu cơm và tập thể dục.",
-                      "en": "Now, sister Nhung is cooking and exercising."
                     },
                     {
                       "vi": "Bây giờ mình đang uống thuốc và ăn trưa.",
@@ -592,20 +580,8 @@
                       "en": "Now where are you going?"
                     },
                     {
-                      "vi": "Mình đang đi tới khách sạn.",
-                      "en": "I’m going to the hotel."
-                    },
-                    {
-                      "vi": "Bây giờ anh Công đang đi tới sân bay.",
-                      "en": "Now brother Công is going to the airport."
-                    },
-                    {
                       "vi": "Bây giờ Hương đang về nhà.",
                       "en": "Now Hương is going back home."
-                    },
-                    {
-                      "vi": "Bây giờ Phương đang tắm ở khách sạn.",
-                      "en": "Now Phương is taking a shower at the hotel."
                     }
                   ]
                 }
