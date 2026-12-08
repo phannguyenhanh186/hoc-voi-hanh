@@ -1817,6 +1817,7 @@ h1, h2, h3, h4, h5, h6,
 .gram2-content, .gram2-content * { font-weight: 400 !important; }
 .gram2-content .bai-ex-head,
 .gram2-content .bai-ex-head * { font-weight: 400 !important; }
+.gram2-content .bai-hl-bold { font-weight: 700 !important; }   /* {{chữ::bold}} trong ghi chú: in đậm (thắng quy tắc Regular ở trên) */
 
 /* Yêu cầu bài và ghi chú: cùng font Gustavo */
 .bai-ex-head, .bai-ex-num, .bai-ex-vi, .bai-ex-en { font-family: var(--font-body); }
