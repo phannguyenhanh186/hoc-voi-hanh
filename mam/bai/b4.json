@@ -7,7 +7,7 @@
   "_guide": {
     "doc": "Bai 4 viet lai kieu slide (teach) giong bai 1-3: Roi | Chua | ...chua? | Nghe (moi trang 1 cau) | Tong hop. App bo qua key bat dau bang '_'. Noi dung cu nam trong _archive.",
     "mau_to_hop": "Chu ngu = vang; thoi gian = xanh duong; hanh dong = xanh la; roi/chua = hong; va, nhung, chua?, noi chon = tim. {{chu::bold}} = in dam.",
-    "todo_audio": "Nghe giu nguyen file cu (audio/b4/{voice}/listen_ex7_01..08, listen_ex8_01..06). Tong hop can thu (audio/b4/{voice}/<slug>.mp3): sum_roi, sum_an_sang, sum_ngu_trua, sum_chua, sum_an_toi, sum_tap_the_duc, sum_tam, sum_uong_thuoc, sum_di_ngu, sum_ngu_day, sum_minh_di_lam_roi, sum_minh_an_pho_bo_roi, sum_hom_qua_anh_minh_di_cho_roi, sum_hom_nay_minh_an_sang_va_ngu_trua_roi, sum_minh_chua_an_sang, sum_hom_nay_anh_phong_chua_ngu_trua, sum_hom_nay_minh_chua_an_toi_nhung_minh_nau_com_roi, sum_anh_binh_tap_the_duc_roi_nhung_anh_binh_chua_tam, sum_hom_qua_va_hom_nay_minh_chua_uong_thuoc_va_tap_the_duc, sum_ban_nau_com_chua, sum_chi_yen_uong_thuoc_chua, sum_anh_vinh_ngu_trua_chua, sum_giang_di_ngu_chua, sum_linh_ngu_day_va_di_lam_chua"
+    "todo_audio": "Nghe giu nguyen file cu (audio/b4/{voice}/listen_ex7_01..08, listen_ex8_01..06). Tong hop can thu (audio/b4/{voice}/<slug>.mp3): sum_roi, sum_an_sang, sum_ngu_trua, sum_chua, sum_an_toi, sum_tap_the_duc, sum_tam, sum_uong_thuoc, sum_ngu, sum_ngu_day, sum_minh_di_lam_roi, sum_minh_an_pho_bo_roi, sum_hom_qua_anh_minh_di_cho_roi, sum_hom_nay_minh_an_sang_va_ngu_trua_roi, sum_minh_chua_an_sang, sum_hom_nay_anh_phong_chua_ngu_trua, sum_hom_nay_minh_chua_an_toi_nhung_minh_nau_com_roi, sum_anh_binh_tap_the_duc_roi_nhung_anh_binh_chua_tam, sum_hom_qua_va_hom_nay_minh_chua_uong_thuoc_va_tap_the_duc, sum_ban_nau_com_chua, sum_chi_yen_uong_thuoc_chua, sum_anh_vinh_ngu_trua_chua, sum_giang_ngu_chua, sum_linh_ngu_day_va_di_lam_chua"
   },
   "sections": [
     {
@@ -358,8 +358,8 @@
               "noNum": true,
               "terms": [
                 {
-                  "vi": "Đi ngủ",
-                  "en": "Go to sleep",
+                  "vi": "Ngủ",
+                  "en": "Sleep",
                   "tone": "green"
                 }
               ]
@@ -367,8 +367,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Has::lav}} {{Giang::yellow}} {{gone to sleep::green}} {{yet::lav}}?",
-              "vi": "{{Giang::yellow}} {{đi ngủ::green}} {{chưa::lav}}?"
+              "en": "{{Has::lav}} {{Giang::yellow}} {{slept::green}} {{yet::lav}}?",
+              "vi": "{{Giang::yellow}} {{ngủ::green}} {{chưa::lav}}?"
             },
             {
               "type": "teach",
@@ -730,8 +730,8 @@
                       "en": "take medicines"
                     },
                     {
-                      "vi": "đi ngủ",
-                      "en": "go to sleep"
+                      "vi": "ngủ",
+                      "en": "sleep"
                     },
                     {
                       "vi": "ngủ dậy",
@@ -814,8 +814,8 @@
                       "en": "Has brother Vinh taken a nap yet?"
                     },
                     {
-                      "vi": "Giang đi ngủ chưa?",
-                      "en": "Has Giang gone to sleep yet?"
+                      "vi": "Giang ngủ chưa?",
+                      "en": "Has Giang slept yet?"
                     },
                     {
                       "vi": "Linh ngủ dậy và đi làm chưa?",
