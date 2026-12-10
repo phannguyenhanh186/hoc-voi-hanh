@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>hoc voi hanh — Learn Vietnamese beyond textbooks</title>
   <meta name="description" content="Build real-world Vietnamese with lessons, reading materials, native audio, and practical exercises." />
-  <link rel="stylesheet" href="style.css?v=20261210a" />
+  <link rel="stylesheet" href="style.css?v=20261210b" />
 </head>
 <body>
   <header class="lp-nav">
@@ -35,37 +35,10 @@
 
     <section class="lp-sec" id="levels"><div class="lp-wrap">
       <span class="lp-eyebrow">Levels</span>
-      <h2 class="lp-h2">Explore now</h2>
-      <div class="explore-grid">
-        <a class="explore-card is-link" href="lessons.html?level=mam">
-          <div class="explore-card-head head-yellow">
-            <h3>Mầm 🌱</h3>
-            <div class="subtitle">Foundations</div>
-          </div>
-          <p class="desc">You are beginning to understand basic Vietnamese sounds and words.</p>
-        </a>
-        <div class="explore-card is-soon">
-          <div class="explore-card-head head-blue">
-            <h3>Chồi 🌿</h3>
-            <div class="subtitle">Communication</div>
-          </div>
-          <p class="desc">You can communicate about familiar topics with growing confidence.</p>
-        </div>
-        <div class="explore-card is-soon">
-          <div class="explore-card-head head-green">
-            <h3>Cành 🌳</h3>
-            <div class="subtitle">Growth</div>
-          </div>
-          <p class="desc">You feel more comfortable using and reading Vietnamese as your skills grow.</p>
-        </div>
-        <div class="explore-card is-soon">
-          <div class="explore-card-head head-pink">
-            <h3>Lá 🍃</h3>
-            <div class="subtitle">Real-world Vietnamese</div>
-          </div>
-          <p class="desc">You understand Vietnamese beyond the textbook and participate in real conversations.</p>
-        </div>
-      </div>
+      <h2 class="lp-h2">Lộ trình học tiếng Việt</h2>
+      <div class="rm-blocks" id="rmBlocks"></div>
+      <div class="rm-line" id="rmLine"></div>
+      <div id="rmDetail"></div>
     </div></section>
 
     <section class="lp-sec" id="how" style="padding-top:0"><div class="lp-wrap">
@@ -86,5 +59,41 @@
 
   <footer class="footer"><div class="wrap-wide">hoc voi hanh · học đi đôi với hành</div></footer>
   <script src="pomodoro.js" defer></script>
+<script>
+(function(){
+var D={"levels": [{"id": "mam", "name": "Mầm", "emoji": "🌱", "range": "A0 – A1", "color": "#FAFF94", "subs": ["A0", "A1"]}, {"id": "choi", "name": "Chồi", "emoji": "🌿", "range": "A2 – B1-", "color": "#94CAFF", "subs": ["A2", "B1-"]}, {"id": "canh", "name": "Cành", "emoji": "🌳", "range": "B1 – B1+", "color": "#D1FF94", "subs": ["B1", "B1+"]}, {"id": "la", "name": "Lá", "emoji": "🍃", "range": "B2 – B2+", "color": "#FF9496", "subs": ["B2", "B2+"]}], "lessons": [{"t": "Làm quen với tiếng Việt", "d": "Bảng chữ cái tiếng Việt, hệ thống thanh điệu, nguyên âm, phụ âm và các quy tắc phát âm cơ bản."}, {"t": "Chào bạn, bạn khỏe không?", "d": "Chào hỏi, hỏi thăm sức khỏe, giới thiệu tên, nghề nghiệp và làm quen với các đại từ nhân xưng cơ bản."}, {"t": "Hôm nay bạn có đi làm không?", "d": "Các hoạt động thường ngày, địa điểm làm việc và học tập, nói về hôm nay – hôm qua – ngày mai, câu hỏi Có... không?"}, {"t": "Buổi sáng chị thích ăn gì?", "d": "Món ăn và thức uống phổ biến, diễn đạt sở thích ăn uống và hỏi về món ăn yêu thích."}, {"t": "Bạn ăn cơm chưa?", "d": "Các hoạt động sinh hoạt hằng ngày, bữa ăn, giấc ngủ và cách hỏi – trả lời với Rồi / Chưa."}, {"t": "Bạn đang ở đâu?", "d": "Hỏi và nói về vị trí hiện tại, các địa điểm phổ biến, hoạt động đang diễn ra và cách diễn đạt hướng di chuyển."}, {"t": "Cho em hai tô phở và một ly trà đá", "d": "Gọi món trong nhà hàng, số đếm, đơn vị đếm, số lượng, giá cả, thanh toán và một số từ mô tả đồ ăn, thức uống."}, {"t": "Em thường đi chơi vào tối Chủ Nhật.", "d": "Các ngày trong tuần, buổi trong ngày, nói về thời gian và tần suất của các hoạt động thường ngày."}, {"t": "Sinh nhật của bạn là ngày mấy?", "d": "Số đếm, ngày tháng năm, hỏi và trả lời về ngày sinh nhật, số điện thoại, giá tiền và các thông tin số học cơ bản."}, {"t": "Bây giờ là mấy giờ?", "d": "Hỏi và nói giờ, phút, các buổi trong ngày, thời điểm diễn ra hoạt động và các cuộc hẹn."}], "grammar": ["Đại từ nhân xưng: mình, bạn, anh, chị, em và cách lựa chọn đại từ theo ngữ cảnh giao tiếp", "Cấu trúc câu cơ bản: Chủ ngữ + Động từ + Tân ngữ", "Cấu trúc giới thiệu: A là B (Mình là giáo viên)", "Câu hỏi cơ bản: Ai, gì, đâu, mấy, bao nhiêu, khi nào", "Câu hỏi Có... không? và cách trả lời Có / Không", "Từ phủ định: không, chưa", "Cách diễn đạt thời gian: hôm nay, hôm qua, ngày mai, bây giờ, lúc...", "Cách diễn đạt hoạt động đang diễn ra: Đang + Động từ", "Cách diễn đạt sở thích: Thích + Động từ / Danh từ", "Cách diễn đạt hoàn thành: Rồi / Chưa", "Trạng từ chỉ tần suất: thường, đôi khi, luôn luôn, ít khi", "Cách diễn đạt vị trí: Ở + địa điểm", "Cách diễn đạt hướng di chuyển: đi, đến/tới, về", "Cách sử dụng từ chỉ thời gian: vào + thời gian", "Số đếm và đơn vị tiền tệ: hàng chục, hàng trăm, hàng nghìn, đồng", "Lượng từ và đơn vị đếm: một tô, một ly, một cái, một đôi...", "Cách diễn đạt số lượng: nhiều, ít, thêm", "Cách hỏi giờ: Mấy giờ? / Bao nhiêu phút?", "Cấu trúc gọi món: Cho + đại từ nhân xưng + số lượng + món ăn / thức uống"], "desc": "Làm quen với âm thanh, chữ cái và những câu giao tiếp đầu tiên: chào hỏi, giới thiệu bản thân, ăn uống, thời gian, ngày tháng và giờ giấc."};
+var blocks=document.getElementById('rmBlocks'),line=document.getElementById('rmLine'),detail=document.getElementById('rmDetail');
+var cur='A0';
+function levelOf(s){return D.levels.filter(function(l){return l.subs.indexOf(s)>-1})[0]}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function render(){
+  blocks.innerHTML='';line.innerHTML='';
+  D.levels.forEach(function(l,i){
+    var b=el('button','rm-block'+(levelOf(cur)===l?' on':''));b.type='button';b.style.background=l.color;b.style.setProperty('--h',(150+i*40)+'px');
+    b.appendChild(el('span','rm-emoji',l.emoji));b.appendChild(el('b','rm-name',l.name));b.appendChild(el('span','rm-range',l.range));
+    b.addEventListener('click',function(){cur=l.subs[0];render()});blocks.appendChild(b);
+    var g=el('div','rm-grp');
+    l.subs.forEach(function(s){var d=el('button','rm-dot'+(s===cur?' on':''));d.type='button';d.appendChild(el('i'));d.appendChild(el('span','',s));d.addEventListener('click',function(){cur=s;render()});g.appendChild(d)});
+    line.appendChild(g);
+  });
+  detail.innerHTML='';
+  var card=el('div','rm-card');var info=el('div','rm-info');
+  info.appendChild(el('small','','TRÌNH ĐỘ'));info.appendChild(el('h3','',cur));
+  if(cur==='A0'){
+    info.appendChild(el('p','',D.desc));card.appendChild(info);
+    var st=el('div','rm-stats');
+    [['📚','10 bài học','Từ bài 0 đến bài 9'],['🆓','Miễn phí','Học theo tốc độ riêng'],['📄','Tổng hợp PDF','Cho mỗi bài học']].forEach(function(x){
+      var r=el('div','rm-stat');r.appendChild(el('span','rm-ico',x[0]));var t=el('div');t.appendChild(el('b','',x[1]));t.appendChild(el('small','',x[2]));r.appendChild(t);st.appendChild(r)});
+    card.appendChild(st);detail.appendChild(card);
+    var two=el('div','rm-two'),list=el('div','rm-list');
+    D.lessons.forEach(function(x,i){var a=el('a','rm-lesson');a.href='bai.html?level=mam&id=b'+i;a.appendChild(el('span','rm-num',i));var t=el('div');t.appendChild(el('b','',x.t));t.appendChild(el('p','',x.d));a.appendChild(t);list.appendChild(a)});
+    var gr=el('div','rm-gram');gr.appendChild(el('h4','','Các điểm ngữ pháp'));var ul=el('ul');D.grammar.forEach(function(x){ul.appendChild(el('li','',x))});gr.appendChild(ul);
+    two.appendChild(list);two.appendChild(gr);detail.appendChild(two);
+  }else{
+    info.appendChild(el('p','','Nội dung trình độ '+cur+' sẽ được bổ sung sau.'));info.appendChild(el('span','rm-soon','Sắp ra mắt'));card.appendChild(info);detail.appendChild(card);
+  }
+}
+render();})();
+</script>
 </body>
 </html>
