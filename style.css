@@ -2222,3 +2222,95 @@ a.lesson-row:hover { background: #FAFAF7; }
 
 /* Thêm tone vàng cho highlight ({{chữ::yellow}}) */
 .bai-hl-yellow { background: #FFE39A; }
+
+
+/* ============================================================
+   GỌN — đồng bộ với trang promo (hocvoihanh.netlify.app)
+   Nav phẳng · viền 2px · bóng cứng 4px · tag nhỏ · khoảng cách chặt
+   Khối này nằm cuối file nên ghi đè các luật phía trên.
+   ============================================================ */
+:root { --r: 16px; --radius: 16px; --shadow: 4px 4px 0 var(--stroke); }
+html { scroll-behavior: smooth; }
+body { font-size: 16px; line-height: 1.55; }
+.wrap, .wrap-wide { max-width: 1180px; padding: 0 20px; }
+
+/* Nav: thanh phẳng full-width, gạch dưới 2px (giống trang promo) */
+.site-header { padding: 0; border-bottom: 2px solid var(--stroke); }
+.navbar { border: 0; border-radius: 0; background: transparent; padding: 0; height: 68px; flex-wrap: nowrap; }
+.brand { font-size: 1.25rem; font-weight: 700; text-decoration: none; letter-spacing: 0; }
+.icon-btn { border-width: 2px; }
+
+/* Tiêu đề */
+h1, h2 { font-weight: 500; }
+.landing-hero-c { text-align: left; padding: 56px 0 24px; }
+.landing-hero-c h1 { font-size: clamp(2.2rem, 5.4vw, 3.4rem); line-height: 1.08; max-width: 16ch; margin: 0 0 16px; letter-spacing: 0; }
+.landing-hero-c p { max-width: 560px; margin: 0; font-size: 1.15rem; color: var(--muted); }
+.landing-hero-c .hl, .hl { background: var(--primary); padding: 0 .22em; border-radius: 6px; }
+.eyebrow {
+  display: inline-block; border: 2px solid var(--stroke); border-radius: 999px;
+  padding: 3px 14px; background: var(--l-periwinkle); font-weight: 600; font-size: .85rem; margin-bottom: 14px;
+}
+
+/* Khối "Explore now": bỏ khung lồng, thẻ lên thẳng nền */
+.frame-section { border: 0; border-radius: 0; background: transparent; padding: 0; margin: 24px 0 72px; }
+.frame-heading { text-align: left; margin-bottom: 20px; }
+.frame-heading h2 { font-size: clamp(1.7rem, 3.6vw, 2.6rem); font-weight: 500; line-height: 1.15; letter-spacing: 0; }
+.explore-grid { gap: 18px; }
+.explore-card { border-radius: var(--r); box-shadow: var(--shadow); }
+.explore-card-head { padding: 14px 18px 12px; }
+.explore-card-head h3 { font-size: 1.3rem; font-weight: 500; }
+.explore-card-head .subtitle { font-size: .75rem; font-weight: 600; }
+.explore-card p.desc { padding: 12px 18px 18px; color: var(--muted); }
+.explore-card.is-link:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.explore-card.is-soon { opacity: .72; border-style: dashed; box-shadow: none; }
+.explore-card.is-soon::after { border-width: 2px; font-weight: 600; background: var(--l-peach); }
+
+/* Thẻ chung: viền 2px, bóng cứng khi hover, không nhảy lung tung */
+.card { border-width: 2px; padding: 20px; }
+.card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: var(--shadow); }
+.card .badge { border-width: 2px; font-weight: 600; }
+
+/* Nút: viền 2px, bo tròn, nhấc nhẹ khi hover */
+.ch-nav button, .btn, .nav-btn { border-width: 2px; }
+.ch-nav button:hover { transform: translateY(-2px); box-shadow: none; }
+
+/* Trang danh sách bài (lessons.html) */
+.page-back-bar { padding-top: 16px; }
+.lesson-head { padding: 14px 0 6px; }
+.lesson-head h1 { font-size: clamp(1.8rem, 4.4vw, 2.6rem); font-weight: 500; letter-spacing: 0; }
+.title-hl { border-radius: 6px; padding: 0 .22em; }
+.ch-overall { border-radius: var(--r); padding: 12px 18px; margin-bottom: 18px; }
+.ch-next { border-radius: 999px; }
+.ch-side { border-radius: var(--r); padding: 12px; }
+.ch-side-item { border-radius: 12px; }
+.ch-panel { border-radius: var(--r); padding: 22px 24px 26px; box-shadow: var(--shadow); }
+.ch-big { font-weight: 300; font-size: 3.2rem; }
+.ch-title { font-size: 1.6rem; font-weight: 500; }
+.ch-row { min-height: 56px; }
+.ch-check { border-radius: 8px; }
+
+/* Trang bài học (bai.html): khung chính cùng ngôn ngữ */
+.lesson-head h1:has(> .title-hl) { line-height: 1.4; }
+
+/* Footer: gạch trên 2px như trang promo */
+.footer { margin-top: 56px; padding: 26px 0; border-top: 2px solid var(--stroke); font-size: .95rem; }
+
+@media (max-width: 860px) {
+  .landing-hero-c { padding: 36px 0 16px; }
+  .frame-section { margin-bottom: 48px; }
+  .navbar { height: 60px; }
+}
+
+/* Hero 2 cột + thẻ sticker (giống trang promo) */
+.landing-hero-c { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+.landing-hero-c h1 { max-width: none; }
+.hero-stack { position: relative; height: 270px; }
+.hero-stack .hc { position: absolute; border: 2px solid var(--stroke); border-radius: var(--r); padding: 14px 20px; font-size: 1.4rem; font-weight: 500; box-shadow: var(--shadow); }
+.hero-stack .hc small { display: block; font-size: .8rem; color: var(--muted); font-weight: 400; }
+.hc1 { left: 0; top: 10px; background: var(--l-yellow); transform: rotate(-4deg); }
+.hc2 { right: 0; top: 95px; background: var(--l-pink); transform: rotate(3deg); }
+.hc3 { left: 40px; top: 185px; background: var(--l-sky); transform: rotate(2deg); }
+@media (max-width: 860px) {
+  .landing-hero-c { grid-template-columns: 1fr; gap: 24px; }
+  .hero-stack { height: 250px; }
+}
