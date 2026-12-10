@@ -6,41 +6,62 @@
   <title>Bài học — hoc voi hanh</title>
   <link rel="stylesheet" href="style.css?v=20261118f" />
   <style>
-  .navbar { background: transparent; }
+  .navbar { background: #fff; }
+  .ch-hint { margin: 0 0 18px; }
 
-  /* Tiến độ: một dòng gọn */
-  .ch-overall { display: flex; align-items: center; gap: 16px; margin: 4px 0 22px; padding: 0; border: 0; background: none; }
-  .ch-overall-text { font-weight: 600; white-space: nowrap; }
-  .ch-bar { flex: 1; min-width: 40px; height: 8px; border-radius: 99px; background: #E9E9F2; overflow: hidden; border: 1.5px solid var(--stroke); }
-  .ch-bar > i { display: block; height: 100%; width: 0; background: var(--primary); transition: width .3s; }
-  .btn-next { flex: none; display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--stroke); border-radius: 999px; padding: 8px 18px; background: var(--c-lime); font-weight: 600; color: var(--ink); text-decoration: none; transition: transform .12s; }
-  .btn-next:hover { transform: translateY(-2px); }
+  /* ---- Thanh tiến độ tổng + "Tiếp theo" ---- */
+  .ch-overall { display: flex; align-items: center; gap: 18px; padding: 14px 22px; margin-bottom: 22px; background: #FFFDC6; border: 2px solid var(--stroke); border-radius: 20px; }
+  .ch-overall-text { font-family: var(--font-display); font-weight: 700; white-space: nowrap; }
+  .ch-bar { flex: 1; min-width: 40px; height: 10px; border-radius: 99px; background: rgba(27,27,40,.12); overflow: hidden; }
+  .ch-bar > i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--ch, #949AFF); transition: width .3s; }
+  .ch-next { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 12px; background: var(--stroke); color: #fff; font-family: var(--font-display); font-weight: 700; text-decoration: none; }
+  .ch-next b { color: #D1FF94; font-weight: 700; }
+  .ch-next[hidden] { display: none; }
 
-  /* Tab chương */
-  .ch-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-  .ch-tab { display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--stroke); border-radius: 999px; padding: 6px 16px; background: #fff; font: 600 .95rem var(--font); color: var(--ink); cursor: pointer; transition: transform .12s; }
-  .ch-tab:hover { transform: translateY(-2px); }
-  .ch-tab small { font-weight: 400; color: var(--muted); }
-  .ch-tab.is-active { background: var(--ch, var(--l-periwinkle)); box-shadow: var(--shadow); }
+  /* ---- Khung: sidebar chương + bảng bài ---- */
+  .ch-shell { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; align-items: start; }
+  .ch-side { display: flex; flex-direction: column; gap: 8px; padding: 14px; background: #fff; border: 2px solid var(--stroke); border-radius: 22px; }
+  .ch-side-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 2px solid transparent; border-radius: 16px; background: transparent; font: inherit; text-align: left; cursor: pointer; color: var(--ink); width: 100%; }
+  .ch-side-item:hover { background: rgba(27,27,40,.04); }
+  .ch-side-item.is-active { background: #fff; border-color: var(--stroke); }
+  .ch-side-num { flex: none; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: var(--ch); font-family: var(--font-display); font-weight: 700; }
+  .ch-side-txt { flex: 1; min-width: 0; }
+  .ch-side-name { display: block; font-family: var(--font-display); font-weight: 700; line-height: 1.2; }
+  .ch-side-sub { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 4px; }
+  .ch-side-item .ch-bar { height: 5px; }
 
-  /* Danh sách bài: mỗi bài một thẻ */
-  .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; margin-bottom: 20px; }
-  .ch-row { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border: 2px solid var(--stroke); border-radius: var(--r); background: #fff; transition: transform .12s, box-shadow .12s; }
-  .ch-row:not(.is-locked):hover { transform: translateY(-2px); box-shadow: var(--shadow); }
-  .ch-row-n { flex: none; width: 38px; height: 38px; display: grid; place-items: center; border: 2px solid var(--stroke); border-radius: 50%; background: var(--ch, var(--l-periwinkle)); font-weight: 600; font-size: .95rem; }
-  .ch-row-t { flex: 1; min-width: 0; font-weight: 500; line-height: 1.3; color: var(--ink); text-decoration: none; }
-  a.ch-row-t:hover { color: var(--accent); }
-  .ch-row.is-locked { border-style: dashed; opacity: .7; }
-  .ch-row.is-locked .ch-row-n { background: #fff; }
-  .ch-row.is-locked .ch-row-t { color: var(--muted); }
-  .ch-soon { flex: none; font-size: .78rem; font-weight: 600; padding: 2px 10px; border: 2px solid var(--stroke); border-radius: 999px; background: var(--l-peach); }
-  .ch-check { flex: none; width: 30px; height: 30px; border-radius: 8px; border: 2px solid var(--stroke); background: #fff; cursor: pointer; font-size: .95rem; line-height: 1; color: var(--ink); padding: 0; }
-  .ch-check:hover { background: var(--l-lime); }
-  .ch-check.is-done { background: var(--c-lime); }
+  .ch-panel { padding: 26px 28px 30px; border: 2px solid var(--stroke); border-radius: 26px; background: var(--ch-l); }
+  .ch-segs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; margin-bottom: 22px; }
+  .ch-segs i { height: 6px; border-radius: 99px; background: rgba(27,27,40,.14); }
+  .ch-segs i.on { background: var(--ch); border: 1px solid rgba(27,27,40,.35); }
+  .ch-big { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 4.5rem; line-height: 1; margin: 0; }
+  .ch-title { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; margin: 6px 0 2px; }
+  .ch-range { color: var(--muted); margin: 0 0 14px; }
+  .ch-prog { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; font-family: var(--font-display); font-weight: 700; }
 
-  @media (max-width: 760px) {
-    .ch-list { grid-template-columns: 1fr; }
+  .ch-list { display: grid; grid-auto-flow: column; grid-template-rows: repeat(var(--rows, 5), auto); column-gap: 28px; }
+  .ch-row { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px 0; border-top: 2px solid rgba(27,27,40,.18); }
+  .ch-row-n { flex: none; width: 2.6rem; text-align: center; font-style: italic; color: var(--muted); font-size: 1.15rem; }
+  .ch-row-t { flex: 1; min-width: 0; font-family: var(--font-display); font-weight: 700; line-height: 1.25; color: var(--ink); text-decoration: none; }
+  a.ch-row-t:hover { text-decoration: underline; }
+  .ch-row.is-locked .ch-row-t { color: var(--muted); font-weight: 400; }
+  .ch-soon { flex: none; font-size: .8rem; padding: 3px 10px; border: 1.5px solid var(--stroke); border-radius: 99px; background: rgba(255,255,255,.6); }
+  .ch-check { flex: none; width: 34px; height: 34px; border-radius: 10px; border: 2px solid rgba(27,27,40,.45); background: transparent; cursor: pointer; font-size: 1rem; line-height: 1; color: #fff; padding: 0; }
+  .ch-check:hover { border-color: var(--stroke); background: rgba(255,255,255,.7); }
+  .ch-check.is-done { background: #5E8C3A; border-color: #5E8C3A; }
+
+  .ch-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; }
+  .ch-nav button { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border: 2px solid var(--stroke); border-radius: 16px; background: #fff; font: inherit; font-family: var(--font-display); font-weight: 700; cursor: pointer; }
+  .ch-nav button:hover { transform: translate(-1px,-1px); box-shadow: 2px 2px 0 0 var(--stroke); }
+  .ch-nav button[hidden] { display: none; }
+
+  @media (max-width: 900px) {
+    .ch-shell { grid-template-columns: 1fr; }
+    .ch-side { flex-direction: row; overflow-x: auto; }
+    .ch-side-item { width: auto; flex: none; }
+    .ch-list { grid-auto-flow: row; grid-template-rows: none; }
     .ch-overall { flex-wrap: wrap; }
+    .ch-big { font-size: 3.2rem; }
   }
   </style>
 </head>
@@ -74,6 +95,7 @@
     document.title = 'Cấp ' + (LEVELS[activeLevel] || activeLevel) + ' — hoc voi hanh';
 
     const PER_CHAPTER = 10;
+    const chapterOf = n => n <= 9 ? 0 : Math.max(1, 1 + Math.floor((n - 11) / PER_CHAPTER));   // Bài 0–9 → Chương 1; Bài 10–20 → Chương 2; Bài 21–30 → Chương 3 ...
     // màu mỗi chương (đậm / nhạt) lấy từ bảng màu của site
     const CH_COLORS = [
       ['#C6C9FF', '#F0F1FF'], ['#D1FF94', '#F1FFDD'], ['#C6E2FF', '#EDF5FF'], ['#FFC6EF', '#FFF0FA'],
@@ -95,10 +117,10 @@
       } catch (e) { app.innerHTML = '<p class="note">Could not load the lesson list.</p>'; return; }
       if (!lessons.length) { app.innerHTML = '<p class="note">Chưa có bài nào ở cấp này.</p>'; return; }
 
-      // chia chương theo số bài: Chương 1 = Bài 1–10, Chương 2 = Bài 11–20, ...
+      // chia chương theo số bài: Chương 1 = Bài 0–9, Chương 2 = Bài 10–20, Chương 3 = Bài 21–30, ...
       const chapters = [];
       lessons.forEach(b => {
-        const i = Math.max(0, Math.floor((b.num - 1) / PER_CHAPTER));   // Bài 0 (phát âm) nằm chung Chương 1
+        const i = chapterOf(b.num);
         (chapters[i] = chapters[i] || []).push(b);
       });
       for (let i = 0; i < chapters.length; i++) if (!chapters[i]) chapters[i] = [];
@@ -115,32 +137,55 @@
         app.innerHTML = '';
         const all = lessons, st = stat(all);
 
-        // --- tiến độ tổng ---
+        // --- thanh tổng ---
         const over = el('div', 'ch-overall');
+        over.style.setProperty('--ch', '#C6C9FF');
         over.appendChild(el('span', 'ch-overall-text', st.done + ' / ' + st.total + ' bài đã dạy'));
         const bar = el('div', 'ch-bar'); const fill = document.createElement('i'); fill.style.width = (st.total ? st.done / st.total * 100 : 0) + '%'; bar.appendChild(fill); over.appendChild(bar);
         const next = all.find(b => b.status !== 'todo' && !isDone(b.id));
         if (next) {
-          const a = el('a', 'btn-next', 'Tiếp theo: Bài ' + next.num + ' →'); a.href = hrefOf(next);
+          const a = el('a', 'ch-next'); a.href = hrefOf(next);
+          a.append('Tiếp theo: ', Object.assign(el('b'), { textContent: 'Bài ' + next.num }), ' →');
           over.appendChild(a);
         }
         app.appendChild(over);
 
-        // --- tab chương ---
-        const tabs = el('nav', 'ch-tabs'); tabs.setAttribute('aria-label', 'Chương');
-        chapters.forEach((list, i) => {
-          const s = stat(list);
-          const t = el('button', 'ch-tab' + (i === current ? ' is-active' : ''), 'Chương ' + (i + 1)); t.type = 'button';
-          t.style.setProperty('--ch', colorOf(i)[0]);
-          t.appendChild(el('small', '', s.done + '/' + s.total));
-          t.onclick = () => go(i);
-          tabs.appendChild(t);
-        });
-        app.appendChild(tabs);
+        const shell = el('div', 'ch-shell'); app.appendChild(shell);
 
-        // --- danh sách bài của chương đang chọn ---
-        const list = chapters[current];
-        const ul = el('div', 'ch-list'); ul.style.setProperty('--ch', colorOf(current)[0]);
+        // --- sidebar ---
+        const side = el('nav', 'ch-side'); side.setAttribute('aria-label', 'Chương');
+        chapters.forEach((list, i) => {
+          const s = stat(list), c = colorOf(i);
+          const b = el('button', 'ch-side-item' + (i === current ? ' is-active' : '')); b.type = 'button';
+          b.style.setProperty('--ch', c[0]);
+          b.appendChild(el('span', 'ch-side-num', String(i + 1)));
+          const t = el('span', 'ch-side-txt');
+          t.appendChild(el('span', 'ch-side-name', 'Chương ' + (i + 1)));
+          t.appendChild(el('span', 'ch-side-sub', s.done + '/' + s.total + ' bài đã dạy'));
+          const bar = el('div', 'ch-bar'); const f = document.createElement('i'); f.style.width = (s.total ? s.done / s.total * 100 : 0) + '%'; bar.appendChild(f); t.appendChild(bar);
+          b.appendChild(t);
+          b.onclick = () => go(i);
+          side.appendChild(b);
+        });
+        shell.appendChild(side);
+
+        // --- bảng bài của chương đang chọn ---
+        const list = chapters[current], c = colorOf(current), cs = stat(list);
+        const panel = el('section', 'ch-panel');
+        panel.style.setProperty('--ch', c[0]); panel.style.setProperty('--ch-l', c[1]);
+        const segs = el('div', 'ch-segs');
+        chapters.forEach((_, i) => segs.appendChild(el('i', i <= current ? 'on' : '')));
+        panel.appendChild(segs);
+        panel.appendChild(el('p', 'ch-big', String(current + 1).padStart(2, '0')));
+        panel.appendChild(el('h2', 'ch-title', 'Chương ' + (current + 1)));
+        const first = list[0] && list[0].num, last = list.length && list[list.length - 1].num;
+        panel.appendChild(el('p', 'ch-range', 'Bài ' + first + ' – ' + last));
+        const prog = el('div', 'ch-prog');
+        prog.appendChild(el('span', '', cs.done + '/' + cs.total));
+        const pb = el('div', 'ch-bar'); const pf = document.createElement('i'); pf.style.width = (cs.total ? cs.done / cs.total * 100 : 0) + '%'; pb.appendChild(pf); prog.appendChild(pb);
+        panel.appendChild(prog);
+
+        const ul = el('div', 'ch-list'); ul.style.setProperty('--rows', Math.ceil(list.length / 2));
         list.forEach(b => {
           const locked = b.status === 'todo';
           const row = el('div', 'ch-row' + (locked ? ' is-locked' : ''));
@@ -157,7 +202,13 @@
           }
           ul.appendChild(row);
         });
-        app.appendChild(ul);
+        panel.appendChild(ul);
+
+        const nav = el('div', 'ch-nav');
+        const prev = el('button', '', '← Chương ' + current); prev.type = 'button'; prev.hidden = current === 0; prev.onclick = () => go(current - 1);
+        const nx = el('button', '', 'Chương ' + (current + 2) + ' →'); nx.type = 'button'; nx.hidden = current >= chapters.length - 1; nx.onclick = () => go(current + 1);
+        nav.append(prev, nx); panel.appendChild(nav);
+        shell.appendChild(panel);
       }
       function go(i) { current = i; try { sessionStorage.setItem('chapter:' + activeLevel, String(i)); localStorage.setItem('chapter:' + activeLevel, String(i)); } catch (e) {} render(); }
       render();
