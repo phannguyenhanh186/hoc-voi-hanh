@@ -2248,3 +2248,31 @@ a.lesson-row:hover { background: #FAFAF7; }
 .lp-band{background:#E6FFC6;border-block:2px solid var(--stroke,#1B1B28);padding:52px 0;margin-top:24px}
 .lp-band-in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
 @media(max-width:860px){.lp-hero-in{grid-template-columns:1fr}.lp-steps{grid-template-columns:1fr}.lp-link{display:none}.lp-hero{padding:48px 0}.lp-stack{height:290px}}
+
+/* ===== Lộ trình các cấp (A0 → B2+) ===== */
+.rm-blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:end;margin-top:30px}
+.rm-block{height:var(--h);border:2px solid var(--stroke);border-radius:16px;padding:16px;text-align:left;font:inherit;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;box-shadow:4px 4px 0 var(--stroke);transition:transform .12s}
+.rm-block:hover{transform:translateY(-3px)}.rm-block.on{outline:3px solid var(--stroke);outline-offset:4px}
+.rm-emoji{font-size:1.6rem;line-height:1}.rm-name{font-size:clamp(1.4rem,3.4vw,2.4rem);font-weight:700;line-height:1.1}.rm-range{font-size:.95rem;font-weight:500}
+.rm-line{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 28px;position:relative}
+.rm-line::before{content:"";position:absolute;left:12.5%;right:12.5%;top:9px;border-top:2px solid #d9d9e4}
+.rm-grp{display:grid;grid-template-columns:1fr 1fr;position:relative}
+.rm-dot{background:none;border:0;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0}
+.rm-dot i{width:18px;height:18px;border-radius:50%;border:2px solid var(--stroke);background:#fff;display:block;position:relative;z-index:1}
+.rm-dot span{font-weight:600}.rm-dot.on i{background:var(--c-periwinkle)}.rm-dot.on span{color:var(--accent)}
+.rm-card{display:grid;grid-template-columns:1fr auto;gap:28px;border:2px solid var(--stroke);border-left-width:8px;border-radius:16px;padding:24px 28px;background:#fff}
+.rm-info small{font-weight:700;letter-spacing:.08em;color:var(--muted)}.rm-info h3{margin:2px 0 8px;font-size:2.6rem;font-weight:700;line-height:1;color:var(--accent)}
+.rm-info p{margin:0;font-size:1.1rem;max-width:640px}.rm-soon{display:inline-block;margin-top:12px;border:2px solid var(--stroke);border-radius:999px;padding:3px 14px;background:var(--l-peach,#FFDCC6);font-weight:600;font-size:.85rem}
+.rm-stats{display:grid;gap:14px;border-left:2px solid #e6e6ee;padding-left:24px;align-content:center}
+.rm-stat{display:flex;gap:12px;align-items:center}.rm-ico{width:42px;height:42px;border-radius:12px;background:#F1F1FF;display:grid;place-items:center;font-size:1.2rem}.rm-stat small{display:block;color:var(--muted)}
+.rm-two{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;margin-top:20px;align-items:start}
+.rm-list{display:grid;gap:12px}
+.rm-lesson{display:flex;gap:16px;align-items:flex-start;border:2px solid var(--stroke);border-radius:16px;padding:16px 18px;text-decoration:none;color:inherit;background:#fff;transition:transform .12s}
+.rm-lesson:hover{transform:translateY(-2px);background:#fcfcff}
+.rm-num{flex:none;width:38px;height:38px;border-radius:12px;background:var(--c-lime);border:2px solid var(--stroke);display:grid;place-items:center;font-weight:700}
+.rm-lesson b{font-size:1.1rem;font-weight:600}.rm-lesson p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.rm-gram{background:var(--accent-deep);color:#fff;border:2px solid var(--stroke);border-radius:16px;padding:24px;box-shadow:4px 4px 0 var(--stroke);position:sticky;top:84px}
+.rm-gram h4{margin:0 0 12px;font-size:1.35rem;font-weight:600}.rm-gram ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.rm-gram li{position:relative;padding-left:20px;font-size:.95rem;line-height:1.45}.rm-gram li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--c-lime)}
+@media(max-width:860px){.rm-card{grid-template-columns:1fr}.rm-stats{border-left:0;border-top:2px solid #e6e6ee;padding:16px 0 0}.rm-two{grid-template-columns:1fr}.rm-gram{position:static}
+ .rm-block{padding:10px;border-radius:12px;height:calc(var(--h) * .55)}.rm-range{font-size:.75rem}.rm-emoji{font-size:1.2rem}.rm-blocks,.rm-line{gap:6px}.rm-dot span{font-size:.8rem}}
