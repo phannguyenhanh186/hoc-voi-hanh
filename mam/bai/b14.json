@@ -53,31 +53,31 @@
               "type": "teach",
               "noNum": true,
               "en": "I work from 9 in the morning to 6 in the evening.",
-              "vi": "Mình làm việc {{từ::pink}} 9 giờ sáng {{tới::lav}} 6 giờ tối."
+              "vi": "Mình làm việc từ 9 giờ sáng tới 6 giờ tối."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I usually work from Monday to Friday.",
-              "vi": "Mình thường làm {{từ::pink}} thứ Hai {{tới::lav}} thứ Sáu."
+              "vi": "Mình thường làm từ thứ Hai tới thứ Sáu."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "On Saturdays, Minh only works from noon to 4 in the afternoon.",
-              "vi": "Vào thứ Bảy, Minh chỉ làm {{từ::pink}} trưa {{tới::lav}} 4 giờ chiều thôi."
+              "vi": "Vào thứ Bảy, Minh chỉ làm từ trưa tới 4 giờ chiều thôi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "From last year to this year.",
-              "vi": "{{Từ::pink}} năm trước {{tới::lav}} năm nay."
+              "vi": "Từ năm trước tới năm nay."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Alan will be in Vietnam from March to the next month.",
-              "vi": "Alan sẽ ở Việt Nam {{từ::pink}} tháng Ba {{tới::lav}} tháng sau."
+              "vi": "Alan sẽ ở Việt Nam từ tháng Ba tới tháng sau."
             },
             {
               "type": "teach",
@@ -99,7 +99,7 @@
               "type": "teach",
               "noNum": true,
               "en": "This project starts from the beginning of last week to the end of this week.",
-              "vi": "Dự án này bắt đầu {{từ::pink}} đầu tuần trước {{tới::lav}} cuối tuần này."
+              "vi": "Dự án này bắt đầu từ đầu tuần trước tới cuối tuần này."
             },
             {
               "type": "grammarNote",
@@ -117,19 +117,19 @@
               "type": "teach",
               "noNum": true,
               "en": "From home to the airport.",
-              "vi": "{{Từ::pink}} nhà {{tới::lav}} sân bay."
+              "vi": "Từ nhà tới sân bay."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "From the office to the supermarket.",
-              "vi": "{{Từ::pink}} văn phòng {{tới::lav}} siêu thị."
+              "vi": "Từ văn phòng tới siêu thị."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "From South Korea to Vietnam.",
-              "vi": "{{Từ::pink}} Hàn Quốc {{tới::lav}} Việt Nam."
+              "vi": "Từ Hàn Quốc tới Việt Nam."
             }
           ]
         }
@@ -184,7 +184,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Go by plane.",
-              "vi": "Đi {{bằng::pink}} máy bay."
+              "vi": "Đi bằng máy bay."
             },
             {
               "type": "teach",
@@ -212,7 +212,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Students often go to school by bus.",
-              "vi": "Học sinh thường tới trường {{bằng::pink}} xe buýt."
+              "vi": "Học sinh thường tới trường bằng xe buýt."
             },
             {
               "type": "teach",
@@ -229,7 +229,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Uncle Minh often goes to work by car.",
-              "vi": "Chú Minh thường đi làm {{bằng::pink}} ô tô."
+              "vi": "Chú Minh thường đi làm bằng ô tô."
             },
             {
               "type": "teach",
@@ -246,7 +246,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Vietnamese people usually go to work by motorbike.",
-              "vi": "Người Việt Nam thường đi làm {{bằng::pink}} xe máy."
+              "vi": "Người Việt Nam thường đi làm bằng xe máy."
             },
             {
               "type": "teach",
@@ -294,7 +294,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I often walk back home because my house is close to the office.",
-              "vi": "Mình thường {{đi bộ::green}} về nhà {{tại vì::blue}} nhà của mình gần văn phòng."
+              "vi": "Mình thường đi bộ về nhà {{tại vì::blue}} nhà của mình gần văn phòng."
             },
             {
               "type": "teach",
@@ -311,7 +311,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Linh often goes to the airport by bus because the airport is far from Linh's house.",
-              "vi": "Linh thường tới sân bay {{bằng::pink}} xe buýt {{tại vì::blue}} sân bay xa nhà của Linh."
+              "vi": "Linh thường tới sân bay bằng xe buýt tại vì sân bay xa nhà của Linh."
             }
           ]
         }
@@ -361,7 +361,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How do you usually go from home to the hospital?",
-              "vi": "Bạn thường đi từ nhà tới bệnh viện {{bằng gì::pink}}?"
+              "vi": "Bạn thường đi từ nhà tới bệnh viện bằng gì?"
             }
           ]
         }
@@ -411,13 +411,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How long does it usually take you to shower?",
-              "vi": "Bạn thường tắm {{mất bao lâu::pink}}?"
+              "vi": "Bạn thường tắm mất bao lâu?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How long does it take to travel from Hanoi to Saigon?",
-              "vi": "Đi từ Hà Nội tới Sài Gòn {{mất bao lâu::pink}}?"
+              "vi": "Đi từ Hà Nội tới Sài Gòn mất bao lâu?"
             },
             {
               "type": "teach",
@@ -434,7 +434,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How long does it take to travel from Vũng Tàu to Bình Dương by car?",
-              "vi": "Đi từ Vũng Tàu tới Bình Dương bằng ô tô {{mất bao lâu::pink}}?"
+              "vi": "Đi từ Vũng Tàu tới Bình Dương bằng ô tô mất bao lâu?"
             },
             {
               "type": "grammarNote",
@@ -488,7 +488,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I often exercise within an hour.",
-              "vi": "Mình tập thể dục thường {{mất::pink}} một {{tiếng::lav}}."
+              "vi": "Mình tập thể dục thường mất một tiếng."
             },
             {
               "type": "teach",
@@ -505,25 +505,25 @@
               "type": "teach",
               "noNum": true,
               "en": "Half an hour",
-              "vi": "{{Nửa::blue}} {{tiếng::lav}}"
+              "vi": "{{Nửa::blue}} tiếng"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I often shower within half an hour.",
-              "vi": "Mình tắm thường {{mất::pink}} {{nửa::blue}} {{tiếng::lav}}."
+              "vi": "Mình tắm thường mất {{nửa::blue}} tiếng."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Going from Vũng Tàu to Saigon by car usually takes two hours and fifteen minutes.",
-              "vi": "Đi từ Vũng Tàu tới Sài Gòn bằng ô tô thường {{mất::pink}} hai {{tiếng::lav}} mười lăm phút."
+              "vi": "Đi từ Vũng Tàu tới Sài Gòn bằng ô tô thường mất hai tiếng mười lăm phút."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Going from Sài Gòn to Hà Nội by plane often takes two hours because Sài Gòn is far away from Hà Nội.",
-              "vi": "Đi từ Sài Gòn tới Hà Nội bằng máy bay thường {{mất::pink}} hai {{tiếng::lav}} tại vì Sài Gòn xa Hà Nội."
+              "vi": "Đi từ Sài Gòn tới Hà Nội bằng máy bay thường mất hai tiếng tại vì Sài Gòn xa Hà Nội."
             },
             {
               "type": "teach",
@@ -540,7 +540,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I walk to the company within just ten minutes because my house is very close to the office.",
-              "vi": "Mình đi bộ tới chỗ làm chỉ {{mất::pink}} mười phút (thôi) tại vì nhà của mình rất gần văn phòng."
+              "vi": "Mình đi bộ tới chỗ làm chỉ mất mười phút (thôi) tại vì nhà của mình rất gần văn phòng."
             }
           ]
         }

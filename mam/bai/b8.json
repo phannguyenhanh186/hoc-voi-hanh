@@ -87,7 +87,7 @@
               "type": "teach",
               "noNum": true,
               "en": "15",
-              "vi": "{{Mười::pink}} {{lăm::yellow}}"
+              "vi": "Mười {{lăm::yellow}}"
             },
             {
               "type": "teach",
@@ -182,7 +182,7 @@
               "type": "teach",
               "noNum": true,
               "en": "35",
-              "vi": "Ba {{mươi::pink}} {{lăm::yellow}}"
+              "vi": "Ba {{mươi::pink}} lăm"
             },
             {
               "type": "teach",
@@ -235,19 +235,19 @@
               "type": "teach",
               "noNum": true,
               "en": "31",
-              "vi": "Ba {{mươi::pink}} {{mốt::green}}"
+              "vi": "Ba mươi {{mốt::green}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "61",
-              "vi": "Sáu {{mươi::pink}} {{mốt::green}}"
+              "vi": "Sáu mươi {{mốt::green}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "41",
-              "vi": "Bốn {{mươi::pink}} {{mốt::green}}"
+              "vi": "Bốn mươi {{mốt::green}}"
             },
             {
               "type": "teach",
@@ -273,19 +273,19 @@
               "type": "teach",
               "noNum": true,
               "en": "44",
-              "vi": "Bốn {{mươi::pink}} bốn / Bốn {{mươi::pink}} {{tư::blue}}"
+              "vi": "Bốn mươi bốn / Bốn mươi {{tư::blue}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "74",
-              "vi": "Bảy {{mươi::pink}} bốn / Bảy {{mươi::pink}} {{tư::blue}}"
+              "vi": "Bảy mươi bốn / Bảy mươi {{tư::blue}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "24",
-              "vi": "Hai {{mươi::pink}} bốn / Hai {{mươi::pink}} {{tư::blue}}"
+              "vi": "Hai mươi bốn / Hai mươi {{tư::blue}}"
             },
             {
               "type": "teach",
@@ -300,19 +300,19 @@
               "type": "teach",
               "noNum": true,
               "en": "85",
-              "vi": "Tám {{mươi::pink}} {{lăm::yellow}}"
+              "vi": "Tám mươi {{lăm::yellow}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "95",
-              "vi": "Chín {{mươi::pink}} {{lăm::yellow}}"
+              "vi": "Chín mươi {{lăm::yellow}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "55",
-              "vi": "Năm {{mươi::pink}} {{lăm::yellow}}"
+              "vi": "Năm mươi {{lăm::yellow}}"
             }
           ]
         }
@@ -382,13 +382,13 @@
               "type": "teach",
               "noNum": true,
               "en": "I went traveling on the 14th",
-              "vi": "Mình đi du lịch vào {{ngày::pink}} mười bốn."
+              "vi": "Mình đi du lịch vào ngày mười bốn."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Minh went to Vietnam on the 24th",
-              "vi": "Minh đi Việt Nam vào {{ngày::pink}} hai mươi bốn / {{ngày::pink}} hai mươi tư."
+              "vi": "Minh đi Việt Nam vào ngày hai mươi bốn / ngày hai mươi tư."
             },
             {
               "type": "teach",
@@ -405,19 +405,19 @@
               "type": "teach",
               "noNum": true,
               "en": "I plan to go to Hà Nội on the 25th",
-              "vi": "Mình tính đi Hà Nội vào {{ngày::pink}} hai mươi lăm."
+              "vi": "Mình tính đi Hà Nội vào ngày hai mươi lăm."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Sister Hoa plans to go to Singapore on the 30th.",
-              "vi": "Chị Hoa tính đi Singapore vào {{ngày::pink}} ba mươi."
+              "vi": "Chị Hoa tính đi Singapore vào ngày ba mươi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Brother Phong plans to go to Canada on the 31st.",
-              "vi": "Anh Phong tính đi Canada vào {{ngày::pink}} ba mươi mốt."
+              "vi": "Anh Phong tính đi Canada vào ngày ba mươi mốt."
             },
             {
               "type": "teach",
@@ -490,7 +490,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Uncle Hùng plans to buy a house in Hà Nội in August.",
-              "vi": "Chú Hùng tính mua nhà ở Hà Nội vào {{tháng::blue}} Tám."
+              "vi": "Chú Hùng tính mua nhà ở Hà Nội vào tháng Tám."
             },
             {
               "type": "teach",
@@ -508,7 +508,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I plan to buy a new phone in October.",
-              "vi": "Mình tính mua điện thoại mới vào {{tháng::blue}} Mười."
+              "vi": "Mình tính mua điện thoại mới vào tháng Mười."
             },
             {
               "type": "teach",
@@ -525,7 +525,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Sister Linh plans to buy a new computer in November",
-              "vi": "Chị Linh tính mua máy tính mới vào {{tháng::blue}} Mười Một."
+              "vi": "Chị Linh tính mua máy tính mới vào tháng Mười Một."
             },
             {
               "type": "teach",
@@ -574,7 +574,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I was born in 1998.",
-              "vi": "Mình sinh vào {{năm::lav}} 1998."
+              "vi": "Mình sinh vào năm 1998."
             },
             {
               "type": "teach",
@@ -591,7 +591,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Nam was born on the 21st of April, 2000.",
-              "vi": "Nam sinh vào {{ngày::pink}} hai mươi mốt {{tháng::blue}} Tư, {{năm::lav}} hai {{ngàn::yellow}}."
+              "vi": "Nam sinh vào ngày hai mươi mốt tháng Tư, năm hai {{ngàn::yellow}}."
             },
             {
               "type": "teach",
@@ -618,19 +618,19 @@
               "type": "teach",
               "noNum": true,
               "en": "I was born in 2005.",
-              "vi": "Mình sinh vào {{năm::lav}} hai {{ngàn lẻ::yellow}} năm."
+              "vi": "Mình sinh vào năm hai {{ngàn lẻ::yellow}} năm."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Thanh was born in September, 2003.",
-              "vi": "Thanh sinh vào {{tháng::blue}} Chín, {{năm::lav}} hai {{ngàn lẻ::yellow}} ba."
+              "vi": "Thanh sinh vào tháng Chín, năm hai {{ngàn lẻ::yellow}} ba."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Giang was born on the 17th of June, 2009",
-              "vi": "Giang sinh vào {{ngày::pink}} mười bảy {{tháng::blue}} Sáu, {{năm::lav}} hai {{ngàn lẻ::yellow}} chín."
+              "vi": "Giang sinh vào ngày mười bảy tháng Sáu, năm hai {{ngàn lẻ::yellow}} chín."
             }
           ]
         }

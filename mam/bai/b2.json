@@ -44,8 +44,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{go to work::green}}.",
-              "vi": "{{Mình::yellow}} {{đi làm::green}}."
+              "en": "I {{go to work::green}}.",
+              "vi": "Mình {{đi làm::green}}."
             },
             {
               "type": "teach",
@@ -61,8 +61,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{go to school::green}}.",
-              "vi": "{{Mình::yellow}} {{đi học::green}}."
+              "en": "I {{go to school::green}}.",
+              "vi": "Mình {{đi học::green}}."
             },
             {
               "type": "teach",
@@ -78,8 +78,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{go to work::green}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{đi làm::green}}."
+              "en": "{{Today::blue}}, I go to work.",
+              "vi": "{{Hôm nay::blue}} mình đi làm."
             },
             {
               "type": "teach",
@@ -93,14 +93,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{don’t::pink}} {{go to work::green}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{đi làm::green}}."
+              "en": "Today, I {{don’t::pink}} go to work.",
+              "vi": "Hôm nay mình {{không::pink}} đi làm."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{don’t::pink}} {{go to school::green}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{đi học::green}}."
+              "en": "Today, I {{don’t::pink}} go to school.",
+              "vi": "Hôm nay mình {{không::pink}} đi học."
             },
             {
               "type": "teach",
@@ -116,8 +116,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{hang out::green}}.",
-              "vi": "{{Hôm nay::blue}}, {{mình::yellow}} {{đi chơi::green}}."
+              "en": "Today, I {{hang out::green}}.",
+              "vi": "Hôm nay, mình {{đi chơi::green}}."
             },
             {
               "type": "teach",
@@ -133,8 +133,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{I::yellow}} {{didn’t::pink}} {{hang out::green}}.",
-              "vi": "{{Hôm qua::blue}}, {{mình::yellow}} {{không::pink}} {{đi chơi::green}}."
+              "en": "{{Yesterday::blue}}, I didn’t hang out.",
+              "vi": "{{Hôm qua::blue}}, mình không đi chơi."
             },
             {
               "type": "teach",
@@ -150,8 +150,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{eat out::green}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{đi ăn::green}}."
+              "en": "Today, I {{eat out::green}}.",
+              "vi": "Hôm nay mình {{đi ăn::green}}."
             },
             {
               "type": "teach",
@@ -167,8 +167,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}} {{I::yellow}} {{eat out::green}}, {{but::lav}} {{yesterday::blue}} {{I::yellow}} {{didn’t::pink}} {{eat out::green}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{đi ăn::green}} {{nhưng::lav}} {{hôm qua::blue}} {{mình::yellow}} {{không::pink}} {{đi ăn::green}}."
+              "en": "Today I eat out, {{but::lav}} yesterday I didn’t eat out.",
+              "vi": "Hôm nay mình đi ăn {{nhưng::lav}} hôm qua mình không đi ăn."
             },
             {
               "type": "teach",
@@ -184,14 +184,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Tomorrow::blue}}, {{I::yellow}} {{won’t::pink}} {{eat out::green}}.",
-              "vi": "{{Ngày mai::blue}} {{mình::yellow}} {{không::pink}} {{đi ăn::green}}."
+              "en": "{{Tomorrow::blue}}, I won’t eat out.",
+              "vi": "{{Ngày mai::blue}} mình không đi ăn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Tomorrow::blue}}, {{I::yellow}} will {{go to work::green}}.",
-              "vi": "{{Ngày mai::blue}} {{mình::yellow}} {{đi làm::green}}."
+              "en": "{{Tomorrow::blue}}, I will go to work.",
+              "vi": "{{Ngày mai::blue}} mình đi làm."
             },
             {
               "type": "teach",
@@ -207,8 +207,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Tomorrow::blue}}, {{I::yellow}} will {{go traveling::green}}.",
-              "vi": "{{Ngày mai::blue}} {{mình::yellow}} {{đi du lịch::green}}."
+              "en": "Tomorrow, I will {{go traveling::green}}.",
+              "vi": "Ngày mai mình {{đi du lịch::green}}."
             },
             {
               "type": "teach",
@@ -224,8 +224,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Tomorrow::blue}}, {{I::yellow}} will {{eat out::green}} {{with friends::lav}}.",
-              "vi": "{{Ngày mai::blue}} {{mình::yellow}} {{đi ăn::green}} {{với bạn::lav}}."
+              "en": "Tomorrow, I will eat out {{with friends::lav}}.",
+              "vi": "Ngày mai mình đi ăn {{với bạn::lav}}."
             },
             {
               "type": "teach",
@@ -241,20 +241,20 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{I::yellow}} {{went out for a coffee::green}} {{with friends::lav}}.",
-              "vi": "{{Hôm qua::blue}} {{mình::yellow}} {{đi cà phê::green}} {{với bạn::lav}}."
+              "en": "Yesterday, I {{went out for a coffee::green}} with friends.",
+              "vi": "Hôm qua mình {{đi cà phê::green}} với bạn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}} {{I::yellow}} {{don’t::pink}} {{go for a coffee::green}}, {{but::lav}} {{I::yellow}} {{eat out::green}} {{with friends::lav}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{đi cà phê::green}}, {{nhưng::lav}} {{mình::yellow}} {{đi ăn::green}} {{với bạn::lav}}."
+              "en": "Today I don’t {{go for a coffee::green}}, but I eat out with friends.",
+              "vi": "Hôm nay mình không {{đi cà phê::green}}, nhưng mình đi ăn với bạn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}} {{I::yellow}} {{didn’t::pink}} {{go to work::green}}. {{I::yellow}} {{went traveling::green}}.",
-              "vi": "{{Hôm qua::blue}} {{mình::yellow}} {{không::pink}} {{đi làm::green}}. {{Hôm qua::blue}} {{mình::yellow}} {{đi du lịch::green}}."
+              "en": "Yesterday I didn’t go to work. I went traveling.",
+              "vi": "Hôm qua mình không đi làm. Hôm qua mình đi du lịch."
             }
           ]
         }
@@ -325,14 +325,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Do::pink}} {{you::yellow}} {{work::green}}?",
-              "vi": "{{Bạn::yellow}} {{có::pink}} {{đi làm::green}} {{không::pink}}?"
+              "en": "{{Do::pink}} you work?",
+              "vi": "Bạn {{có::pink}} đi làm {{không::pink}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{do::pink}} {{you::yellow}} {{hang out::green}} {{with friends::lav}}?",
-              "vi": "{{Hôm nay::blue}} {{bạn::yellow}} {{có::pink}} {{đi chơi::green}} {{với bạn::lav}} {{không::pink}}?"
+              "en": "Today, {{do::pink}} you hang out with friends?",
+              "vi": "Hôm nay bạn {{có::pink}} đi chơi với bạn {{không::pink}}?"
             },
             {
               "type": "teach",
@@ -346,8 +346,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yes::pink}}. {{Today::blue}} {{I::yellow}} {{go for a coffee::green}} {{with friends::lav}}.",
-              "vi": "{{Có::pink}}. {{Hôm nay::blue}} {{mình::yellow}} {{đi cà phê::green}} {{với bạn::lav}}."
+              "en": "{{Yes::pink}}. Today I go for a coffee with friends.",
+              "vi": "{{Có::pink}}. Hôm nay mình đi cà phê với bạn."
             },
             {
               "type": "teach",
@@ -363,14 +363,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{did::pink}} {{you::yellow}} {{go to the market::green}}?",
-              "vi": "{{Hôm qua::blue}} {{bạn::yellow}} {{có::pink}} {{đi chợ::green}} {{không::pink}}?"
+              "en": "Yesterday, did you {{go to the market::green}}?",
+              "vi": "Hôm qua bạn có {{đi chợ::green}} không?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yes::pink}}. {{Yesterday::blue}} {{I::yellow}} {{went to the market::green}}.",
-              "vi": "{{Có::pink}}. {{Hôm qua::blue}} {{mình::yellow}} {{đi chợ::green}}."
+              "en": "Yes. Yesterday I {{went to the market::green}}.",
+              "vi": "Có. Hôm qua mình {{đi chợ::green}}."
             },
             {
               "type": "teach",
@@ -384,20 +384,20 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{No::pink}}. {{Today::blue}} {{I::yellow}} {{go to school::green}}.",
-              "vi": "{{Không::pink}}. {{Hôm nay::blue}} {{mình::yellow}} {{đi học::green}}."
+              "en": "{{No::pink}}. Today I go to school.",
+              "vi": "{{Không::pink}}. Hôm nay mình đi học."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Tomorrow::blue}}, {{will::pink}} {{you::yellow}} {{eat out::green}}?",
-              "vi": "{{Ngày mai::blue}} {{bạn::yellow}} {{có::pink}} {{đi ăn::green}} {{không::pink}}?"
+              "en": "Tomorrow, will you eat out?",
+              "vi": "Ngày mai bạn có đi ăn {{không::pink}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{No::pink}}. {{Tomorrow::blue}} {{I::yellow}} will {{go traveling::green}}.",
-              "vi": "{{Không::pink}}. {{Ngày mai::blue}} {{mình::yellow}} {{đi du lịch::green}}."
+              "en": "{{No::pink}}. Tomorrow I will go traveling.",
+              "vi": "{{Không::pink}}. Ngày mai mình đi du lịch."
             }
           ]
         }
@@ -444,20 +444,20 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{work::green}} {{at::pink}} the {{office::lav}}.",
-              "vi": "{{Mình::yellow}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
+              "en": "I {{work::green}} {{at::pink}} the {{office::lav}}.",
+              "vi": "Mình {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Do::pink}} {{you::yellow}} {{work::green}} {{at::pink}} the {{office::lav}}?",
-              "vi": "{{Bạn::yellow}} {{có::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}} {{không::pink}}?"
+              "en": "Do you {{work::green}} {{at::pink}} the {{office::lav}}?",
+              "vi": "Bạn có {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}} không?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{No::pink}}. {{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}.",
-              "vi": "{{Không::pink}}. {{Mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
+              "en": "No. I don’t {{work::green}} {{at::pink}} the {{office::lav}}.",
+              "vi": "Không. Mình không {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
             },
             {
               "type": "teach",
@@ -473,14 +473,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{do::pink}} {{you::yellow}} {{work::green}} {{at::pink}} {{home::lav}}?",
-              "vi": "{{Hôm nay::blue}} {{bạn::yellow}} {{có::pink}} {{làm việc::green}} {{ở::pink}} {{nhà::lav}} {{không::pink}}?"
+              "en": "Today, do you work at {{home::lav}}?",
+              "vi": "Hôm nay bạn có làm việc ở {{nhà::lav}} không?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{No::pink}}. {{Today::blue}}, {{I::yellow}} {{don’t::pink}} {{work::green}} {{at::pink}} {{home::lav}}. {{I::yellow}} {{work::green}} {{at::pink}} the {{office::lav}}.",
-              "vi": "{{Không::pink}}. {{Hôm nay::blue}} {{mình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{nhà::lav}}. {{Mình::yellow}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}."
+              "en": "No. Today, I don’t work at {{home::lav}}. I work at the office.",
+              "vi": "Không. Hôm nay mình không làm việc ở {{nhà::lav}}. Mình làm việc ở văn phòng."
             },
             {
               "type": "teach",
@@ -510,8 +510,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{brother Phong::yellow}} {{didn’t::pink}} {{hang out::green}} {{with friends::lav}}, {{brother Phong::yellow}} {{was at::pink}} {{home::lav}}.",
-              "vi": "{{Hôm qua::blue}} {{anh Phong::yellow}} {{không::pink}} {{đi chơi::green}} {{với bạn::lav}}, {{anh Phong::yellow}} {{ở::pink}} {{nhà::lav}}."
+              "en": "Yesterday, {{brother Phong::yellow}} didn’t hang out with friends, brother Phong was at home.",
+              "vi": "Hôm qua {{anh Phong::yellow}} không đi chơi với bạn, anh Phong ở nhà."
             },
             {
               "type": "teach",
@@ -527,8 +527,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{go for a coffee::green}} {{and::lav}} {{eat out::green}} {{with friends::lav}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{đi cà phê::green}} {{và::lav}} {{đi ăn::green}} {{với bạn::lav}}."
+              "en": "Today, I go for a coffee {{and::lav}} eat out with friends.",
+              "vi": "Hôm nay mình đi cà phê {{và::lav}} đi ăn với bạn."
             },
             {
               "type": "teach",
@@ -544,8 +544,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{brother Nam::yellow}} {{wasn’t at::pink}} the {{office::lav}}. {{Brother Nam::yellow}} {{was at::pink}} the {{hospital::lav}}.",
-              "vi": "{{Hôm qua::blue}} {{anh Nam::yellow}} {{không ở::pink}} {{văn phòng::lav}}. {{Anh Nam::yellow}} {{ở::pink}} {{bệnh viện::lav}}."
+              "en": "Yesterday, {{brother Nam::yellow}} {{wasn’t at::pink}} the office. Brother Nam was at the {{hospital::lav}}.",
+              "vi": "Hôm qua {{anh Nam::yellow}} {{không ở::pink}} văn phòng. Anh Nam ở {{bệnh viện::lav}}."
             },
             {
               "type": "teach",
@@ -561,8 +561,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Bình::yellow}} {{doesn’t::pink}} {{work::green}} {{at::pink}} the {{office::lav}}. {{Sister Bình::yellow}} {{works::green}} {{at::pink}} the {{supermarket::lav}}.",
-              "vi": "{{Chị Bình::yellow}} {{không::pink}} {{làm việc::green}} {{ở::pink}} {{văn phòng::lav}}. {{Chị Bình::yellow}} {{làm việc::green}} {{ở::pink}} {{siêu thị::lav}}."
+              "en": "{{Sister Bình::yellow}} doesn’t work at the office. Sister Bình works at the {{supermarket::lav}}.",
+              "vi": "{{Chị Bình::yellow}} không làm việc ở văn phòng. Chị Bình làm việc ở {{siêu thị::lav}}."
             },
             {
               "type": "teach",
@@ -578,8 +578,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Tomorrow::blue}}, {{sister Nga::yellow}} {{won’t::pink}} {{eat out::green}}. {{Sister Nga::yellow}} will {{go to the market::green}} {{and::lav}} {{cook::green}} {{at::pink}} {{home::lav}}.",
-              "vi": "{{Ngày mai::blue}}, {{chị Nga::yellow}} {{không::pink}} {{đi ăn::green}}. {{Chị Nga::yellow}} {{đi chợ::green}} {{và::lav}} {{nấu cơm::green}} {{ở::pink}} {{nhà::lav}}."
+              "en": "Tomorrow, {{sister Nga::yellow}} won’t eat out. Sister Nga will go to the market and {{cook::green}} at home.",
+              "vi": "Ngày mai, {{chị Nga::yellow}} không đi ăn. Chị Nga đi chợ và {{nấu cơm::green}} ở nhà."
             }
           ]
         }

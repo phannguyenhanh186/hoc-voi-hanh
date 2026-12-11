@@ -26,7 +26,7 @@
               "type": "teach",
               "noNum": true,
               "en": "0",
-              "vi": "{{Không::pink}}"
+              "vi": "Không"
             },
             {
               "type": "teach",
@@ -161,7 +161,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Five cups of orange juice",
-              "vi": "Năm {{ly::lav}} nước ép cam"
+              "vi": "Năm ly nước ép cam"
             },
             {
               "type": "teach",
@@ -178,7 +178,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Six cups of apple juice",
-              "vi": "Sáu {{ly::lav}} nước ép táo"
+              "vi": "Sáu ly nước ép táo"
             }
           ]
         }
@@ -222,49 +222,49 @@
               "type": "teach",
               "noNum": true,
               "en": "20",
-              "vi": "{{Hai::lav}} {{mươi::pink}}"
+              "vi": "Hai {{mươi::pink}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "30",
-              "vi": "{{Ba::lav}} {{mươi::pink}}"
+              "vi": "Ba mươi"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "40",
-              "vi": "{{Bốn::lav}} {{mươi::pink}}"
+              "vi": "Bốn mươi"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "50",
-              "vi": "{{Năm::lav}} {{mươi::pink}}"
+              "vi": "Năm mươi"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "60",
-              "vi": "{{Sáu::lav}} {{mươi::pink}}"
+              "vi": "Sáu mươi"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "70",
-              "vi": "{{Bảy::lav}} {{mươi::pink}}"
+              "vi": "Bảy mươi"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "80",
-              "vi": "{{Tám::lav}} {{mươi::pink}}"
+              "vi": "Tám mươi"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "90",
-              "vi": "{{Chín::lav}} {{mươi::pink}}"
+              "vi": "Chín mươi"
             },
             {
               "type": "teach",
@@ -281,31 +281,31 @@
               "type": "teach",
               "noNum": true,
               "en": "1,000",
-              "vi": "{{Một::lav}} {{ngàn::green}}"
+              "vi": "Một {{ngàn::green}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "3,000",
-              "vi": "{{Ba::lav}} {{ngàn::green}}"
+              "vi": "Ba {{ngàn::green}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "10,000",
-              "vi": "{{Mười::lav}} {{ngàn::green}}"
+              "vi": "Mười {{ngàn::green}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "40,000",
-              "vi": "{{Bốn::lav}} {{mươi::pink}} {{ngàn::green}}"
+              "vi": "Bốn mươi {{ngàn::green}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "70,000",
-              "vi": "{{Bảy::lav}} {{mươi::pink}} {{ngàn::green}}"
+              "vi": "Bảy mươi {{ngàn::green}}"
             }
           ]
         }
@@ -559,7 +559,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have seven cups of black coffee?",
-              "vi": "{{Cho::pink}} mình bảy ly cà phê."
+              "vi": "Cho mình bảy ly cà phê."
             },
             {
               "type": "teach",
@@ -576,7 +576,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have eight spoons?",
-              "vi": "{{Cho::pink}} mình tám cái muỗng."
+              "vi": "Cho mình tám cái muỗng."
             },
             {
               "type": "teach",
@@ -593,7 +593,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have ten pairs of chopsticks?",
-              "vi": "{{Cho::pink}} mình mười đôi đũa."
+              "vi": "Cho mình mười đôi đũa."
             }
           ]
         }
@@ -637,25 +637,25 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have one more cup of apple juice?",
-              "vi": "{{Cho::pink}} mình {{thêm::lav}} một ly nước ép táo."
+              "vi": "Cho mình {{thêm::lav}} một ly nước ép táo."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have four more spoons?",
-              "vi": "{{Cho::pink}} mình {{thêm::lav}} bốn cái muỗng."
+              "vi": "Cho mình thêm bốn cái muỗng."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have two more pairs of chopsticks?",
-              "vi": "{{Cho::pink}} mình {{thêm::lav}} hai đôi đũa."
+              "vi": "Cho mình thêm hai đôi đũa."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have three more cups of orange juice?",
-              "vi": "{{Cho::pink}} mình {{thêm::lav}} ba ly nước ép cam."
+              "vi": "Cho mình thêm ba ly nước ép cam."
             },
             {
               "type": "teach",
@@ -672,19 +672,19 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have more ice?",
-              "vi": "{{Cho::pink}} mình {{thêm::lav}} đá."
+              "vi": "Cho mình thêm đá."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have five more cups of iced milk coffee?",
-              "vi": "{{Cho::pink}} mình {{thêm::lav}} năm ly cà phê sữa đá."
+              "vi": "Cho mình thêm năm ly cà phê sữa đá."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have two more iced tea?",
-              "vi": "{{Cho::pink}} mình {{thêm::lav}} hai ly trà đá."
+              "vi": "Cho mình thêm hai ly trà đá."
             },
             {
               "type": "teach",
@@ -701,13 +701,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have two bowls of hot beef rice?",
-              "vi": "{{Cho::pink}} mình hai tô cơm thịt bò nóng."
+              "vi": "Cho mình hai tô cơm thịt bò nóng."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have six cups of hot water?",
-              "vi": "{{Cho::pink}} mình sáu ly nước nóng."
+              "vi": "Cho mình sáu ly nước nóng."
             }
           ]
         }
@@ -762,13 +762,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have one bowl of phở, a little chicken",
-              "vi": "Cho mình một tô phở {{ít::pink}} thịt gà."
+              "vi": "Cho mình một tô phở ít thịt gà."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have two cups of coffee, a little milk",
-              "vi": "Cho mình hai ly cà phê {{ít::pink}} sữa."
+              "vi": "Cho mình hai ly cà phê ít sữa."
             },
             {
               "type": "teach",
@@ -780,7 +780,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have three cups of tea, a lot of ice.",
-              "vi": "Cho mình ba ly trà {{nhiều::lav}} đá."
+              "vi": "Cho mình ba ly trà nhiều đá."
             },
             {
               "type": "teach",
@@ -803,13 +803,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have two more cups of coffee, a little sugar and a little ice",
-              "vi": "Cho mình thêm hai ly cà phê {{ít::pink}} đường và {{ít::pink}} đá."
+              "vi": "Cho mình thêm hai ly cà phê ít đường và ít đá."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have one cup of black coffee, a little sugar and a lot of ice.",
-              "vi": "Cho mình một ly cà phê đen {{ít::pink}} đường và {{nhiều::lav}} đá."
+              "vi": "Cho mình một ly cà phê đen ít đường và nhiều đá."
             },
             {
               "type": "teach",
@@ -826,13 +826,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have three bowls of beef rice noodle, less spicy.",
-              "vi": "Cho mình ba tô bún bò {{ít::pink}} cay."
+              "vi": "Cho mình ba tô bún bò ít cay."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have four bowls of rice, a lot of chicken, less spicy",
-              "vi": "Cho mình bốn tô cơm {{nhiều::lav}} gà {{ít::pink}} cay."
+              "vi": "Cho mình bốn tô cơm nhiều gà ít cay."
             }
           ]
         }
@@ -876,13 +876,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I have one cup of milk coffee, a lot of sugar and can I pay.",
-              "vi": "{{Cho::lav}} mình một ly cà phê sữa nhiều đường và {{cho::lav}} mình {{tính tiền::pink}}."
+              "vi": "Cho mình một ly cà phê sữa nhiều đường và cho mình {{tính tiền::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I have two more bowls of beef phở and can I pay?",
-              "vi": "{{Cho::lav}} mình thêm hai tô phở bò và {{cho::lav}} mình {{tính tiền::pink}}."
+              "vi": "Cho mình thêm hai tô phở bò và cho mình tính tiền."
             },
             {
               "type": "grammarNote",
@@ -921,8 +921,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yours::green}} is {{90,000::lav}} {{dong::blue}}.",
-              "vi": "{{Của anh/chị::green}} {{chín mươi ngàn::lav}} {{đồng::blue}}."
+              "en": "Yours is {{90,000::lav}} dong.",
+              "vi": "Của anh/chị {{chín mươi ngàn::lav}} đồng."
             },
             {
               "type": "grammarNote",
@@ -961,14 +961,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "Can I pay? {{How much money::pink}} is {{mine::green}}?",
-              "vi": "Cho mình tính tiền. {{Của::green}} mình {{bao nhiêu tiền::pink}}?"
+              "en": "Can I pay? How much money is mine?",
+              "vi": "Cho mình tính tiền. Của mình bao nhiêu tiền?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yours::green}} is {{20,000::lav}} {{dong::blue}}.",
-              "vi": "{{Của anh/chị::green}} {{hai mươi ngàn::lav}} {{đồng::blue}}."
+              "en": "Yours is {{20,000::lav}} dong.",
+              "vi": "Của anh/chị {{hai mươi ngàn::lav}} đồng."
             },
             {
               "type": "teach",
@@ -980,19 +980,19 @@
               "type": "teach",
               "noNum": true,
               "en": "Can I {{pay by cash::pink}}",
-              "vi": "{{Cho::lav}} mình {{trả bằng tiền mặt::pink}}."
+              "vi": "Cho mình {{trả bằng tiền mặt::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Pay::pink}} {{by::green}} {{card::blue}}",
-              "vi": "{{Trả::pink}} {{bằng::green}} {{thẻ::blue}}."
+              "en": "Pay by {{card::blue}}",
+              "vi": "Trả bằng {{thẻ::blue}}."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Can I {{pay by card::pink}}",
-              "vi": "{{Cho::lav}} mình {{trả bằng thẻ::pink}}."
+              "vi": "Cho mình {{trả bằng thẻ::pink}}."
             }
           ]
         }

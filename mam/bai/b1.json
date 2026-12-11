@@ -127,13 +127,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say hi to a waiter in a cafe?",
-              "vi": "{{Chào::pink}} {{bạn::yellow}}."
+              "vi": "{{Chào::pink}} bạn."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say hi to a passer-by before asking them for help?",
-              "vi": "{{Chào::pink}} {{bạn::yellow}}."
+              "vi": "{{Chào::pink}} bạn."
             },
             {
               "type": "teach",
@@ -210,7 +210,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say hi to a man who you guess is at least a year older than you?",
-              "vi": "{{Chào::pink}} {{anh::blue}}."
+              "vi": "Chào {{anh::blue}}."
             },
             {
               "type": "teach",
@@ -225,7 +225,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say goodbye to a woman who is 5 years older than you?",
-              "vi": "{{Chào::pink}} {{chị::pink}}."
+              "vi": "{{Chào::pink}} chị."
             },
             {
               "type": "teach",
@@ -302,7 +302,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say goodbye to someone who is 3 years younger than you?",
-              "vi": "{{Chào::pink}} {{em::yellow}}."
+              "vi": "Chào {{em::yellow}}."
             },
             {
               "type": "teach",
@@ -359,13 +359,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How to ask “How are you?” and the other person is someone who is younger than you?",
-              "vi": "{{em::yellow}} {{khoẻ::green}} {{không::pink}}?"
+              "vi": "Em {{khoẻ::green}} {{không::pink}}?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to ask “How are you?” and the other person is one of your peers?",
-              "vi": "{{bạn::yellow}} {{khoẻ::green}} {{không::pink}}?"
+              "vi": "Bạn {{khoẻ::green}} {{không::pink}}?"
             },
             {
               "type": "teach",
@@ -399,13 +399,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say “I’m good” to a person who is older than you?",
-              "vi": "{{Em::yellow}} {{khoẻ::green}}."
+              "vi": "Em {{khoẻ::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say “I’m good” to a person who is younger than you?",
-              "vi": "{{Anh::blue}} / {{Chị::pink}} {{khoẻ::green}}."
+              "vi": "Anh / Chị {{khoẻ::green}}."
             },
             {
               "type": "teach",
@@ -439,13 +439,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say “I’m fine. How about you?”, and the other person is a woman older than you?",
-              "vi": "{{Em::yellow}} {{khoẻ::green}}. {{Còn::yellow}} {{chị::pink}}?"
+              "vi": "Em khoẻ. {{Còn::yellow}} chị?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say “I’m fine. How about you?”, and the other person is a man older than you?",
-              "vi": "{{Em::yellow}} {{khoẻ::green}}. {{Còn::yellow}} {{anh::blue}}?"
+              "vi": "Em khoẻ. {{Còn::yellow}} anh?"
             },
             {
               "type": "teach",
@@ -479,13 +479,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say “I’m fine. Thank you.”, and the other person is someone who you assume to be around your age?",
-              "vi": "{{Mình::yellow}} {{khoẻ::green}}. {{Cám ơn::green}} {{bạn::yellow}}."
+              "vi": "Mình khoẻ. {{Cám ơn::green}} bạn."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say “I’m fine. Thank you.”, and the other person is someone who is younger than you?",
-              "vi": "{{Anh::blue}} / {{Chị::pink}} {{khoẻ::green}}. {{Cám ơn::green}} {{em::yellow}}."
+              "vi": "Anh / Chị khoẻ. {{Cám ơn::green}} em."
             },
             {
               "type": "teach",
@@ -519,7 +519,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How to ask for the name of a person who you think is around your age?",
-              "vi": "{{Bạn::yellow}} {{tên là gì::pink}}?"
+              "vi": "Bạn {{tên là gì::pink}}?"
             },
             {
               "type": "teach",
@@ -553,13 +553,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How to say “Sorry, what’s your name?”, and the other person is a man who looks older than you?",
-              "vi": "{{Xin lỗi::yellow}}, {{anh::blue}} {{tên là gì::pink}}?"
+              "vi": "{{Xin lỗi::yellow}}, anh tên là gì?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say “Sorry, what’s your name?”, and the other person is a woman who looks older than you?",
-              "vi": "{{Xin lỗi::yellow}}, {{chị::pink}} {{tên là gì::pink}}?"
+              "vi": "{{Xin lỗi::yellow}}, chị tên là gì?"
             }
           ]
         }
@@ -615,25 +615,25 @@
               "type": "teach",
               "noNum": true,
               "en": "Let’s use the name Linh as an example. How to say “My name’s Linh”, and you’re assuming you’re at the same age as the other person?",
-              "vi": "{{Mình::yellow}} {{tên là::pink}} Linh."
+              "vi": "Mình {{tên là::pink}} Linh."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say “My name’s Linh. And you?”, and the other person is younger than you?",
-              "vi": "{{Anh::blue}} / {{Chị::pink}} {{tên là::pink}} Linh. {{Còn::yellow}} {{em::yellow}}?"
+              "vi": "Anh / Chị {{tên là::pink}} Linh. Còn em?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say “My name’s Linh. And you?”, and the other person is older than you?",
-              "vi": "{{Em::yellow}} {{tên là::pink}} Linh. {{Còn::yellow}} {{anh::blue}} / {{chị::pink}}?"
+              "vi": "Em {{tên là::pink}} Linh. Còn anh / chị?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How to say “My name’s Linh. And you?”, and the other person is at the same age as you?",
-              "vi": "{{Mình::yellow}} {{tên là::pink}} Linh. {{Còn::yellow}} {{bạn::yellow}}?"
+              "vi": "Mình {{tên là::pink}} Linh. Còn bạn?"
             },
             {
               "type": "teach",
@@ -685,7 +685,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Say “I’m a teacher” as if you’re talking to a person older than you.",
-              "vi": "{{Em::yellow}} {{là::pink}} {{giáo viên::green}}."
+              "vi": "Em {{là::pink}} {{giáo viên::green}}."
             },
             {
               "type": "teach",
@@ -702,7 +702,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Say “I’m an engineer” as if you’re talking to a peer.",
-              "vi": "{{Mình::yellow}} {{là::pink}} {{kỹ sư::green}}."
+              "vi": "Mình là {{kỹ sư::green}}."
             },
             {
               "type": "teach",
@@ -719,7 +719,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Say “I’m a doctor. And you?” as if you’re talking to a person younger than you.",
-              "vi": "{{Anh::blue}} / {{Chị::pink}} {{là::pink}} {{bác sĩ::green}}. {{Còn::yellow}} {{em::yellow}}?"
+              "vi": "Anh / Chị là {{bác sĩ::green}}. Còn em?"
             },
             {
               "type": "teach",
@@ -736,7 +736,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Say “I’m an office worker. How about you?” to someone you just met and you assume they’re around your age.",
-              "vi": "{{Mình::yellow}} {{là::pink}} {{nhân viên văn phòng::green}}. {{Còn::yellow}} {{bạn::yellow}}?"
+              "vi": "Mình là {{nhân viên văn phòng::green}}. Còn bạn?"
             }
           ]
         }

@@ -58,13 +58,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Vietnamese language",
-              "vi": "{{tiếng::lav}} Việt / {{tiếng::lav}} Việt Nam"
+              "vi": "{{tiếng::lav}} Việt / tiếng Việt Nam"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "English language",
-              "vi": "{{tiếng::lav}} Anh"
+              "vi": "tiếng Anh"
             },
             {
               "type": "teach",
@@ -81,13 +81,13 @@
               "type": "teach",
               "noNum": true,
               "en": "I know how to speak Chinese.",
-              "vi": "Mình {{biết::pink}} {{nói::blue}} {{tiếng::lav}} Trung Quốc."
+              "vi": "Mình biết {{nói::blue}} tiếng Trung Quốc."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My father knows how to speak French.",
-              "vi": "Ba của mình {{biết::pink}} {{nói::blue}} {{tiếng::lav}} Pháp."
+              "vi": "Ba của mình biết {{nói::blue}} tiếng Pháp."
             },
             {
               "type": "teach",
@@ -104,7 +104,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Sister Chi knows how to swim.",
-              "vi": "Chị Chi {{biết::pink}} {{bơi::green}}."
+              "vi": "Chị Chi biết {{bơi::green}}."
             },
             {
               "type": "teach",
@@ -126,7 +126,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Brother Nam knows how to play football.",
-              "vi": "Anh Nam {{biết::pink}} {{chơi::green}} {{bóng đá::pink}}."
+              "vi": "Anh Nam biết {{chơi::green}} {{bóng đá::pink}}."
             },
             {
               "type": "teach",
@@ -143,7 +143,7 @@
               "type": "teach",
               "noNum": true,
               "en": "My younger sister doesn't know how to play badminton.",
-              "vi": "Em gái của mình {{không::blue}} {{biết::pink}} {{chơi::green}} {{cầu lông::pink}}."
+              "vi": "Em gái của mình không biết chơi {{cầu lông::pink}}."
             },
             {
               "type": "teach",
@@ -158,13 +158,13 @@
               "type": "teach",
               "noNum": true,
               "en": "I know Linh's mother.",
-              "vi": "Mình {{biết::pink}} mẹ của Linh."
+              "vi": "Mình biết mẹ của Linh."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I know this food stall.",
-              "vi": "Mình {{biết::pink}} quán ăn này."
+              "vi": "Mình biết quán ăn này."
             }
           ]
         }
@@ -193,19 +193,19 @@
               "type": "teach",
               "noNum": true,
               "en": "Do you know how to speak Japanese?",
-              "vi": "Bạn {{có::lav}} {{biết::pink}} nói tiếng Nhật Bản {{không::blue}}?"
+              "vi": "Bạn có biết nói tiếng Nhật Bản không?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Do you know singer Lệ Quyên?",
-              "vi": "Bạn {{có::lav}} {{biết::pink}} ca sĩ Lệ Quyên {{không::blue}}?"
+              "vi": "Bạn có biết ca sĩ Lệ Quyên không?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Yes, I know. Lệ Quyên is very famous in Vietnam.",
-              "vi": "{{Có::lav}}, mình {{biết::pink}}. Lệ Quyên rất nổi tiếng ở Việt Nam."
+              "vi": "Có, mình biết. Lệ Quyên rất nổi tiếng ở Việt Nam."
             },
             {
               "type": "teach",
@@ -227,7 +227,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Do you know how to play piano?",
-              "vi": "Bạn {{có::lav}} {{biết::pink}} chơi đàn pi-a-nô {{không::blue}}?"
+              "vi": "Bạn có biết chơi đàn pi-a-nô không?"
             },
             {
               "type": "teach",
@@ -249,13 +249,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Does sister Mai know how to play guitar",
-              "vi": "Chị Mai {{có::lav}} {{biết::pink}} chơi đàn ghi-ta {{không::blue}}?"
+              "vi": "Chị Mai có biết chơi đàn ghi-ta không?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "No. Sister Mai doesn't know how to play guitar, but she knows how to play piano",
-              "vi": "{{Không::blue}}. Chị Mai {{không::blue}} {{biết::pink}} chơi đàn ghi-ta, nhưng chị ấy {{biết::pink}} chơi đàn pi-a-nô."
+              "vi": "Không. Chị Mai không biết chơi đàn ghi-ta, nhưng chị ấy biết chơi đàn pi-a-nô."
             },
             {
               "type": "teach",
@@ -277,13 +277,13 @@
               "type": "teach",
               "noNum": true,
               "en": "I don't know the way here.",
-              "vi": "Mình {{không::blue}} {{biết::pink}} {{đường::pink}} {{ở đây::blue}}."
+              "vi": "Mình không biết {{đường::pink}} {{ở đây::blue}}."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Do you know the way to the airport?",
-              "vi": "Bạn {{có::lav}} {{biết::pink}} {{đường::pink}} tới sân bay {{không::blue}}?"
+              "vi": "Bạn có biết {{đường::pink}} tới sân bay không?"
             },
             {
               "type": "teach",
@@ -300,13 +300,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Do you know the way to district One",
-              "vi": "Bạn {{có::lav}} {{biết::pink}} {{đường::pink}} tới {{quận::pink}} Một {{không::blue}}?"
+              "vi": "Bạn có biết đường tới {{quận::pink}} Một không?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Do you know where the Khánh Hội street is?",
-              "vi": "Bạn {{có::lav}} {{biết::pink}} {{đường::pink}} Khánh Hội ở đâu {{không::blue}}?"
+              "vi": "Bạn có biết đường Khánh Hội ở đâu không?"
             },
             {
               "type": "teach",
@@ -318,7 +318,7 @@
               "type": "teach",
               "noNum": true,
               "en": "No. Khánh Hội street is in District Four.",
-              "vi": "{{Không::blue}}. Đường Khánh Hội ở quận Tư."
+              "vi": "Không. Đường Khánh Hội ở quận Tư."
             }
           ]
         }
@@ -374,19 +374,19 @@
               "type": "teach",
               "noNum": true,
               "en": "How long have you been in Vietnam?",
-              "vi": "Bạn ở Việt Nam {{bao lâu::pink}} {{rồi::lav}}?"
+              "vi": "Bạn ở Việt Nam {{bao lâu::pink}} rồi?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I've been in Vietnam for six months already.",
-              "vi": "Mình ở Việt Nam sáu tháng {{rồi::lav}}."
+              "vi": "Mình ở Việt Nam sáu tháng rồi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How long has your younger brother been studying English?",
-              "vi": "Em trai của bạn học tiếng Anh {{bao lâu::pink}} {{rồi::lav}}?"
+              "vi": "Em trai của bạn học tiếng Anh bao lâu rồi?"
             },
             {
               "type": "teach",
@@ -403,19 +403,19 @@
               "type": "teach",
               "noNum": true,
               "en": "My younger brother has been studying English for more than five years already.",
-              "vi": "Em trai của mình học tiếng Anh {{hơn::pink}} năm năm {{rồi::lav}}."
+              "vi": "Em trai của mình học tiếng Anh {{hơn::pink}} năm năm rồi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How long have you known Giang?",
-              "vi": "Bạn {{biết::pink}} Giang {{bao lâu::pink}} {{rồi::lav}}?"
+              "vi": "Bạn biết Giang bao lâu rồi?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I've known Giang for more than fifteen years already.",
-              "vi": "Mình {{biết::pink}} Giang {{hơn::pink}} mười lăm năm {{rồi::lav}}."
+              "vi": "Mình biết Giang {{hơn::pink}} mười lăm năm rồi."
             },
             {
               "type": "teach",
@@ -432,7 +432,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Hân is my best friend. I've known Hân for more than eight years already.",
-              "vi": "Hân là {{bạn thân::pink}} của mình. Mình {{biết::pink}} Hân {{hơn::pink}} tám năm {{rồi::lav}}."
+              "vi": "Hân là {{bạn thân::pink}} của mình. Mình biết Hân hơn tám năm rồi."
             }
           ]
         }
@@ -483,19 +483,19 @@
               "type": "teach",
               "noNum": true,
               "en": "My younger brother only knows how to play football.",
-              "vi": "Em trai của mình {{chỉ::pink}} biết chơi bóng đá {{thôi::lav}}."
+              "vi": "Em trai của mình chỉ biết chơi bóng đá thôi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Phong is my best friend. He only knows how to play guitar.",
-              "vi": "Phong là bạn thân của mình. Bạn ấy {{chỉ::pink}} biết chơi đàn ghi-ta {{thôi::lav}}."
+              "vi": "Phong là bạn thân của mình. Bạn ấy chỉ biết chơi đàn ghi-ta thôi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I don't know the way to district Two. I only know the way here.",
-              "vi": "Mình không biết đường tới quận Hai. Mình {{chỉ::pink}} biết đường ở đây {{thôi::lav}}."
+              "vi": "Mình không biết đường tới quận Hai. Mình chỉ biết đường ở đây thôi."
             }
           ]
         }

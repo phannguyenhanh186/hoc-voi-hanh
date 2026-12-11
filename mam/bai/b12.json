@@ -67,13 +67,13 @@
               "type": "teach",
               "noNum": true,
               "en": "I come from France.",
-              "vi": "Mình {{tới từ::lav}} {{Pháp::blue}}."
+              "vi": "Mình {{tới từ::lav}} Pháp."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My younger cousin doesn't come from England.",
-              "vi": "Em họ của mình {{không::blue}} {{tới từ::lav}} {{Anh::pink}}."
+              "vi": "Em họ của mình không {{tới từ::lav}} Anh."
             },
             {
               "type": "teach",
@@ -117,7 +117,7 @@
               "type": "teach",
               "noNum": true,
               "en": "My friend comes from Spain",
-              "vi": "Bạn của mình {{tới từ::lav}} {{Tây Ban Nha::pink}}."
+              "vi": "Bạn của mình tới từ {{Tây Ban Nha::pink}}."
             },
             {
               "type": "teach",
@@ -155,7 +155,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I don't come from Korea. I come from Vietnam.",
-              "vi": "Mình {{không::blue}} {{tới từ::lav}} {{Hàn Quốc::pink}}. Mình {{tới từ::lav}} {{Việt Nam::green}}."
+              "vi": "Mình không tới từ {{Hàn Quốc::pink}}. Mình tới từ {{Việt Nam::green}}."
             },
             {
               "type": "teach",
@@ -195,31 +195,31 @@
               "type": "teach",
               "noNum": true,
               "en": "2 days ago",
-              "vi": "2 ngày {{trước::pink}}."
+              "vi": "2 ngày trước."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "40 minutes ago",
-              "vi": "40 phút {{trước::pink}}."
+              "vi": "40 phút trước."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My aunt and uncle went to Laos 3 years ago.",
-              "vi": "Cô và chú của mình đi Lào 3 năm {{trước::pink}}."
+              "vi": "Cô và chú của mình đi Lào 3 năm trước."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I went traveling to Germany 5 months ago.",
-              "vi": "Mình đi du lịch Đức 5 tháng {{trước::pink}}."
+              "vi": "Mình đi du lịch Đức 5 tháng trước."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I went to the hospital a week ago.",
-              "vi": "Mình đi bệnh viện một tuần {{trước::pink}}."
+              "vi": "Mình đi bệnh viện một tuần trước."
             }
           ]
         }
@@ -252,13 +252,13 @@
               "type": "teach",
               "noNum": true,
               "en": "I am American",
-              "vi": "Mình là {{người::pink}} {{Mỹ::blue}}."
+              "vi": "Mình là người Mỹ."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My aunt's husband is a Chinese person",
-              "vi": "Chồng của cô của mình là {{người::pink}} {{Trung Quốc::blue}}."
+              "vi": "Chồng của cô của mình là người Trung Quốc."
             },
             {
               "type": "teach",
@@ -275,13 +275,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Adele is an English singer",
-              "vi": "Adele là {{ca sĩ::pink}} {{người::lav}} {{Anh::blue}}."
+              "vi": "Adele là {{ca sĩ::pink}} người Anh."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "She is a French singer",
-              "vi": "Cô ấy là {{ca sĩ::pink}} {{người::lav}} {{Pháp::blue}}. / Chị ấy là {{ca sĩ::pink}} {{người::lav}} {{Pháp::blue}}."
+              "vi": "Cô ấy là {{ca sĩ::pink}} người Pháp. / Chị ấy là {{ca sĩ::pink}} người Pháp."
             },
             {
               "type": "teach",
@@ -298,7 +298,7 @@
               "type": "teach",
               "noNum": true,
               "en": "He is a Japanese actor.",
-              "vi": "Anh ấy là {{diễn viên::pink}} {{người::lav}} {{Nhật Bản::blue}}."
+              "vi": "Anh ấy là {{diễn viên::pink}} người Nhật Bản."
             },
             {
               "type": "teach",
@@ -321,13 +321,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Lan Ngọc is a famous Vietnamese actress.",
-              "vi": "Lan Ngọc là diễn viên {{người::lav}} {{Việt Nam::blue}} {{nổi tiếng::pink}}."
+              "vi": "Lan Ngọc là diễn viên người Việt Nam {{nổi tiếng::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "This is a famous Australian actor",
-              "vi": "Đây là diễn viên {{người::lav}} {{Úc::blue}} {{nổi tiếng::pink}}."
+              "vi": "Đây là diễn viên người Úc {{nổi tiếng::pink}}."
             }
           ]
         }
@@ -458,31 +458,31 @@
               "type": "teach",
               "noNum": true,
               "en": "He doesn't come from Spain",
-              "vi": "Anh ấy {{không::pink}} tới từ Tây Ban Nha."
+              "vi": "Anh ấy không tới từ Tây Ban Nha."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Phương is not an actress.",
-              "vi": "Phương {{không phải là::pink}} diễn viên."
+              "vi": "Phương không phải là diễn viên."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Trấn Thành is not a singer",
-              "vi": "Trấn Thành {{không phải là::pink}} ca sĩ."
+              "vi": "Trấn Thành không phải là ca sĩ."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "This year I won't go to Laos",
-              "vi": "Năm nay mình sẽ {{không::pink}} đi Lào."
+              "vi": "Năm nay mình sẽ không đi Lào."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "She is not a French actor.",
-              "vi": "Cô ấy {{không phải là::pink}} diễn viên người Pháp. / Chị ấy {{không phải là::pink}} diễn viên người Pháp."
+              "vi": "Cô ấy không phải là diễn viên người Pháp. / Chị ấy không phải là diễn viên người Pháp."
             }
           ]
         }
@@ -581,7 +581,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Yang is Chinese, right?",
-              "vi": "Yang là người Trung Quốc {{đúng không::pink}}? / Yang là người Trung Quốc {{phải không::pink}}?"
+              "vi": "Yang là người Trung Quốc đúng không? / Yang là người Trung Quốc phải không?"
             },
             {
               "type": "teach",

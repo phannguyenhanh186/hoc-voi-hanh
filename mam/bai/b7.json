@@ -61,13 +61,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Monday",
-              "vi": "{{Thứ::pink}} {{Hai::lav}}"
+              "vi": "{{Thứ::pink}} Hai"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Tuesday",
-              "vi": "{{Thứ::pink}} {{Ba::lav}}"
+              "vi": "{{Thứ::pink}} Ba"
             },
             {
               "type": "grammarNote",
@@ -97,19 +97,19 @@
               "type": "teach",
               "noNum": true,
               "en": "Thursday",
-              "vi": "{{Thứ::pink}} {{Năm::lav}}"
+              "vi": "{{Thứ::pink}} Năm"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Friday",
-              "vi": "{{Thứ::pink}} {{Sáu::lav}}"
+              "vi": "{{Thứ::pink}} Sáu"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Saturday",
-              "vi": "{{Thứ::pink}} {{Bảy::lav}}"
+              "vi": "{{Thứ::pink}} Bảy"
             },
             {
               "type": "grammarNote",
@@ -167,44 +167,44 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{On::pink}} {{Wednesday::lav}}",
-              "vi": "{{Vào::pink}} {{Thứ Tư::lav}}"
+              "en": "On Wednesday",
+              "vi": "Vào Thứ Tư"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I went to work {{on::pink}} {{Tuesday::lav}}.",
-              "vi": "Mình đi làm {{vào::pink}} {{thứ Ba::lav}}."
+              "en": "I went to work on {{Tuesday::lav}}.",
+              "vi": "Mình đi làm vào {{thứ Ba::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I went to the airport {{on::pink}} {{Thursday::lav}}.",
-              "vi": "Mình tới sân bay {{vào::pink}} {{thứ Năm::lav}}."
+              "en": "I went to the airport on {{Thursday::lav}}.",
+              "vi": "Mình tới sân bay vào {{thứ Năm::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I didn't go to the coffee shop {{on::pink}} {{Friday::lav}}.",
-              "vi": "Mình không tới quán cà phê {{vào::pink}} {{thứ Sáu::lav}}."
+              "en": "I didn't go to the coffee shop on {{Friday::lav}}.",
+              "vi": "Mình không tới quán cà phê vào {{thứ Sáu::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I went home {{on::pink}} {{Wednesday::lav}}.",
-              "vi": "Mình về nhà {{vào::pink}} {{thứ Tư::lav}}."
+              "en": "I went home on Wednesday.",
+              "vi": "Mình về nhà vào thứ Tư."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I don't go to the office {{on::pink}} {{Saturday::lav}}.",
-              "vi": "Mình không tới văn phòng {{vào::pink}} {{thứ Bảy::lav}}."
+              "en": "I don't go to the office on {{Saturday::lav}}.",
+              "vi": "Mình không tới văn phòng vào {{thứ Bảy::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I go to the market {{on::pink}} {{Sunday::lav}}.",
-              "vi": "Mình đi chợ {{vào::pink}} {{Chủ Nhật::lav}}."
+              "en": "I go to the market on {{Sunday::lav}}.",
+              "vi": "Mình đi chợ vào {{Chủ Nhật::lav}}."
             }
           ]
         }
@@ -235,14 +235,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "I brush my teeth {{in the::pink}} {{morning::green}}.",
-              "vi": "Mình đánh răng {{vào::pink}} {{buổi sáng::green}}."
+              "en": "I brush my teeth in the {{morning::green}}.",
+              "vi": "Mình đánh răng vào {{buổi sáng::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Monday::lav}} {{morning::green}}",
-              "vi": "{{Buổi sáng::green}} {{thứ Hai::lav}}"
+              "en": "Monday {{morning::green}}",
+              "vi": "{{Buổi sáng::green}} thứ Hai"
             },
             {
               "type": "teach",
@@ -258,8 +258,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "I {{have a meeting::blue}} {{on::pink}} {{Tuesday::lav}} {{morning::green}}.",
-              "vi": "Mình {{có buổi họp::blue}} {{vào::pink}} {{buổi sáng::green}} {{thứ Ba::lav}}."
+              "en": "I {{have a meeting::blue}} on Tuesday morning.",
+              "vi": "Mình {{có buổi họp::blue}} vào buổi sáng thứ Ba."
             },
             {
               "type": "teach",
@@ -275,14 +275,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Wednesday::lav}} {{noon::green}}",
-              "vi": "{{Buổi trưa::green}} {{thứ Tư::lav}}"
+              "en": "Wednesday {{noon::green}}",
+              "vi": "{{Buổi trưa::green}} thứ Tư"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I don't eat {{at::pink}} {{noon::green}} {{on Thursday::lav}}.",
-              "vi": "Mình không ăn {{vào::pink}} {{buổi trưa::green}} {{thứ Năm::lav}}."
+              "en": "I don't eat at {{noon::green}} on Thursday.",
+              "vi": "Mình không ăn vào {{buổi trưa::green}} thứ Năm."
             },
             {
               "type": "teach",
@@ -298,14 +298,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "I exercise {{on::pink}} {{Friday::lav}} {{afternoon::green}}.",
-              "vi": "Mình tập thể dục {{vào::pink}} {{buổi chiều::green}} {{thứ Sáu::lav}}."
+              "en": "I exercise on Friday {{afternoon::green}}.",
+              "vi": "Mình tập thể dục vào {{buổi chiều::green}} thứ Sáu."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I go to the market {{on::pink}} {{Saturday::lav}} {{afternoon::green}}.",
-              "vi": "Mình đi chợ {{vào::pink}} {{buổi chiều::green}} {{thứ Bảy::lav}}."
+              "en": "I go to the market on Saturday {{afternoon::green}}.",
+              "vi": "Mình đi chợ vào {{buổi chiều::green}} thứ Bảy."
             },
             {
               "type": "teach",
@@ -321,14 +321,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "I shower and wash my hair {{in the::pink}} {{evening::green}}.",
-              "vi": "Mình tắm và gội đầu {{vào::pink}} {{buổi tối::green}}."
+              "en": "I shower and wash my hair in the {{evening::green}}.",
+              "vi": "Mình tắm và gội đầu vào {{buổi tối::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "I hang out with friends {{on::pink}} {{Sunday::lav}} {{evening::green}}.",
-              "vi": "Mình đi chơi với bạn {{vào::pink}} {{buổi tối::green}} {{Chủ Nhật::lav}}."
+              "en": "I hang out with friends on Sunday {{evening::green}}.",
+              "vi": "Mình đi chơi với bạn vào {{buổi tối::green}} Chủ Nhật."
             }
           ]
         }

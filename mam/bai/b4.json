@@ -78,26 +78,26 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{went to work::green}} {{already::pink}}.",
-              "vi": "{{Mình::yellow}} {{đi làm::green}} {{rồi::pink}}."
+              "en": "I went to work {{already::pink}}.",
+              "vi": "Mình đi làm {{rồi::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{ate beef phở::green}} {{already::pink}}.",
-              "vi": "{{Mình::yellow}} {{ăn phở bò::green}} {{rồi::pink}}."
+              "en": "I ate beef phở {{already::pink}}.",
+              "vi": "Mình ăn phở bò {{rồi::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{brother Minh::yellow}} {{went to the market::green}} {{already::pink}}.",
-              "vi": "{{Hôm qua::blue}} {{anh Minh::yellow}} {{đi chợ::green}} {{rồi::pink}}."
+              "en": "Yesterday, brother Minh went to the market {{already::pink}}.",
+              "vi": "Hôm qua anh Minh đi chợ {{rồi::pink}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Hiền::yellow}} {{drank black coffee::green}} {{in Hanoi::lav}} {{already::pink}}.",
-              "vi": "{{Chị Hiền::yellow}} {{uống cà phê::green}} {{ở Hà Nội::lav}} {{rồi::pink}}."
+              "en": "{{Sister Hiền::yellow}} drank black coffee {{in Hanoi::lav}} {{already::pink}}.",
+              "vi": "{{Chị Hiền::yellow}} uống cà phê {{ở Hà Nội::lav}} {{rồi::pink}}."
             },
             {
               "type": "teach",
@@ -113,8 +113,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}} {{I::yellow}} have {{eaten breakfast::green}} {{already::pink}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{ăn sáng::green}} {{rồi::pink}}."
+              "en": "Today I have {{eaten breakfast::green}} already.",
+              "vi": "Hôm nay mình {{ăn sáng::green}} rồi."
             },
             {
               "type": "teach",
@@ -130,8 +130,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}} {{I::yellow}} have {{eaten breakfast::green}} {{and::lav}} {{taken a nap::green}} {{already::pink}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{ăn sáng::green}} {{và::lav}} {{ngủ trưa::green}} {{rồi::pink}}."
+              "en": "Today I have eaten breakfast and {{taken a nap::green}} already.",
+              "vi": "Hôm nay mình ăn sáng và {{ngủ trưa::green}} rồi."
             }
           ]
         }
@@ -194,20 +194,20 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{haven’t::pink}} {{eaten breakfast::green}} {{yet::pink}}.",
-              "vi": "{{Mình::yellow}} {{chưa::pink}} {{ăn sáng::green}}."
+              "en": "I {{haven’t::pink}} eaten breakfast yet.",
+              "vi": "Mình {{chưa::pink}} ăn sáng."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{brother Phong::yellow}} {{hasn’t::pink}} {{taken a nap::green}} {{yet::pink}}.",
-              "vi": "{{Hôm nay::blue}} {{anh Phong::yellow}} {{chưa::pink}} {{ngủ trưa::green}}."
+              "en": "Today, brother Phong {{hasn’t::pink}} taken a nap yet.",
+              "vi": "Hôm nay anh Phong {{chưa::pink}} ngủ trưa."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{sister Giang::yellow}} {{hasn’t::pink}} {{hung out with friends::green}} {{yet::pink}}.",
-              "vi": "{{Hôm qua::blue}} {{chị Giang::yellow}} {{chưa::pink}} {{đi chơi với bạn::green}}."
+              "en": "Yesterday, sister Giang {{hasn’t::pink}} {{hung out with friends::green}} yet.",
+              "vi": "Hôm qua chị Giang {{chưa::pink}} {{đi chơi với bạn::green}}."
             },
             {
               "type": "teach",
@@ -223,8 +223,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Today::blue}}, {{I::yellow}} {{haven’t::pink}} {{eaten dinner::green}}, {{but::lav}} {{I::yellow}} have {{cooked::green}} {{already::pink}}.",
-              "vi": "{{Hôm nay::blue}} {{mình::yellow}} {{chưa::pink}} {{ăn tối::green}}, {{nhưng::lav}} {{mình::yellow}} {{nấu cơm::green}} {{rồi::pink}}."
+              "en": "Today, I haven’t {{eaten dinner::green}}, but I have cooked already.",
+              "vi": "Hôm nay mình chưa {{ăn tối::green}}, nhưng mình nấu cơm rồi."
             },
             {
               "type": "teach",
@@ -240,8 +240,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}}, {{I::yellow}} {{haven’t::pink}} {{exercised::green}} {{yet::pink}}.",
-              "vi": "{{Hôm qua::blue}} {{mình::yellow}} {{chưa::pink}} {{tập thể dục::green}}."
+              "en": "Yesterday, I haven’t {{exercised::green}} yet.",
+              "vi": "Hôm qua mình chưa {{tập thể dục::green}}."
             },
             {
               "type": "teach",
@@ -257,8 +257,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Brother Bình::yellow}} has {{exercised::green}} {{already::pink}}, {{but::lav}} {{brother Bình::yellow}} {{hasn’t::pink}} {{showered::green}} {{yet::pink}}.",
-              "vi": "{{Anh Bình::yellow}} {{tập thể dục::green}} {{rồi::pink}}, {{nhưng::lav}} {{anh Bình::yellow}} {{chưa::pink}} {{tắm::green}}."
+              "en": "{{Brother Bình::yellow}} has exercised already, but brother Bình hasn’t {{showered::green}} yet.",
+              "vi": "{{Anh Bình::yellow}} tập thể dục rồi, nhưng anh Bình chưa {{tắm::green}}."
             },
             {
               "type": "teach",
@@ -274,8 +274,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yesterday::blue}} {{and::lav}} {{today::blue}}, {{I::yellow}} {{haven’t::pink}} {{taken medicines::green}} {{and::lav}} {{exercised::green}} {{yet::pink}}.",
-              "vi": "{{Hôm qua::blue}} {{và::lav}} {{hôm nay::blue}} {{mình::yellow}} {{chưa::pink}} {{uống thuốc::green}} {{và::lav}} {{tập thể dục::green}}."
+              "en": "Yesterday and today, I haven’t {{taken medicines::green}} and exercised yet.",
+              "vi": "Hôm qua và hôm nay mình chưa {{uống thuốc::green}} và tập thể dục."
             }
           ]
         }
@@ -338,20 +338,20 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Have::lav}} {{you::yellow}} {{cooked::green}} {{yet::lav}}?",
-              "vi": "{{Bạn::yellow}} {{nấu cơm::green}} {{chưa::lav}}?"
+              "en": "{{Have::lav}} you cooked yet?",
+              "vi": "Bạn nấu cơm {{chưa::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Has::lav}} {{sister Yến::yellow}} {{taken medicines::green}} {{yet::lav}}?",
-              "vi": "{{Chị Yến::yellow}} {{uống thuốc::green}} {{chưa::lav}}?"
+              "en": "{{Has::lav}} {{sister Yến::yellow}} taken medicines yet?",
+              "vi": "{{Chị Yến::yellow}} uống thuốc {{chưa::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Has::lav}} {{brother Vinh::yellow}} {{taken a nap::green}} {{yet::lav}}?",
-              "vi": "{{Anh Vinh::yellow}} {{ngủ trưa::green}} {{chưa::lav}}?"
+              "en": "{{Has::lav}} {{brother Vinh::yellow}} taken a nap yet?",
+              "vi": "{{Anh Vinh::yellow}} ngủ trưa {{chưa::lav}}?"
             },
             {
               "type": "teach",
@@ -367,8 +367,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Has::lav}} {{Giang::yellow}} {{slept::green}} {{yet::lav}}?",
-              "vi": "{{Giang::yellow}} {{ngủ::green}} {{chưa::lav}}?"
+              "en": "Has {{Giang::yellow}} {{slept::green}} yet?",
+              "vi": "{{Giang::yellow}} {{ngủ::green}} chưa?"
             },
             {
               "type": "teach",
@@ -384,8 +384,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Has::lav}} {{Linh::yellow}} {{woken up::green}} {{and::lav}} {{gone to work::green}} {{yet::lav}}?",
-              "vi": "{{Linh::yellow}} {{ngủ dậy::green}} {{và::lav}} {{đi làm::green}} {{chưa::lav}}?"
+              "en": "Has {{Linh::yellow}} {{woken up::green}} and gone to work yet?",
+              "vi": "{{Linh::yellow}} {{ngủ dậy::green}} và đi làm chưa?"
             }
           ]
         }

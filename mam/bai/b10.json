@@ -36,13 +36,13 @@
               "type": "teach",
               "noNum": true,
               "en": "To talk about the total number of people in a house",
-              "vi": "{{Nhà::pink}} của mình {{có::lav}} [X] {{người::blue}}"
+              "vi": "{{Nhà::pink}} của mình có [X] {{người::blue}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My house has four people.",
-              "vi": "{{Nhà::pink}} của mình {{có::lav}} {{bốn::green}} {{người::blue}}."
+              "vi": "{{Nhà::pink}} của mình có bốn người."
             },
             {
               "type": "teach",
@@ -89,19 +89,19 @@
               "type": "teach",
               "noNum": true,
               "en": "My father",
-              "vi": "{{Ba::pink}} {{của::lav}} mình."
+              "vi": "Ba {{của::lav}} mình."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My mother",
-              "vi": "{{Mẹ::blue}} {{của::lav}} mình."
+              "vi": "Mẹ {{của::lav}} mình."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My house has three people, father, mother, and me.",
-              "vi": "Nhà của mình có ba người, {{ba::pink}}, {{mẹ::blue}}, và mình."
+              "vi": "Nhà của mình có ba người, ba, mẹ, và mình."
             },
             {
               "type": "teach",
@@ -156,7 +156,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I have one older brother. I don't have older sisters.",
-              "vi": "Mình có một {{anh::pink}}. Mình {{không::blue}} có {{chị::blue}}."
+              "vi": "Mình có một anh. Mình không có chị."
             },
             {
               "type": "teach",
@@ -173,7 +173,7 @@
               "type": "teach",
               "noNum": true,
               "en": "I don't have siblings",
-              "vi": "Mình {{không::blue}} có {{anh chị em::lav}}."
+              "vi": "Mình không có {{anh chị em::lav}}."
             },
             {
               "type": "teach",
@@ -283,7 +283,7 @@
               "type": "teach",
               "noNum": true,
               "en": "My younger cousin is my aunt's child.",
-              "vi": "{{Em họ::lav}} của mình là {{con::green}} của cô mình."
+              "vi": "Em họ của mình là {{con::green}} của cô mình."
             },
             {
               "type": "teach",
@@ -379,49 +379,49 @@
               "type": "teach",
               "noNum": true,
               "en": "My mother is 61 years old",
-              "vi": "Mẹ của mình 61 {{tuổi::pink}}."
+              "vi": "Mẹ của mình 61 tuổi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My father is 65 years old.",
-              "vi": "Ba của mình 65 {{tuổi::pink}}."
+              "vi": "Ba của mình 65 tuổi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My grandfather is 94 years old and my grandmother is 86 years old.",
-              "vi": "Ông của mình 94 {{tuổi::pink}} và bà của mình 86 {{tuổi::pink}}."
+              "vi": "Ông của mình 94 tuổi và bà của mình 86 tuổi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My uncle's wife is 47 years old.",
-              "vi": "Vợ của chú mình 47 {{tuổi::pink}}."
+              "vi": "Vợ của chú mình 47 tuổi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My older sister's husband is 36 years old.",
-              "vi": "Chồng của chị mình 36 {{tuổi::pink}}."
+              "vi": "Chồng của chị mình 36 tuổi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My older brother's son is 14 years old",
-              "vi": "Con trai của anh mình 14 {{tuổi::pink}}."
+              "vi": "Con trai của anh mình 14 tuổi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My younger brother's daughter is 8 years old",
-              "vi": "Con gái của em trai mình 8 {{tuổi::pink}}."
+              "vi": "Con gái của em trai mình 8 tuổi."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "My younger cousin's son is 10 years old.",
-              "vi": "Con trai của em họ mình 10 {{tuổi::pink}}."
+              "vi": "Con trai của em họ mình 10 tuổi."
             }
           ]
         }
@@ -454,7 +454,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How many people are there in your house",
-              "vi": "Nhà của bạn {{có::lav}} {{mấy người::pink}}?"
+              "vi": "Nhà của bạn có {{mấy người::pink}}?"
             },
             {
               "type": "teach",
@@ -466,7 +466,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How many people are there in uncle Nam's house",
-              "vi": "Nhà của chú Nam {{có::lav}} {{mấy người::pink}}?"
+              "vi": "Nhà của chú Nam có mấy người?"
             },
             {
               "type": "teach",
@@ -529,7 +529,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How old is aunt Linh",
-              "vi": "Cô Linh {{bao nhiêu tuổi::pink}}?"
+              "vi": "Cô Linh bao nhiêu tuổi?"
             },
             {
               "type": "teach",
@@ -541,13 +541,13 @@
               "type": "teach",
               "noNum": true,
               "en": "How old is your grandmother",
-              "vi": "Bà của bạn {{bao nhiêu tuổi::pink}}?"
+              "vi": "Bà của bạn bao nhiêu tuổi?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "How old is your son?",
-              "vi": "Con trai của bạn {{bao nhiêu tuổi::pink}}?"
+              "vi": "Con trai của bạn bao nhiêu tuổi?"
             },
             {
               "type": "teach",
@@ -559,7 +559,7 @@
               "type": "teach",
               "noNum": true,
               "en": "How old is your older sister's daughter",
-              "vi": "Con gái của chị của bạn {{bao nhiêu tuổi::pink}}?"
+              "vi": "Con gái của chị của bạn bao nhiêu tuổi?"
             },
             {
               "type": "teach",

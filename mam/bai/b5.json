@@ -24,8 +24,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{work::green}} {{at home::lav}}.",
-              "vi": "{{Mình::yellow}} {{làm việc::green}} {{ở nhà::lav}}."
+              "en": "I work {{at home::lav}}.",
+              "vi": "Mình làm việc {{ở nhà::lav}}."
             },
             {
               "type": "teach",
@@ -39,26 +39,26 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}}{{’m::pink}} {{working::green}} {{at the office::lav}}.",
-              "vi": "{{Mình::yellow}} {{đang::pink}} {{làm việc::green}} {{ở văn phòng::lav}}."
+              "en": "I{{’m::pink}} working {{at the office::lav}}.",
+              "vi": "Mình {{đang::pink}} làm việc {{ở văn phòng::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Nga::yellow}} {{is::pink}} {{working::green}} {{at the hospital::lav}}.",
-              "vi": "{{Chị Nga::yellow}} {{đang::pink}} {{làm việc::green}} {{ở bệnh viện::lav}}."
+              "en": "Sister Nga {{is::pink}} working {{at the hospital::lav}}.",
+              "vi": "Chị Nga {{đang::pink}} làm việc {{ở bệnh viện::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}}{{’m::pink}} {{eating breakfast::green}} {{at the office::lav}}.",
-              "vi": "{{Mình::yellow}} {{đang::pink}} {{ăn sáng::green}} {{ở văn phòng::lav}}."
+              "en": "I{{’m::pink}} eating breakfast at the office.",
+              "vi": "Mình {{đang::pink}} ăn sáng ở văn phòng."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Brother Nam::yellow}} {{is::pink}} {{exercising::green}} {{at home::lav}}.",
-              "vi": "{{Anh Nam::yellow}} {{đang::pink}} {{tập thể dục::green}} {{ở nhà::lav}}."
+              "en": "Brother Nam {{is::pink}} exercising at home.",
+              "vi": "Anh Nam {{đang::pink}} tập thể dục ở nhà."
             },
             {
               "type": "teach",
@@ -74,14 +74,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{Quỳnh::yellow}} {{is::pink}} {{hanging out with friends::green}}.",
-              "vi": "{{Bây giờ::blue}} {{Quỳnh::yellow}} {{đang::pink}} {{đi chơi với bạn::green}}."
+              "en": "{{Now::blue}}, {{Quỳnh::yellow}} is hanging out with friends.",
+              "vi": "{{Bây giờ::blue}} {{Quỳnh::yellow}} đang đi chơi với bạn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{sister Vy::yellow}} {{is::pink}} {{buying groceries::green}} {{at the supermarket::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{chị Vy::yellow}} {{đang::pink}} {{đi chợ::green}} {{ở siêu thị::lav}}."
+              "en": "{{Now::blue}}, sister Vy is buying groceries {{at the supermarket::lav}}.",
+              "vi": "{{Bây giờ::blue}} chị Vy đang đi chợ {{ở siêu thị::lav}}."
             }
           ]
         }
@@ -153,44 +153,44 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}}{{’m::pink}} {{eating dinner::green}}.",
-              "vi": "{{Mình::yellow}} {{đang::pink}} {{ăn tối::green}}."
+              "en": "I{{’m::pink}} eating dinner.",
+              "vi": "Mình {{đang::pink}} ăn tối."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{What::lav}} {{are::pink}} {{you::yellow}} {{doing::lav}}?",
-              "vi": "{{Bạn::yellow}} {{đang::pink}} {{làm gì::lav}}?"
+              "en": "{{What::lav}} {{are::pink}} you doing?",
+              "vi": "Bạn {{đang::pink}} {{làm gì::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{What::lav}} {{is::pink}} {{brother Nam::yellow}} {{doing::lav}}?",
-              "vi": "{{Anh Nam::yellow}} {{đang::pink}} {{làm gì::lav}}?"
+              "en": "{{What::lav}} {{is::pink}} brother Nam doing?",
+              "vi": "Anh Nam {{đang::pink}} {{làm gì::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Brother Nam::yellow}} {{is::pink}} {{taking a nap at noon::green}}.",
-              "vi": "{{Anh Nam::yellow}} {{đang::pink}} {{ngủ trưa::green}}."
+              "en": "Brother Nam {{is::pink}} taking a nap at noon.",
+              "vi": "Anh Nam {{đang::pink}} ngủ trưa."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{what::lav}} {{is::pink}} {{sister Nhung::yellow}} {{doing::lav}}?",
-              "vi": "{{Bây giờ::blue}} {{chị Nhung::yellow}} {{đang::pink}} {{làm gì::lav}}?"
+              "en": "Now, {{what::lav}} {{is::pink}} {{sister Nhung::yellow}} doing?",
+              "vi": "Bây giờ {{chị Nhung::yellow}} {{đang::pink}} {{làm gì::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{sister Nhung::yellow}} {{is::pink}} {{cooking::green}} {{and::lav}} {{exercising::green}}.",
-              "vi": "{{Bây giờ::blue}} {{chị Nhung::yellow}} {{đang::pink}} {{nấu cơm::green}} {{và::lav}} {{tập thể dục::green}}."
+              "en": "Now, sister Nhung {{is::pink}} cooking and exercising.",
+              "vi": "Bây giờ chị Nhung {{đang::pink}} nấu cơm và tập thể dục."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{what::lav}} {{are::pink}} {{you::yellow}} {{doing::lav}}?",
-              "vi": "{{Bây giờ::blue}} {{bạn::yellow}} {{đang::pink}} {{làm gì::lav}}?"
+              "en": "Now, {{what::lav}} {{are::pink}} you doing?",
+              "vi": "Bây giờ bạn {{đang::pink}} {{làm gì::lav}}?"
             },
             {
               "type": "teach",
@@ -206,8 +206,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{I::yellow}}{{’m::pink}} {{taking medicines::green}} {{and::lav}} {{eating lunch::green}}.",
-              "vi": "{{Bây giờ::blue}} {{mình::yellow}} {{đang::pink}} {{uống thuốc::green}} {{và::lav}} {{ăn trưa::green}}."
+              "en": "Now, I’m taking medicines and {{eating lunch::green}}.",
+              "vi": "Bây giờ mình đang uống thuốc và {{ăn trưa::green}}."
             }
           ]
         }
@@ -236,20 +236,20 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{where::lav}} {{are::pink}} {{you::yellow}}?",
-              "vi": "{{Bây giờ::blue}} {{bạn::yellow}} {{đang::pink}} {{ở đâu::lav}}?"
+              "en": "Now, {{where::lav}} are you?",
+              "vi": "Bây giờ bạn đang {{ở đâu::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{I::yellow}}{{’m::pink}} {{at home::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{mình::yellow}} {{đang::pink}} {{ở nhà::lav}}."
+              "en": "Now I’m at home.",
+              "vi": "Bây giờ mình đang ở nhà."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{where::lav}} {{is::pink}} {{Hà::yellow}}?",
-              "vi": "{{Bây giờ::blue}} {{Hà::yellow}} {{đang::pink}} {{ở đâu::lav}}?"
+              "en": "Now, where is {{Hà::yellow}}?",
+              "vi": "Bây giờ {{Hà::yellow}} đang ở đâu?"
             },
             {
               "type": "teach",
@@ -265,14 +265,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{Hà::yellow}} {{is::pink}} {{at the food stall::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{Hà::yellow}} {{đang::pink}} {{ở quán ăn::lav}}."
+              "en": "Now Hà is {{at the food stall::lav}}.",
+              "vi": "Bây giờ Hà đang {{ở quán ăn::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{where::lav}} {{is::pink}} {{brother Phú::yellow}}?",
-              "vi": "{{Bây giờ::blue}} {{anh Phú::yellow}} {{đang::pink}} {{ở đâu::lav}}?"
+              "en": "Now, where is {{brother Phú::yellow}}?",
+              "vi": "Bây giờ {{anh Phú::yellow}} đang ở đâu?"
             },
             {
               "type": "teach",
@@ -288,14 +288,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{brother Phú::yellow}} {{is::pink}} {{at the coffee shop::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{anh Phú::yellow}} {{đang::pink}} {{ở quán cà phê::lav}}."
+              "en": "Now brother Phú is {{at the coffee shop::lav}}.",
+              "vi": "Bây giờ anh Phú đang {{ở quán cà phê::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{where::lav}} {{is::pink}} {{Vân::yellow}}?",
-              "vi": "{{Bây giờ::blue}} {{Vân::yellow}} {{đang::pink}} {{ở đâu::lav}}?"
+              "en": "Now, where is {{Vân::yellow}}?",
+              "vi": "Bây giờ {{Vân::yellow}} đang ở đâu?"
             },
             {
               "type": "teach",
@@ -311,26 +311,26 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}}, {{Vân::yellow}} {{is::pink}} {{sleeping::green}} {{at the hotel::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{Vân::yellow}} {{đang::pink}} {{ngủ::green}} {{ở khách sạn::lav}}."
+              "en": "Now, Vân is sleeping {{at the hotel::lav}}.",
+              "vi": "Bây giờ Vân đang ngủ {{ở khách sạn::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{what::lav}} {{are::pink}} {{you::yellow}} {{doing::lav}} {{and::lav}} {{where::lav}} {{are::pink}} {{you::yellow}}?",
-              "vi": "{{Bây giờ::blue}} {{bạn::yellow}} {{đang::pink}} {{làm gì::lav}} {{và::lav}} {{ở đâu::lav}}?"
+              "en": "Now what are you doing and where are you?",
+              "vi": "Bây giờ bạn đang làm gì và ở đâu?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{I::yellow}}{{’m::pink}} {{hanging out with friends::green}} {{at the coffee shop::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{mình::yellow}} {{đang::pink}} {{đi chơi với bạn::green}} {{ở quán cà phê::lav}}."
+              "en": "Now I’m hanging out with friends at the coffee shop.",
+              "vi": "Bây giờ mình đang đi chơi với bạn ở quán cà phê."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{where::lav}} {{are::pink}} {{you::yellow}} {{going::green}}?",
-              "vi": "{{Bây giờ::blue}} {{bạn::yellow}} {{đang::pink}} {{đi đâu::lav}}?"
+              "en": "Now {{where::lav}} are you going?",
+              "vi": "Bây giờ bạn đang {{đi đâu::lav}}?"
             },
             {
               "type": "teach",
@@ -346,26 +346,26 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}}{{’m::pink}} {{going to::green}} {{the hotel::lav}}.",
-              "vi": "{{Mình::yellow}} {{đang::pink}} {{đi tới::green}} {{khách sạn::lav}}."
+              "en": "I’m {{going to::green}} the hotel.",
+              "vi": "Mình đang {{đi tới::green}} khách sạn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{where::lav}} {{is::pink}} {{Hiền::yellow}} {{going::green}}?",
-              "vi": "{{Bây giờ::blue}} {{Hiền::yellow}} {{đang::pink}} {{đi đâu::lav}}?"
+              "en": "Now where is {{Hiền::yellow}} going?",
+              "vi": "Bây giờ {{Hiền::yellow}} đang đi đâu?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Hiền::yellow}} {{is::pink}} {{going to::green}} {{the food stall::lav}}.",
-              "vi": "{{Hiền::yellow}} {{đang::pink}} {{đi tới::green}} {{quán ăn::lav}}."
+              "en": "Hiền is {{going to::green}} the food stall.",
+              "vi": "Hiền đang {{đi tới::green}} quán ăn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{where::lav}} {{is::pink}} {{brother Công::yellow}} {{going::green}}?",
-              "vi": "{{Bây giờ::blue}} {{anh Công::yellow}} {{đang::pink}} {{đi đâu::lav}}?"
+              "en": "Now where is {{brother Công::yellow}} going?",
+              "vi": "Bây giờ {{anh Công::yellow}} đang đi đâu?"
             },
             {
               "type": "teach",
@@ -381,14 +381,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{brother Công::yellow}} {{is::pink}} {{going to::green}} {{the airport::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{anh Công::yellow}} {{đang::pink}} {{đi tới::green}} {{sân bay::lav}}."
+              "en": "Now brother Công is going to {{the airport::lav}}.",
+              "vi": "Bây giờ anh Công đang đi tới {{sân bay::lav}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{where::lav}} {{is::pink}} {{sister Hương::yellow}} {{going::green}}?",
-              "vi": "{{Bây giờ::blue}} {{chị Hương::yellow}} {{đang::pink}} {{đi đâu::lav}}?"
+              "en": "Now where is {{sister Hương::yellow}} going?",
+              "vi": "Bây giờ {{chị Hương::yellow}} đang đi đâu?"
             },
             {
               "type": "teach",
@@ -404,32 +404,32 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{Hương::yellow}} {{is::pink}} {{going back home::green}}.",
-              "vi": "{{Bây giờ::blue}} {{Hương::yellow}} {{đang::pink}} {{về nhà::green}}."
+              "en": "Now {{Hương::yellow}} is {{going back home::green}}.",
+              "vi": "Bây giờ {{Hương::yellow}} đang {{về nhà::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{what::lav}} {{are::pink}} {{you::yellow}} {{doing::lav}}?",
-              "vi": "{{Bây giờ::blue}} {{bạn::yellow}} {{đang::pink}} {{làm gì::lav}}?"
+              "en": "Now what are you doing?",
+              "vi": "Bây giờ bạn đang làm gì?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{I::yellow}}{{’m::pink}} {{eating breakfast::green}} {{at a food stall::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{mình::yellow}} {{đang::pink}} {{ăn sáng::green}} {{ở quán ăn::lav}}."
+              "en": "Now I’m eating breakfast at a food stall.",
+              "vi": "Bây giờ mình đang ăn sáng ở quán ăn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{where::lav}} {{is::pink}} {{Phương::yellow}}?",
-              "vi": "{{Bây giờ::blue}} {{Phương::yellow}} {{đang::pink}} {{ở đâu::lav}}?"
+              "en": "Now where is {{Phương::yellow}}?",
+              "vi": "Bây giờ {{Phương::yellow}} đang ở đâu?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Now::blue}} {{Phương::yellow}} {{is::pink}} {{taking a shower::green}} {{at the hotel::lav}}.",
-              "vi": "{{Bây giờ::blue}} {{Phương::yellow}} {{đang::pink}} {{tắm::green}} {{ở khách sạn::lav}}."
+              "en": "Now Phương is taking a shower at the hotel.",
+              "vi": "Bây giờ Phương đang tắm ở khách sạn."
             }
           ]
         }

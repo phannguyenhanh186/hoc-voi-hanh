@@ -71,32 +71,32 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{phở::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{phở::green}}."
+              "en": "I {{like::pink}} {{phở::green}}.",
+              "vi": "Mình {{thích::pink}} {{phở::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{going to school::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{đi học::green}}."
+              "en": "I {{like::pink}} going to school.",
+              "vi": "Mình {{thích::pink}} đi học."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{going traveling::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{đi du lịch::green}}."
+              "en": "I {{like::pink}} going traveling.",
+              "vi": "Mình {{thích::pink}} đi du lịch."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{going for a coffee::green}} {{with friends::lav}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{đi cà phê::green}} {{với bạn::lav}}."
+              "en": "I {{like::pink}} going for a coffee with friends.",
+              "vi": "Mình {{thích::pink}} đi cà phê với bạn."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{hanging out::green}} {{and::lav}} {{eating out::green}} {{with friends::lav}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{đi chơi::green}} {{và::lav}} {{đi ăn::green}} {{với bạn::lav}}."
+              "en": "I {{like::pink}} hanging out and eating out with friends.",
+              "vi": "Mình {{thích::pink}} đi chơi và đi ăn với bạn."
             },
             {
               "type": "teach",
@@ -112,8 +112,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Brother Phong::yellow}} {{likes::pink}} {{beef::green}}.",
-              "vi": "{{Anh Phong::yellow}} {{thích::pink}} {{thịt bò::green}}."
+              "en": "Brother Phong likes {{beef::green}}.",
+              "vi": "Anh Phong thích {{thịt bò::green}}."
             },
             {
               "type": "teach",
@@ -138,8 +138,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{beef phở::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{phở bò::green}}."
+              "en": "I like {{beef phở::green}}.",
+              "vi": "Mình thích {{phở bò::green}}."
             },
             {
               "type": "teach",
@@ -155,8 +155,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Linh::yellow}} {{doesn’t::blue}} {{like::pink}} {{chicken::green}}.",
-              "vi": "{{Chị Linh::yellow}} {{không::blue}} {{thích::pink}} {{thịt gà::green}}."
+              "en": "Sister Linh doesn’t like {{chicken::green}}.",
+              "vi": "Chị Linh không thích {{thịt gà::green}}."
             },
             {
               "type": "teach",
@@ -172,20 +172,20 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{chicken rice::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{cơm gà::green}}."
+              "en": "I like {{chicken rice::green}}.",
+              "vi": "Mình thích {{cơm gà::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Brother Nam::yellow}} {{doesn’t::blue}} {{like::pink}} {{chicken rice::green}}, {{but::lav}} {{brother Nam::yellow}} {{likes::pink}} {{beef rice::green}}.",
-              "vi": "{{Anh Nam::yellow}} {{không::blue}} {{thích::pink}} {{cơm gà::green}}, {{nhưng::lav}} {{anh Nam::yellow}} {{thích::pink}} {{cơm bò::green}}."
+              "en": "Brother Nam doesn’t like {{chicken rice::green}}, but brother Nam likes {{beef rice::green}}.",
+              "vi": "Anh Nam không thích {{cơm gà::green}}, nhưng anh Nam thích {{cơm bò::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{don’t::blue}} {{like::pink}} {{beef::green}}, {{but::lav}} {{I::yellow}} {{like::pink}} {{chicken::green}}.",
-              "vi": "{{Mình::yellow}} {{không::blue}} {{thích::pink}} {{thịt bò::green}}, {{nhưng::lav}} {{mình::yellow}} {{thích::pink}} {{thịt gà::green}}."
+              "en": "I don’t like beef, but I like chicken.",
+              "vi": "Mình không thích thịt bò, nhưng mình thích thịt gà."
             }
           ]
         }
@@ -216,14 +216,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{eating beef phở::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{ăn phở bò::green}}."
+              "en": "I like {{eating beef phở::green}}.",
+              "vi": "Mình thích {{ăn phở bò::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{don’t::blue}} {{like::pink}} {{eating chicken rice::green}}.",
-              "vi": "{{Mình::yellow}} {{không::blue}} {{thích::pink}} {{ăn cơm gà::green}}."
+              "en": "I don’t like {{eating chicken rice::green}}.",
+              "vi": "Mình không thích {{ăn cơm gà::green}}."
             },
             {
               "type": "teach",
@@ -239,8 +239,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{eating soup::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{ăn canh::green}}."
+              "en": "I like {{eating soup::green}}.",
+              "vi": "Mình thích {{ăn canh::green}}."
             },
             {
               "type": "teach",
@@ -256,8 +256,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{eating chicken rice::green}} {{with::lav}} {{soup::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{ăn cơm gà::green}} {{với::lav}} {{canh::green}}."
+              "en": "I like eating chicken rice {{with::lav}} soup.",
+              "vi": "Mình thích ăn cơm gà {{với::lav}} canh."
             },
             {
               "type": "teach",
@@ -273,14 +273,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Brother Minh::yellow}} {{likes::pink}} {{eating rice::green}} {{with::lav}} {{soup::green}} {{and::lav}} {{vegetables::green}}.",
-              "vi": "{{Anh Minh::yellow}} {{thích::pink}} {{ăn cơm::green}} {{với::lav}} {{canh::green}} {{và::lav}} {{rau::green}}."
+              "en": "{{Brother Minh::yellow}} likes {{eating rice::green}} with soup and {{vegetables::green}}.",
+              "vi": "{{Anh Minh::yellow}} thích {{ăn cơm::green}} với canh và {{rau::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Trang::yellow}} {{doesn’t::blue}} {{like::pink}} {{eating vegetables::green}}.",
-              "vi": "{{Chị Trang::yellow}} {{không::blue}} {{thích::pink}} {{ăn rau::green}}."
+              "en": "{{Sister Trang::yellow}} doesn’t like {{eating vegetables::green}}.",
+              "vi": "{{Chị Trang::yellow}} không thích {{ăn rau::green}}."
             },
             {
               "type": "teach",
@@ -296,8 +296,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{don’t::blue}} {{like::pink}} {{eating vegetables::green}}, {{but::lav}} {{I::yellow}} {{like::pink}} {{eating fruits::green}}.",
-              "vi": "{{Mình::yellow}} {{không::blue}} {{thích::pink}} {{ăn rau::green}}, {{nhưng::lav}} {{mình::yellow}} {{thích::pink}} {{ăn trái cây::green}}."
+              "en": "I don’t like eating vegetables, but I like {{eating fruits::green}}.",
+              "vi": "Mình không thích ăn rau, nhưng mình thích {{ăn trái cây::green}}."
             },
             {
               "type": "teach",
@@ -318,8 +318,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{drinking coffee::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{uống cà phê::green}}."
+              "en": "I like {{drinking coffee::green}}.",
+              "vi": "Mình thích {{uống cà phê::green}}."
             },
             {
               "type": "teach",
@@ -335,8 +335,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Hoa::yellow}} {{doesn’t::blue}} {{like::pink}} {{drinking black coffee::green}}.",
-              "vi": "{{Chị Hoa::yellow}} {{không::blue}} {{thích::pink}} {{uống cà phê đen::green}}."
+              "en": "{{Sister Hoa::yellow}} doesn’t like {{drinking black coffee::green}}.",
+              "vi": "{{Chị Hoa::yellow}} không thích {{uống cà phê đen::green}}."
             },
             {
               "type": "teach",
@@ -352,8 +352,8 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{and::lav}} {{brother Khang::yellow}} {{like::pink}} drinking {{milk coffee::green}}.",
-              "vi": "{{Mình::yellow}} {{và::lav}} {{anh Khang::yellow}} {{thích::pink}} {{cà phê sữa::green}}."
+              "en": "I and {{brother Khang::yellow}} like drinking {{milk coffee::green}}.",
+              "vi": "Mình và {{anh Khang::yellow}} thích {{cà phê sữa::green}}."
             },
             {
               "type": "teach",
@@ -369,50 +369,50 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{drinking tea::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{uống trà::green}}."
+              "en": "I like {{drinking tea::green}}.",
+              "vi": "Mình thích {{uống trà::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Vy::yellow}} {{doesn’t::blue}} {{like::pink}} {{drinking coffee::green}}, {{but::lav}} {{sister Vy::yellow}} {{likes::pink}} {{drinking tea::green}}.",
-              "vi": "{{Chị Vy::yellow}} {{không::blue}} {{thích::pink}} {{uống cà phê::green}}, {{nhưng::lav}} {{chị Vy::yellow}} {{thích::pink}} {{uống trà::green}}."
+              "en": "{{Sister Vy::yellow}} doesn’t like drinking coffee, but sister Vy likes {{drinking tea::green}}.",
+              "vi": "{{Chị Vy::yellow}} không thích uống cà phê, nhưng chị Vy thích {{uống trà::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{drinking milk coffee::green}}, {{and::lav}} {{brother An::yellow}} {{likes::pink}} {{drinking tea::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{uống cà phê sữa::green}}, {{và::lav}} {{anh An::yellow}} {{thích::pink}} {{uống trà::green}}."
+              "en": "I like {{drinking milk coffee::green}}, and {{brother An::yellow}} likes {{drinking tea::green}}.",
+              "vi": "Mình thích {{uống cà phê sữa::green}}, và {{anh An::yellow}} thích {{uống trà::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Do::lav}} {{you::yellow}} {{like::pink}} {{drinking black coffee::green}}?",
-              "vi": "{{Bạn::yellow}} {{có::lav}} {{thích::pink}} {{uống cà phê đen::green}} {{không::lav}}?"
+              "en": "Do you like drinking black coffee?",
+              "vi": "Bạn có thích uống cà phê đen không?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{No::blue}}. {{But::lav}} {{I::yellow}} {{like::pink}} {{drinking tea::green}}.",
-              "vi": "{{Không::blue}}. {{Nhưng::lav}} {{mình::yellow}} {{thích::pink}} {{uống trà::green}}."
+              "en": "No. But I like {{drinking tea::green}}.",
+              "vi": "Không. Nhưng mình thích {{uống trà::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Do::lav}} {{you::yellow}} {{like::pink}} {{eating beef::green}} {{and::lav}} {{chicken::green}}?",
-              "vi": "{{Bạn::yellow}} {{có::lav}} {{thích::pink}} {{ăn thịt bò::green}} {{và::lav}} {{thịt gà::green}} {{không::lav}}?"
+              "en": "Do you like {{eating beef::green}} and chicken?",
+              "vi": "Bạn có thích {{ăn thịt bò::green}} và thịt gà không?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{eating beef::green}} {{but::lav}} {{I::yellow}} {{don’t::blue}} {{like::pink}} {{eating chicken::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{ăn thịt bò::green}} {{nhưng::lav}} {{mình::yellow}} {{không::blue}} {{thích::pink}} {{ăn thịt gà::green}}."
+              "en": "I like eating beef but I don’t like {{eating chicken::green}}.",
+              "vi": "Mình thích ăn thịt bò nhưng mình không thích {{ăn thịt gà::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Does::lav}} {{brother Nam::yellow}} {{like::pink}} {{eating beef phở::green}}?",
-              "vi": "{{Anh Nam::yellow}} {{có::lav}} {{thích::pink}} {{phở bò::green}} {{không::lav}}?"
+              "en": "Does brother Nam like eating beef phở?",
+              "vi": "Anh Nam có thích phở bò không?"
             },
             {
               "type": "teach",
@@ -428,32 +428,32 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yes::lav}}. {{Brother Nam::yellow}} {{likes::pink}} {{eating beef phở::green}} {{and::lav}} {{beef rice noodles::green}}.",
-              "vi": "{{Có::lav}}. {{Anh Nam::yellow}} {{thích::pink}} {{ăn phở bò::green}} {{và::lav}} {{bún bò::green}}."
+              "en": "Yes. Brother Nam likes eating beef phở and {{beef rice noodles::green}}.",
+              "vi": "Có. Anh Nam thích ăn phở bò và {{bún bò::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Does::lav}} {{sister Linh::yellow}} {{like::pink}} {{eating chicken rice::green}} {{with::lav}} {{soup::green}}?",
-              "vi": "{{Chị Linh::yellow}} {{có::lav}} {{thích::pink}} {{ăn cơm gà::green}} {{với::lav}} {{canh::green}} {{không::lav}}?"
+              "en": "Does sister Linh like eating chicken rice with soup?",
+              "vi": "Chị Linh có thích ăn cơm gà với canh không?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Yes::lav}}. {{Sister Linh::yellow}} {{likes::pink}} {{eating rice::green}} {{with::lav}} {{soup::green}}.",
-              "vi": "{{Có::lav}}. {{Chị Linh::yellow}} {{thích::pink}} {{ăn cơm::green}} {{với::lav}} {{canh::green}}."
+              "en": "Yes. Sister Linh likes eating rice with soup.",
+              "vi": "Có. Chị Linh thích ăn cơm với canh."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Do::lav}} {{you::yellow}} {{like::pink}} {{eating vegetables::green}}?",
-              "vi": "{{Bạn::yellow}} {{có::lav}} {{thích::pink}} {{ăn rau::green}} {{không::lav}}?"
+              "en": "Do you like eating vegetables?",
+              "vi": "Bạn có thích ăn rau không?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{No::blue}}. {{But::lav}} {{I::yellow}} {{like::pink}} {{eating fruits::green}}.",
-              "vi": "{{Không::blue}}. {{Nhưng::lav}} {{mình::yellow}} {{thích::pink}} {{ăn trái cây::green}}."
+              "en": "No. But I like eating fruits.",
+              "vi": "Không. Nhưng mình thích ăn trái cây."
             }
           ]
         }
@@ -527,14 +527,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{What::lav}} {{do::lav}} {{you::yellow}} {{like::pink}}?",
-              "vi": "{{Bạn::yellow}} {{thích::pink}} {{gì::lav}}?"
+              "en": "{{What::lav}} do you {{like::pink}}?",
+              "vi": "Bạn {{thích::pink}} {{gì::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{hanging out::green}} {{with friends::lav}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{đi chơi::green}} {{với bạn::lav}}."
+              "en": "I {{like::pink}} hanging out with friends.",
+              "vi": "Mình {{thích::pink}} đi chơi với bạn."
             },
             {
               "type": "teach",
@@ -580,14 +580,14 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{What::lav}} {{does::lav}} {{brother Hoàng::yellow}} {{like::pink}} {{to eat::green}}?",
+              "en": "{{What::lav}} does {{brother Hoàng::yellow}} {{like::pink}} {{to eat::green}}?",
               "vi": "{{Anh Hoàng::yellow}} {{thích::pink}} {{ăn::green}} {{gì::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Brother Hoàng::yellow}} {{likes::pink}} {{eating beef phở::green}}, {{beef rice noodles::green}} {{and::lav}} {{vegetables::green}}.",
-              "vi": "{{Anh Hoàng::yellow}} {{thích::pink}} {{ăn phở bò::green}}, {{bún bò::green}} {{và::lav}} {{rau::green}}."
+              "en": "Brother Hoàng {{likes::pink}} {{eating beef phở::green}}, beef rice noodles and vegetables.",
+              "vi": "Anh Hoàng {{thích::pink}} {{ăn phở bò::green}}, bún bò và rau."
             },
             {
               "type": "teach",
@@ -633,26 +633,26 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{What::lav}} {{do::lav}} {{you::yellow}} {{like::pink}} {{to drink::green}}?",
-              "vi": "{{Bạn::yellow}} {{thích::pink}} {{uống::green}} {{gì::lav}}?"
+              "en": "{{What::lav}} do you {{like::pink}} {{to drink::green}}?",
+              "vi": "Bạn {{thích::pink}} {{uống::green}} {{gì::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{I::yellow}} {{like::pink}} {{drinking tea::green}} {{and::lav}} {{milk coffee::green}}, {{but::lav}} {{I::yellow}} {{don’t::blue}} {{like::pink}} {{drinking black coffee::green}}.",
-              "vi": "{{Mình::yellow}} {{thích::pink}} {{uống trà::green}} {{và::lav}} {{cà phê sữa::green}}, {{nhưng::lav}} {{mình::yellow}} {{không::blue}} {{thích::pink}} {{uống cà phê đen::green}}."
+              "en": "I {{like::pink}} {{drinking tea::green}} and milk coffee, but I don’t {{like::pink}} {{drinking black coffee::green}}.",
+              "vi": "Mình {{thích::pink}} {{uống trà::green}} và cà phê sữa, nhưng mình không {{thích::pink}} {{uống cà phê đen::green}}."
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{What::lav}} {{does::lav}} {{sister Giang::yellow}} {{like::pink}} {{to eat::green}} {{and::lav}} {{drink::green}}?",
-              "vi": "{{Chị Giang::yellow}} {{thích::pink}} {{ăn::green}} {{và::lav}} {{uống::green}} {{gì::lav}}?"
+              "en": "What {{does::lav}} {{sister Giang::yellow}} {{like::pink}} to eat and {{drink::green}}?",
+              "vi": "{{Chị Giang::yellow}} {{thích::pink}} ăn và {{uống::green}} {{gì::lav}}?"
             },
             {
               "type": "teach",
               "noNum": true,
-              "en": "{{Sister Giang::yellow}} {{likes::pink}} {{eating fruits::green}} {{and::lav}} {{drinking tea::green}}.",
-              "vi": "{{Chị Giang::yellow}} {{thích::pink}} {{ăn trái cây::green}} {{và::lav}} {{uống trà::green}}."
+              "en": "Sister Giang {{likes::pink}} eating fruits and {{drinking tea::green}}.",
+              "vi": "Chị Giang {{thích::pink}} ăn trái cây và {{uống trà::green}}."
             }
           ]
         }

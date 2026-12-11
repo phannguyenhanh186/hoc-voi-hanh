@@ -54,7 +54,7 @@
               "type": "teach",
               "noNum": true,
               "en": "12 o'clock",
-              "vi": "12 {{giờ::pink}}"
+              "vi": "12 giờ"
             },
             {
               "type": "teach",
@@ -127,19 +127,19 @@
               "type": "teach",
               "noNum": true,
               "en": "I usually go to work at 9 o'clock.",
-              "vi": "Mình thường đi làm {{lúc::pink}} 9 giờ."
+              "vi": "Mình thường đi làm lúc 9 giờ."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I take a shower at 11 o'clock",
-              "vi": "Mình tắm {{lúc::pink}} 11 giờ."
+              "vi": "Mình tắm lúc 11 giờ."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I don't usually sleep at 10 o'clock.",
-              "vi": "Mình không thường ngủ {{lúc::pink}} 10 giờ."
+              "vi": "Mình không thường ngủ lúc 10 giờ."
             }
           ]
         }
@@ -191,13 +191,13 @@
               "type": "teach",
               "noNum": true,
               "en": "What time do you go to work?",
-              "vi": "Bạn đi làm lúc {{mấy giờ::pink}}?"
+              "vi": "Bạn đi làm lúc mấy giờ?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "What time do you often eat breakfast?",
-              "vi": "Bạn thường ăn sáng lúc {{mấy giờ::pink}}?"
+              "vi": "Bạn thường ăn sáng lúc mấy giờ?"
             },
             {
               "type": "teach",
@@ -209,7 +209,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Yesterday, what time did you sleep?",
-              "vi": "Hôm qua bạn ngủ lúc {{mấy giờ::pink}}?"
+              "vi": "Hôm qua bạn ngủ lúc mấy giờ?"
             },
             {
               "type": "teach",
@@ -259,25 +259,25 @@
               "type": "teach",
               "noNum": true,
               "en": "4:15",
-              "vi": "4 {{giờ::pink}} 15 / 4 {{giờ::pink}} 15 {{phút::lav}}"
+              "vi": "4 giờ 15 / 4 giờ 15 {{phút::lav}}"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "9:36",
-              "vi": "9 {{giờ::pink}} 36 / 9 {{giờ::pink}} 36 {{phút::lav}}"
+              "vi": "9 giờ 36 / 9 giờ 36 phút"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "8:27",
-              "vi": "8 {{giờ::pink}} 27 / 8 {{giờ::pink}} 27 {{phút::lav}}"
+              "vi": "8 giờ 27 / 8 giờ 27 phút"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I arrived at the airport at 7:40",
-              "vi": "Mình tới sân bay lúc 7 {{giờ::pink}} 40 ({{phút::lav}})."
+              "vi": "Mình tới sân bay lúc 7 giờ 40 (phút)."
             }
           ]
         }
@@ -317,13 +317,13 @@
               "type": "teach",
               "noNum": true,
               "en": "Today I went to work at 8:15 AM",
-              "vi": "Hôm nay mình đi làm lúc 8 giờ 15 {{sáng::pink}}."
+              "vi": "Hôm nay mình đi làm lúc 8 giờ 15 sáng."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Yesterday I had lunch at 11 AM",
-              "vi": "Hôm qua mình ăn {{trưa::blue}} lúc 11 giờ {{trưa::blue}}."
+              "vi": "Hôm qua mình ăn {{trưa::blue}} lúc 11 giờ trưa."
             },
             {
               "type": "teach",
@@ -352,7 +352,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Tomorrow I have an appointment with Linh at 7:45 PM.",
-              "vi": "Ngày mai mình có hẹn với Linh lúc 7 giờ 45 {{tối::green}}."
+              "vi": "Ngày mai mình có hẹn với Linh lúc 7 giờ 45 tối."
             },
             {
               "type": "teach",
@@ -364,7 +364,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Trang often goes to sleep at 12 night",
-              "vi": "Trang thường đi ngủ lúc 12 giờ {{đêm::yellow}}."
+              "vi": "Trang thường đi ngủ lúc 12 giờ đêm."
             }
           ]
         }
@@ -404,25 +404,25 @@
               "type": "teach",
               "noNum": true,
               "en": "10:30 AM",
-              "vi": "10 giờ {{rưỡi::pink}} sáng"
+              "vi": "10 giờ rưỡi sáng"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "I often exercise at 3:30 PM",
-              "vi": "Mình thường tập thể dục lúc 3 {{rưỡi::pink}} chiều."
+              "vi": "Mình thường tập thể dục lúc 3 rưỡi chiều."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Yesterday I slept at 10:30 PM",
-              "vi": "Hôm qua mình ngủ lúc 10 giờ {{rưỡi::pink}} tối."
+              "vi": "Hôm qua mình ngủ lúc 10 giờ rưỡi tối."
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "Tomorrow I go to work at 9:30 AM",
-              "vi": "Ngày mai mình đi làm lúc 9 {{rưỡi::pink}} sáng."
+              "vi": "Ngày mai mình đi làm lúc 9 rưỡi sáng."
             }
           ]
         }

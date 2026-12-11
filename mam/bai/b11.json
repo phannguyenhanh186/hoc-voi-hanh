@@ -57,7 +57,7 @@
               "type": "teach",
               "noNum": true,
               "en": "This week, I don't go to work.",
-              "vi": "{{Tuần này::lav}} mình {{không::blue}} đi làm."
+              "vi": "{{Tuần này::lav}} mình không đi làm."
             },
             {
               "type": "teach",
@@ -127,7 +127,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Next month, I will stay at home.",
-              "vi": "{{Tháng sau::blue}} mình {{sẽ::lav}} ở nhà."
+              "vi": "{{Tháng sau::blue}} mình sẽ ở nhà."
             },
             {
               "type": "teach",
@@ -177,7 +177,7 @@
               "type": "teach",
               "noNum": true,
               "en": "This year, I don't go traveling.",
-              "vi": "{{Năm nay::lav}} mình {{không::blue}} đi du lịch."
+              "vi": "{{Năm nay::lav}} mình không đi du lịch."
             },
             {
               "type": "teach",
@@ -192,7 +192,7 @@
               "type": "teach",
               "noNum": true,
               "en": "Next year, I will study Vietnamese.",
-              "vi": "{{Năm sau::blue}} mình {{sẽ::lav}} học tiếng Việt."
+              "vi": "{{Năm sau::blue}} mình sẽ học tiếng Việt."
             }
           ]
         }
@@ -317,7 +317,7 @@
               "type": "teach",
               "noNum": true,
               "en": "The beginning of next year, I will celebrate Tet holiday with my family.",
-              "vi": "{{Đầu::pink}} năm sau, mình {{sẽ::lav}} ăn Tết với gia đình."
+              "vi": "{{Đầu::pink}} năm sau, mình sẽ ăn Tết với gia đình."
             },
             {
               "type": "teach",
@@ -362,7 +362,7 @@
               "type": "teach",
               "noNum": true,
               "en": "The end of this year, I will go back to the hometown.",
-              "vi": "{{Cuối::blue}} năm nay, mình {{sẽ::lav}} về quê."
+              "vi": "{{Cuối::blue}} năm nay, mình sẽ về quê."
             },
             {
               "type": "teach",
@@ -374,7 +374,7 @@
               "type": "teach",
               "noNum": true,
               "en": "The end of next month, I will celebrate Tet at home.",
-              "vi": "{{Cuối::blue}} tháng sau, mình {{sẽ::lav}} ăn Tết ở nhà."
+              "vi": "{{Cuối::blue}} tháng sau, mình sẽ ăn Tết ở nhà."
             },
             {
               "type": "matchDrag",
@@ -688,55 +688,55 @@
               "type": "teach",
               "noNum": true,
               "en": "The beginning of last month",
-              "vi": "{{Đầu::pink}} tháng trước"
+              "vi": "Đầu tháng trước"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "When will you go traveling?",
-              "vi": "{{Khi nào::pink}} bạn đi du lịch?"
+              "vi": "Khi nào bạn đi du lịch?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "The beginning of next year",
-              "vi": "{{Đầu::pink}} năm sau"
+              "vi": "Đầu năm sau"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "When do you go back to the hometown?",
-              "vi": "{{Khi nào::pink}} bạn về quê?"
+              "vi": "Khi nào bạn về quê?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "The end of this week",
-              "vi": "{{Cuối::blue}} tuần này"
+              "vi": "Cuối tuần này"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "When does your colleague go back home?",
-              "vi": "{{Khi nào::pink}} đồng nghiệp của bạn về nhà?"
+              "vi": "Khi nào đồng nghiệp của bạn về nhà?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "The end of today",
-              "vi": "{{Cuối::blue}} hôm nay"
+              "vi": "Cuối hôm nay"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "When will uncle Tân go on a business trip?",
-              "vi": "{{Khi nào::pink}} chú Tân {{sẽ::lav}} đi công tác?"
+              "vi": "Khi nào chú Tân sẽ đi công tác?"
             },
             {
               "type": "teach",
               "noNum": true,
               "en": "The beginning of next week",
-              "vi": "{{Đầu::pink}} tuần sau"
+              "vi": "Đầu tuần sau"
             }
           ]
         }
