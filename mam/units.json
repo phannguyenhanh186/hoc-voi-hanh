@@ -116,8 +116,9 @@
     {
       "id": "b15",
       "num": 15,
-      "title": "Đi từ Hà Nội tới Sài Gòn mất bao lâu?",
-      "status": "todo"
+      "title": "Món này hơi mặn",
+      "status": "ready",
+      "page": "bai.html"
     },
     {
       "id": "b16",
