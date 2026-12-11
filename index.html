@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>hoc voi hanh — Learn Vietnamese beyond textbooks</title>
   <meta name="description" content="Build real-world Vietnamese with lessons, reading materials, native audio, and practical exercises." />
-  <link rel="stylesheet" href="style.css?v=20261210d" />
+  <link rel="stylesheet" href="style.css?v=20261210e" />
 </head>
 <body>
   <header class="lp-nav">
@@ -71,7 +71,7 @@ function render(){
   D.levels.forEach(function(l,i){
     var b=el('button','rm-block'+(levelOf(cur)===l?' on':''));b.type='button';b.style.background=l.color;b.style.setProperty('--h',(150+i*40)+'px');
     b.appendChild(el('span','rm-emoji',l.emoji));b.appendChild(el('b','rm-name',l.name));b.appendChild(el('span','rm-range',l.range));
-    b.addEventListener('click',function(){cur=l.subs[0];render()});blocks.appendChild(b);
+    b.addEventListener('click',function(){if(l.id==='mam'){location.href='lessons.html?level=mam';return}cur=l.subs[0];render()});blocks.appendChild(b);   // Mầm → trang danh sách bài; các cấp khác chưa mở → xem chi tiết
     var g=el('div','rm-grp');
     l.subs.forEach(function(s){var d=el('button','rm-dot'+(s===cur?' on':''));d.type='button';d.appendChild(el('i'));d.appendChild(el('span','',s));d.addEventListener('click',function(){cur=s;render()});g.appendChild(d)});
     line.appendChild(g);
