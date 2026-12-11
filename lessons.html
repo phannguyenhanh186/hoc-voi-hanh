@@ -4,84 +4,73 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Bài học — hoc voi hanh</title>
-  <link rel="stylesheet" href="style.css?v=20261118f" />
+  <link rel="stylesheet" href="style.css?v=20261210d" />
   <style>
-  .navbar { background: #fff; }
-  .ch-hint { margin: 0 0 18px; }
+  .lv-head { padding: 44px 0 8px; }
+  .lv-title { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 0 0 8px; font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 500; line-height: 1.1; }
+  .lv-chip { border: 2px solid var(--stroke); border-radius: 999px; padding: 4px 14px; background: #fff; font-size: 1rem; font-weight: 600; }
 
-  /* ---- Thanh tiến độ tổng + "Tiếp theo" ---- */
-  .ch-overall { display: flex; align-items: center; gap: 18px; padding: 14px 22px; margin-bottom: 22px; background: #FFFDC6; border: 2px solid var(--stroke); border-radius: 20px; }
-  .ch-overall-text { font-family: var(--font-display); font-weight: 700; white-space: nowrap; }
-  .ch-bar { flex: 1; min-width: 40px; height: 10px; border-radius: 99px; background: rgba(27,27,40,.12); overflow: hidden; }
-  .ch-bar > i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--ch, #949AFF); transition: width .3s; }
-  .ch-next { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 12px; background: var(--stroke); color: #fff; font-family: var(--font-display); font-weight: 700; text-decoration: none; }
-  .ch-next b { color: #D1FF94; font-weight: 700; }
-  .ch-next[hidden] { display: none; }
+  /* ---- tiến độ tổng + Tiếp theo ---- */
+  .lv-overall { display: flex; align-items: center; gap: 18px; padding: 16px 22px; margin: 22px 0 28px; background: #E6FFC6; border: 2px solid var(--stroke); border-radius: 16px; box-shadow: 4px 4px 0 var(--stroke); }
+  .lv-overall-text { font-weight: 700; white-space: nowrap; }
+  .lv-bar { flex: 1; min-width: 40px; height: 12px; border-radius: 99px; background: #fff; border: 2px solid var(--stroke); overflow: hidden; }
+  .lv-bar > i { display: block; height: 100%; width: 0; background: var(--ch, #949AFF); transition: width .3s; }
+  .lv-bar.sm { height: 8px; border-width: 1.5px; }
+  .lv-overall .lp-btn[hidden] { display: none; }
 
-  /* ---- Khung: sidebar chương + bảng bài ---- */
-  .ch-shell { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; align-items: start; }
-  .ch-side { display: flex; flex-direction: column; gap: 8px; padding: 14px; background: #fff; border: 2px solid var(--stroke); border-radius: 22px; }
-  .ch-side-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 2px solid transparent; border-radius: 16px; background: transparent; font: inherit; text-align: left; cursor: pointer; color: var(--ink); width: 100%; }
-  .ch-side-item:hover { background: rgba(27,27,40,.04); }
-  .ch-side-item.is-active { background: #fff; border-color: var(--stroke); }
-  .ch-side-num { flex: none; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: var(--ch); font-family: var(--font-display); font-weight: 700; }
-  .ch-side-txt { flex: 1; min-width: 0; }
-  .ch-side-name { display: block; font-family: var(--font-display); font-weight: 700; line-height: 1.2; }
-  .ch-side-sub { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 4px; }
-  .ch-side-item .ch-bar { height: 5px; }
+  /* ---- chọn chương (nút nằm ngang) ---- */
+  .lv-tabs { display: flex; gap: 10px; overflow-x: auto; padding: 4px 4px 10px; margin: 0 -4px; }
+  .lv-tab { flex: none; display: flex; align-items: center; gap: 10px; padding: 10px 18px 10px 12px; border: 2px solid var(--stroke); border-radius: 999px; background: #fff; font: inherit; cursor: pointer; transition: transform .12s; }
+  .lv-tab:hover { transform: translateY(-2px); }
+  .lv-tab.on { background: var(--ch); box-shadow: 3px 3px 0 var(--stroke); }
+  .lv-tab-n { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--stroke); background: var(--ch); display: grid; place-items: center; font-weight: 700; }
+  .lv-tab.on .lv-tab-n { background: #fff; }
+  .lv-tab-t b { display: block; line-height: 1.15; }
+  .lv-tab-t small { color: var(--muted); }
+  .lv-tab.on .lv-tab-t small { color: #2b2a35; }
 
-  .ch-panel { padding: 26px 28px 30px; border: 2px solid var(--stroke); border-radius: 26px; background: var(--ch-l); }
-  .ch-segs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; margin-bottom: 22px; }
-  .ch-segs i { height: 6px; border-radius: 99px; background: rgba(27,27,40,.14); }
-  .ch-segs i.on { background: var(--ch); border: 1px solid rgba(27,27,40,.35); }
-  .ch-big { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 4.5rem; line-height: 1; margin: 0; }
-  .ch-title { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; margin: 6px 0 2px; }
-  .ch-range { color: var(--muted); margin: 0 0 14px; }
-  .ch-prog { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; font-family: var(--font-display); font-weight: 700; }
-
-  .ch-list { display: grid; grid-auto-flow: column; grid-template-rows: repeat(var(--rows, 5), auto); column-gap: 28px; }
-  .ch-row { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px 0; border-top: 2px solid rgba(27,27,40,.18); }
-  .ch-row-n { flex: none; width: 2.6rem; text-align: center; font-style: italic; color: var(--muted); font-size: 1.15rem; }
-  .ch-row-t { flex: 1; min-width: 0; font-family: var(--font-display); font-weight: 700; line-height: 1.25; color: var(--ink); text-decoration: none; }
-  a.ch-row-t:hover { text-decoration: underline; }
-  .ch-row.is-locked .ch-row-t { color: var(--muted); font-weight: 400; }
-  .ch-soon { flex: none; font-size: .8rem; padding: 3px 10px; border: 1.5px solid var(--stroke); border-radius: 99px; background: rgba(255,255,255,.6); }
-  .ch-check { flex: none; width: 34px; height: 34px; border-radius: 10px; border: 2px solid rgba(27,27,40,.45); background: transparent; cursor: pointer; font-size: 1rem; line-height: 1; color: #fff; padding: 0; }
-  .ch-check:hover { border-color: var(--stroke); background: rgba(255,255,255,.7); }
-  .ch-check.is-done { background: #5E8C3A; border-color: #5E8C3A; }
-
-  .ch-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; }
-  .ch-nav button { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border: 2px solid var(--stroke); border-radius: 16px; background: #fff; font: inherit; font-family: var(--font-display); font-weight: 700; cursor: pointer; }
-  .ch-nav button:hover { transform: translate(-1px,-1px); box-shadow: 2px 2px 0 0 var(--stroke); }
-  .ch-nav button[hidden] { display: none; }
-
-  @media (max-width: 900px) {
-    .ch-shell { grid-template-columns: 1fr; }
-    .ch-side { flex-direction: row; overflow-x: auto; }
-    .ch-side-item { width: auto; flex: none; }
-    .ch-list { grid-auto-flow: row; grid-template-rows: none; }
-    .ch-overall { flex-wrap: wrap; }
-    .ch-big { font-size: 3.2rem; }
+  /* ---- bảng bài của chương ---- */
+  .lv-chead { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 26px 0 16px; }
+  .lv-chead h2 { margin: 0; font-size: clamp(1.7rem, 3.6vw, 2.4rem); font-weight: 500; line-height: 1.1; }
+  .lv-chead p { margin: 4px 0 0; color: var(--muted); }
+  .lv-cprog { display: flex; align-items: center; gap: 12px; min-width: 220px; font-weight: 700; }
+  .lv-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .lv-row { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 2px solid var(--stroke); border-radius: 16px; background: #fff; transition: transform .12s; }
+  .lv-row:not(.is-locked):hover { transform: translateY(-2px); }
+  .lv-row.is-done { background: var(--ch-l); }
+  .lv-num { flex: none; width: 42px; height: 42px; border-radius: 12px; border: 2px solid var(--stroke); background: var(--ch); display: grid; place-items: center; font-weight: 700; }
+  .lv-t { flex: 1; min-width: 0; font-weight: 600; font-size: 1.05rem; line-height: 1.3; color: inherit; text-decoration: none; }
+  a.lv-t:hover { text-decoration: underline; }
+  .lv-row.is-locked { border-style: dashed; background: #fafafc; }
+  .lv-row.is-locked .lv-num { background: #fff; color: var(--muted); border-color: #b9b9c6; }
+  .lv-row.is-locked .lv-t { color: var(--muted); font-weight: 400; }
+  .lv-soon { flex: none; font-size: .8rem; padding: 3px 12px; border: 2px solid var(--stroke); border-radius: 999px; background: #FFDCC6; font-weight: 600; }
+  .lv-check { flex: none; width: 34px; height: 34px; border-radius: 10px; border: 2px solid var(--stroke); background: #fff; cursor: pointer; font: inherit; font-size: 1rem; line-height: 1; color: #fff; }
+  .lv-check:hover { background: var(--c-lime, #D1FF94); }
+  .lv-check.is-done, .lv-check.is-done:hover { background: #5E8C3A; }
+  .lv-nav { display: flex; justify-content: space-between; gap: 12px; margin: 24px 0 8px; }
+  .lv-nav .lp-btn[hidden] { display: none; }
+  main.lp-wrap { padding-bottom: 56px; }
+  @media (max-width: 760px) {
+    .lv-list { grid-template-columns: 1fr; }
+    .lv-overall { flex-wrap: wrap; }
+    .lv-cprog { min-width: 0; width: 100%; }
   }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <nav class="navbar">
-        <a class="brand" href="index.html">hoc voi hanh</a>
-        <div class="nav-right"></div>
-      </nav>
+  <header class="lp-nav">
+    <div class="lp-wrap lp-nav-in">
+      <a class="lp-brand" href="index.html">hocvoihanh</a>
+      <a class="lp-link" href="index.html#levels">← Lộ trình</a>
+      <a class="lp-btn" href="index.html">Trang chủ</a>
     </div>
   </header>
 
-  <div class="page-back-bar wrap">
-    <a class="back-link" href="index.html">← Quay lại</a>
-  </div>
-
-  <main class="wrap">
-    <div class="lesson-head">
-      <h1 id="title">Đang tải…</h1>
+  <main class="lp-wrap">
+    <div class="lv-head">
+      <span class="lp-eyebrow" id="eyebrow">Cấp độ</span>
+      <h1 class="lv-title" id="title">Đang tải…</h1>
     </div>
     <div id="app"><p class="note">Đang tải…</p></div>
   </main>
@@ -89,10 +78,21 @@
   <footer class="footer"><div class="wrap">hoc voi hanh · học đi đôi với hành</div></footer>
 
   <script>
-    const LEVELS = { mam: 'mầm', choi: 'chồi', la: 'lá' };
+    const LEVELS = {
+      mam:  { name: 'Mầm',  emoji: '🌱', range: 'A0 – A1' },
+      choi: { name: 'Chồi', emoji: '🌿', range: 'A2 – B1-' },
+      canh: { name: 'Cành', emoji: '🌳', range: 'B1 – B1+' },
+      la:   { name: 'Lá',   emoji: '🍃', range: 'B2 – B2+' }
+    };
     const activeLevel = new URLSearchParams(location.search).get('level') || 'mam';
-    (function () { const t = document.getElementById('title'); t.textContent = ''; const hl = document.createElement('span'); hl.className = 'title-hl'; hl.textContent = String(LEVELS[activeLevel] || activeLevel).toUpperCase(); t.appendChild(hl); })();
-    document.title = 'Cấp ' + (LEVELS[activeLevel] || activeLevel) + ' — hoc voi hanh';
+    const LV = LEVELS[activeLevel] || { name: activeLevel, emoji: '', range: '' };
+    (function () {
+      const t = document.getElementById('title'); t.textContent = '';
+      const hl = document.createElement('span'); hl.className = 'lp-hl'; hl.textContent = LV.name; t.appendChild(hl);
+      if (LV.emoji) t.appendChild(document.createTextNode(' ' + LV.emoji));
+      if (LV.range) { const c = document.createElement('span'); c.className = 'lv-chip'; c.textContent = LV.range; t.appendChild(c); }
+    })();
+    document.title = 'Cấp ' + LV.name + ' — hoc voi hanh';
 
     const PER_CHAPTER = 10;
     const chapterOf = n => n <= 9 ? 0 : Math.max(1, 1 + Math.floor((n - 11) / PER_CHAPTER));   // Bài 0–9 → Chương 1; Bài 10–20 → Chương 2; Bài 21–30 → Chương 3 ...
@@ -130,85 +130,80 @@
       const h = parseInt((location.hash || '').replace('#chuong', ''), 10);
       if (h >= 1 && h <= chapters.length) current = h - 1;
 
-      const stat = list => { const ready = list.filter(b => b.status !== 'todo'); return { done: list.filter(b => isDone(b.id)).length, total: list.length, ready: ready.length }; };
+      const stat = list => ({ done: list.filter(b => isDone(b.id)).length, total: list.length });
       const colorOf = i => CH_COLORS[i % CH_COLORS.length];
+      const bar = (pct, cls, color) => { const b = el('div', 'lv-bar' + (cls ? ' ' + cls : '')); const f = document.createElement('i'); f.style.width = pct + '%'; if (color) f.style.setProperty('--ch', color); b.appendChild(f); return b; };
 
       function render() {
         app.innerHTML = '';
         const all = lessons, st = stat(all);
 
-        // --- thanh tổng ---
-        const over = el('div', 'ch-overall');
-        over.style.setProperty('--ch', '#C6C9FF');
-        over.appendChild(el('span', 'ch-overall-text', st.done + ' / ' + st.total + ' bài đã dạy'));
-        const bar = el('div', 'ch-bar'); const fill = document.createElement('i'); fill.style.width = (st.total ? st.done / st.total * 100 : 0) + '%'; bar.appendChild(fill); over.appendChild(bar);
+        // --- thanh tiến độ tổng ---
+        const over = el('div', 'lv-overall');
+        over.appendChild(el('span', 'lv-overall-text', st.done + ' / ' + st.total + ' bài đã dạy'));
+        over.appendChild(bar(st.total ? st.done / st.total * 100 : 0, '', '#949AFF'));
         const next = all.find(b => b.status !== 'todo' && !isDone(b.id));
         if (next) {
-          const a = el('a', 'ch-next'); a.href = hrefOf(next);
-          a.append('Tiếp theo: ', Object.assign(el('b'), { textContent: 'Bài ' + next.num }), ' →');
+          const a = el('a', 'lp-btn lp-white', 'Tiếp theo: Bài ' + next.num + ' →'); a.href = hrefOf(next);
           over.appendChild(a);
         }
         app.appendChild(over);
 
-        const shell = el('div', 'ch-shell'); app.appendChild(shell);
-
-        // --- sidebar ---
-        const side = el('nav', 'ch-side'); side.setAttribute('aria-label', 'Chương');
+        // --- chọn chương ---
+        const tabs = el('nav', 'lv-tabs'); tabs.setAttribute('aria-label', 'Chương');
         chapters.forEach((list, i) => {
           const s = stat(list), c = colorOf(i);
-          const b = el('button', 'ch-side-item' + (i === current ? ' is-active' : '')); b.type = 'button';
+          const b = el('button', 'lv-tab' + (i === current ? ' on' : '')); b.type = 'button';
           b.style.setProperty('--ch', c[0]);
-          b.appendChild(el('span', 'ch-side-num', String(i + 1)));
-          const t = el('span', 'ch-side-txt');
-          t.appendChild(el('span', 'ch-side-name', 'Chương ' + (i + 1)));
-          t.appendChild(el('span', 'ch-side-sub', s.done + '/' + s.total + ' bài đã dạy'));
-          const bar = el('div', 'ch-bar'); const f = document.createElement('i'); f.style.width = (s.total ? s.done / s.total * 100 : 0) + '%'; bar.appendChild(f); t.appendChild(bar);
+          b.appendChild(el('span', 'lv-tab-n', String(i + 1)));
+          const t = el('span', 'lv-tab-t');
+          t.appendChild(el('b', '', 'Chương ' + (i + 1)));
+          t.appendChild(el('small', '', s.done + '/' + s.total + ' bài đã dạy'));
           b.appendChild(t);
           b.onclick = () => go(i);
-          side.appendChild(b);
+          tabs.appendChild(b);
         });
-        shell.appendChild(side);
+        app.appendChild(tabs);
 
-        // --- bảng bài của chương đang chọn ---
+        // --- bài của chương đang chọn ---
         const list = chapters[current], c = colorOf(current), cs = stat(list);
-        const panel = el('section', 'ch-panel');
-        panel.style.setProperty('--ch', c[0]); panel.style.setProperty('--ch-l', c[1]);
-        const segs = el('div', 'ch-segs');
-        chapters.forEach((_, i) => segs.appendChild(el('i', i <= current ? 'on' : '')));
-        panel.appendChild(segs);
-        panel.appendChild(el('p', 'ch-big', String(current + 1).padStart(2, '0')));
-        panel.appendChild(el('h2', 'ch-title', 'Chương ' + (current + 1)));
+        const wrap = el('section', 'lv-chapter');
+        wrap.style.setProperty('--ch', c[0]); wrap.style.setProperty('--ch-l', c[1]);
+        const head = el('div', 'lv-chead');
+        const left = el('div');
+        left.appendChild(el('h2', '', 'Chương ' + (current + 1)));
         const first = list[0] && list[0].num, last = list.length && list[list.length - 1].num;
-        panel.appendChild(el('p', 'ch-range', 'Bài ' + first + ' – ' + last));
-        const prog = el('div', 'ch-prog');
+        left.appendChild(el('p', '', 'Bài ' + first + ' – ' + last));
+        head.appendChild(left);
+        const prog = el('div', 'lv-cprog');
         prog.appendChild(el('span', '', cs.done + '/' + cs.total));
-        const pb = el('div', 'ch-bar'); const pf = document.createElement('i'); pf.style.width = (cs.total ? cs.done / cs.total * 100 : 0) + '%'; pb.appendChild(pf); prog.appendChild(pb);
-        panel.appendChild(prog);
+        prog.appendChild(bar(cs.total ? cs.done / cs.total * 100 : 0, 'sm', c[0]));
+        head.appendChild(prog);
+        wrap.appendChild(head);
 
-        const ul = el('div', 'ch-list'); ul.style.setProperty('--rows', Math.ceil(list.length / 2));
+        const ul = el('div', 'lv-list');
         list.forEach(b => {
-          const locked = b.status === 'todo';
-          const row = el('div', 'ch-row' + (locked ? ' is-locked' : ''));
-          row.appendChild(el('span', 'ch-row-n', String(b.num)));
-          if (locked) row.appendChild(el('span', 'ch-row-t', b.title));
-          else { const a = el('a', 'ch-row-t', b.title); a.href = hrefOf(b); row.appendChild(a); }
-          if (locked) row.appendChild(el('span', 'ch-soon', 'Sắp ra mắt'));
+          const locked = b.status === 'todo', done = isDone(b.id);
+          const row = el('div', 'lv-row' + (locked ? ' is-locked' : '') + (done ? ' is-done' : ''));
+          row.appendChild(el('span', 'lv-num', String(b.num)));
+          if (locked) row.appendChild(el('span', 'lv-t', b.title));
+          else { const a = el('a', 'lv-t', b.title); a.href = hrefOf(b); row.appendChild(a); }
+          if (locked) row.appendChild(el('span', 'lv-soon', 'Sắp ra mắt'));
           else {
-            const done = isDone(b.id);
-            const cb = el('button', 'ch-check' + (done ? ' is-done' : ''), done ? '✓' : ''); cb.type = 'button';
+            const cb = el('button', 'lv-check', done ? '✓' : ''); cb.type = 'button';
             cb.setAttribute('aria-label', 'Đánh dấu đã dạy Bài ' + b.num); cb.title = done ? 'Bỏ đánh dấu' : 'Đánh dấu đã dạy';
             cb.onclick = () => { setDone(b.id, !isDone(b.id)); render(); };
             row.appendChild(cb);
           }
           ul.appendChild(row);
         });
-        panel.appendChild(ul);
+        wrap.appendChild(ul);
 
-        const nav = el('div', 'ch-nav');
-        const prev = el('button', '', '← Chương ' + current); prev.type = 'button'; prev.hidden = current === 0; prev.onclick = () => go(current - 1);
-        const nx = el('button', '', 'Chương ' + (current + 2) + ' →'); nx.type = 'button'; nx.hidden = current >= chapters.length - 1; nx.onclick = () => go(current + 1);
-        nav.append(prev, nx); panel.appendChild(nav);
-        shell.appendChild(panel);
+        const nav = el('div', 'lv-nav');
+        const prev = el('button', 'lp-btn lp-alt', '← Chương ' + current); prev.type = 'button'; prev.hidden = current === 0; prev.onclick = () => go(current - 1);
+        const nx = el('button', 'lp-btn lp-alt', 'Chương ' + (current + 2) + ' →'); nx.type = 'button'; nx.hidden = current >= chapters.length - 1; nx.onclick = () => go(current + 1);
+        nav.append(prev, nx); wrap.appendChild(nav);
+        app.appendChild(wrap);
       }
       function go(i) { current = i; try { sessionStorage.setItem('chapter:' + activeLevel, String(i)); localStorage.setItem('chapter:' + activeLevel, String(i)); } catch (e) {} render(); }
       render();
