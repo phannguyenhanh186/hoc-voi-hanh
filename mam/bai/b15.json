@@ -1,0 +1,715 @@
+{
+  "id": "b15",
+  "num": 15,
+  "title": "Món này hơi mặn",
+  "_guide": {
+    "doc": "App bo qua key bat dau bang '_'. Bai 15 hien chi co phan ngu phap (Hoi / Qua / Duoc); chua co Nghe, Tong hop, Luyen tap."
+  },
+  "flow": true,
+  "flat": true,
+  "sections": [
+    {
+      "id": "hoi",
+      "titleVi": "Hơi",
+      "titleEn": "Quite / A bit",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "hoi",
+          "label": "Hơi",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "món này",
+                  "en": "This food / This dish",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} has a lot of sugar.",
+              "vi": "{{Món này::pink}} nhiều đường."
+            },
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "QUITE / A BIT",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We use “{{hơi::lav}}” before an adjective to mean “{{quite::lav}}” or “a bit”.",
+                  "en": "We use “{{hơi::lav}}” before an adjective to mean “{{quite::lav}}” or “a bit”."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "{{Hơi::lav}} + [Adjective]"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Quite::lav}} a lot of",
+              "vi": "{{Hơi::lav}} nhiều"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} has {{quite::lav}} a lot of sugar.",
+              "vi": "{{Món này::pink}} {{hơi::lav}} nhiều đường."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This bowl of rice noodle has {{quite::lav}} a lot of chicken.",
+              "vi": "Tô bún này {{hơi::lav}} nhiều thịt gà."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Quite::lav}} a little of",
+              "vi": "{{Hơi::lav}} ít"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This bowl of phở has {{quite::lav}} a little beef.",
+              "vi": "Tô phở này {{hơi::lav}} ít thịt bò."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This cup of iced coffee has {{quite::lav}} a little sugar.",
+              "vi": "Ly cà phê đá này {{hơi::lav}} ít đường."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ngọt",
+                  "en": "Sweet",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} is {{quite::lav}} {{sweet::blue}}.",
+              "vi": "{{Món này::pink}} {{hơi::lav}} {{ngọt::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This cup of milk is {{quite::lav}} {{sweet::blue}}.",
+              "vi": "Ly sữa này {{hơi::lav}} {{ngọt::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "nên",
+                  "en": "So",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This cup of milk coffee has {{quite::lav}} a lot of sugar {{so::green}} (it) is a bit {{sweet::blue}}.",
+              "vi": "Ly cà phê sữa này {{hơi::lav}} nhiều đường {{nên::green}} {{hơi::lav}} {{ngọt::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "nước mắm",
+                  "en": "Fish sauce",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} has {{quite::lav}} a lot of {{fish sauce::pink}}.",
+              "vi": "{{Món này::pink}} {{hơi::lav}} nhiều {{nước mắm::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "muối",
+                  "en": "Salt",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This bowl of rice has {{quite::lav}} a lot of {{salt::pink}}.",
+              "vi": "Tô cơm này {{hơi::lav}} nhiều {{muối::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "mặn",
+                  "en": "Salty",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This bowl of rice has {{quite::lav}} a lot of fish sauce and salt {{so::green}} (it) is {{quite::lav}} {{salty::blue}}.",
+              "vi": "Tô cơm này {{hơi::lav}} nhiều nước mắm và muối {{nên::green}} {{hơi::lav}} {{mặn::blue}}."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qua",
+      "titleVi": "Quá",
+      "titleEn": "Too",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "qua",
+          "label": "Quá",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ớt",
+                  "en": "Chilli",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} has {{quite::lav}} a lot of {{chilli::pink}}.",
+              "vi": "{{Món này::pink}} {{hơi::lav}} nhiều {{ớt::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} has {{quite::lav}} a little {{chilli::pink}}.",
+              "vi": "{{Món này::pink}} {{hơi::lav}} ít {{ớt::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "cay",
+                  "en": "Spicy",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} is {{quite::lav}} {{spicy::blue}}.",
+              "vi": "{{Món này::pink}} {{hơi::lav}} {{cay::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This bowl of rice noodle has {{quite::lav}} a lot of chilli {{so::green}} (it) is {{quite::lav}} {{spicy::blue}}.",
+              "vi": "Tô bún này {{hơi::lav}} nhiều ớt {{nên::green}} {{hơi::lav}} {{cay::blue}}."
+            },
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "TOO + ADJECTIVE",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "We put “{{quá::pink}}” after an adjective to mean “{{too::pink}} + [Adjective]”.",
+                  "en": "We put “{{quá::pink}}” after an adjective to mean “{{too::pink}} + [Adjective]”."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "[Adjective] + {{quá::pink}}"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Too::pink}} spicy",
+              "vi": "Cay {{quá::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Too::pink}} much chilli",
+              "vi": "Nhiều ớt {{quá::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{This dish::pink}} has {{too::pink}} much chilli {{so::green}} (it) is {{too::pink}} spicy.",
+              "vi": "{{Món này::pink}} nhiều ớt {{quá::pink}} {{nên::green}} cay {{quá::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This dish has {{too::pink}} much salt and fish sauce {{so::green}} (it) is {{too::pink}} salty.",
+              "vi": "Món này nhiều muối và nước mắm {{quá::pink}} {{nên::green}} mặn {{quá::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This cup of tea has {{too::pink}} much sugar {{so::green}} (it) is {{too::pink}} sweet.",
+              "vi": "Ly trà này nhiều đường {{quá::pink}} {{nên::green}} ngọt {{quá::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Too::pink}} little beef",
+              "vi": "Ít thịt bò {{quá::pink}}"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This bowl of phở has {{too::pink}} little beef {{so::green}} I don’t like it.",
+              "vi": "Tô phở này ít thịt bò {{quá::pink}} {{nên::green}} mình không thích."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "nhạt",
+                  "en": "Bland",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This cup of coffee has {{too::pink}} much ice {{so::green}} (it) is {{too::pink}} {{bland::blue}}.",
+              "vi": "Ly cà phê này nhiều đá {{quá::pink}} {{nên::green}} {{nhạt::blue}} {{quá::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This bowl of rice noodle has {{too::pink}} little salt {{so::green}} (it) is a bit {{bland::blue}}.",
+              "vi": "Tô bún này ít muối {{quá::pink}} {{nên::green}} {{hơi::lav}} {{nhạt::blue}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "đắng",
+                  "en": "Bitter",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "This cup of coffee has {{too::pink}} little sugar {{so::green}} (it) is {{too::pink}} {{bitter::blue}}.",
+              "vi": "Ly cà phê này ít đường {{quá::pink}} {{nên::green}} {{đắng::blue}} {{quá::pink}}."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duoc",
+      "titleVi": "Được",
+      "titleEn": "Can / Be able to",
+      "enOnly": true,
+      "subtopics": [
+        {
+          "id": "duoc",
+          "label": "Được",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "CAN / BE ABLE TO",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "vi": "In Vietnamese, “{{được::pink}}” is commonly used after a verb or verb phrase to express ability.",
+                  "en": "In Vietnamese, “{{được::pink}}” is commonly used after a verb or verb phrase to express ability."
+                },
+                {
+                  "type": "heading",
+                  "vi": "Cấu trúc",
+                  "en": "Structure",
+                  "tone": "purple"
+                },
+                {
+                  "type": "structure",
+                  "vi": "[Subject] + [Verb phrase] + {{được::pink}}"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can::pink}} speak Vietnamese.",
+              "vi": "Mình nói tiếng Việt {{được::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can::pink}} drink black coffee.",
+              "vi": "Mình uống cà phê đen {{được::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can::pink}} play the piano.",
+              "vi": "Mình chơi đàn pi-a-nô {{được::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "ăn cay",
+                  "en": "To eat spicy food",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can::pink}} eat spicy food.",
+              "vi": "Mình ăn cay {{được::pink}}."
+            },
+            {
+              "type": "grammarNote",
+              "noNum": true,
+              "instructionVi": "",
+              "title": "CAN’T / NOT BE ABLE TO",
+              "blocks": [
+                {
+                  "type": "structure",
+                  "vi": "[Subject] + {{không::lav}} + [Verb phrase] + {{được::pink}}"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can’t::lav}} swim.",
+              "vi": "Mình {{không::lav}} bơi {{được::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can’t::lav}} speak English.",
+              "vi": "Mình {{không::lav}} nói tiếng Anh {{được::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "khó",
+                  "en": "Hard, difficult",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can’t::lav}} speak English. English is too {{hard::blue}}.",
+              "vi": "Mình {{không::lav}} nói tiếng Anh {{được::pink}}. Tiếng Anh {{khó::blue}} quá."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can’t::lav}} eat salty food.",
+              "vi": "Mình {{không::lav}} ăn mặn {{được::pink}}."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can’t::lav}} eat spicy food {{so::green}} I don’t like chilli.",
+              "vi": "Mình {{không::lav}} ăn cay {{được::pink}} {{nên::green}} mình không thích ớt."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I {{can’t::lav}} drink bitter (stuff) {{so::green}} I don’t like black coffee and tea.",
+              "vi": "Mình {{không::lav}} uống đắng {{được::pink}} {{nên::green}} mình không thích cà phê đen và trà."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "tại vì",
+                  "en": "Because",
+                  "tone": "green"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Because::green}} I can’t eat spicy food, so I can’t eat this dish. This dish has too much chilli.",
+              "vi": "{{Tại vì::green}} mình không ăn cay được nên mình không ăn món này được. Món này nhiều ớt quá."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Because::green}} I can’t drink bitter stuff, so I can’t drink black coffee. This cup of coffee is too bitter and has too little sugar.",
+              "vi": "{{Tại vì::green}} mình không uống đắng được nên mình không uống cà phê đen được. Ly cà phê này đắng (quá) và ít đường quá."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "terms": [
+                {
+                  "vi": "tại sao",
+                  "en": "Why",
+                  "tone": "blue"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Why::blue}} can’t you eat this dish?",
+              "vi": "{{Tại sao::blue}} bạn không ăn món này được?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Because::green}} this dish has too little salt and is too bland.",
+              "vi": "{{Tại vì::green}} món này ít muối (quá) và nhạt quá."
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Why::blue}} can’t you drink this cup of coffee?",
+              "vi": "{{Tại sao::blue}} bạn không uống ly cà phê này được?"
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "{{Because::green}} this cup has little sugar and too much coffee.",
+              "vi": "{{Tại vì::green}} ly này ít đường và nhiều cà phê quá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tong-hop",
+      "titleVi": "Tổng hợp",
+      "titleEn": "Summary",
+      "subtopics": [
+        {
+          "id": "tong-hop",
+          "label": "Từ vựng & ngữ pháp",
+          "hideLabel": true,
+          "exercises": [
+            {
+              "type": "summary",
+              "noNum": true,
+              "title": "Món này hơi mặn",
+              "titleEm": "tổng hợp",
+              "desc": "Describe food with “hơi” and “quá”, say what you can and can’t do with “được”, and give reasons.",
+              "audio": "audio/b15/{voice}/sum_{slug}.mp3",
+              "blocks": [
+                {
+                  "kind": "table",
+                  "rows": [
+                    {
+                      "group": "Từ vựng · Vocabulary"
+                    },
+                    {
+                      "vi": "món này",
+                      "en": "this food / this dish"
+                    },
+                    {
+                      "vi": "hơi",
+                      "en": "quite, a bit"
+                    },
+                    {
+                      "vi": "ngọt",
+                      "en": "sweet"
+                    },
+                    {
+                      "vi": "nên",
+                      "en": "so"
+                    },
+                    {
+                      "vi": "nước mắm",
+                      "en": "fish sauce"
+                    },
+                    {
+                      "vi": "muối",
+                      "en": "salt"
+                    },
+                    {
+                      "vi": "mặn",
+                      "en": "salty"
+                    },
+                    {
+                      "vi": "ớt",
+                      "en": "chilli"
+                    },
+                    {
+                      "vi": "cay",
+                      "en": "spicy"
+                    },
+                    {
+                      "vi": "quá",
+                      "en": "too"
+                    },
+                    {
+                      "vi": "nhạt",
+                      "en": "bland"
+                    },
+                    {
+                      "vi": "đắng",
+                      "en": "bitter"
+                    },
+                    {
+                      "vi": "được",
+                      "en": "can, be able to"
+                    },
+                    {
+                      "vi": "khó",
+                      "en": "hard, difficult"
+                    },
+                    {
+                      "vi": "tại vì",
+                      "en": "because"
+                    },
+                    {
+                      "vi": "tại sao",
+                      "en": "why"
+                    }
+                  ]
+                },
+                {
+                  "kind": "table",
+                  "label": "Ngữ pháp · Grammar",
+                  "tone": "yellow",
+                  "rows": [
+                    {
+                      "vi": "{{Hơi::lav}} + [Adjective]",
+                      "en": "Quite / a bit + adjective. “Món này hơi cay.” (This dish is quite spicy.)",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Adjective] + {{quá::pink}}",
+                      "en": "Too + adjective. “Cay quá.” (Too spicy.)",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Subject] + [Verb phrase] + {{được::pink}}",
+                      "en": "Can / be able to. “Mình ăn cay được.” (I can eat spicy food.)",
+                      "play": false
+                    },
+                    {
+                      "vi": "[Subject] + {{không::lav}} + [Verb phrase] + {{được::pink}}",
+                      "en": "Can’t / not able to. “Mình không bơi được.” (I can’t swim.)",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Tại vì::green}} + [reason] + {{nên::green}} + [result]",
+                      "en": "Because ... so ... “Tại vì mình không ăn cay được nên mình không thích ớt.”",
+                      "play": false
+                    },
+                    {
+                      "vi": "{{Tại sao::blue}} + [Subject] + [Verb phrase] + không + được?",
+                      "en": "Why can’t ...? “Tại sao bạn không ăn món này được?”",
+                      "play": false
+                    }
+                  ]
+                },
+                {
+                  "kind": "examples",
+                  "label": "Ví dụ · Examples",
+                  "items": [
+                    {
+                      "vi": "Món này hơi nhiều nước mắm.",
+                      "en": "This dish has quite a lot of fish sauce."
+                    },
+                    {
+                      "vi": "Tô cơm này hơi nhiều nước mắm và muối nên hơi mặn.",
+                      "en": "This bowl of rice has quite a lot of fish sauce and salt so it is quite salty."
+                    },
+                    {
+                      "vi": "Món này nhiều ớt quá nên cay quá.",
+                      "en": "This dish has too much chilli so it is too spicy."
+                    },
+                    {
+                      "vi": "Mình không ăn cay được nên mình không thích ớt.",
+                      "en": "I can’t eat spicy food so I don’t like chilli."
+                    },
+                    {
+                      "vi": "Tại vì món này ít muối quá và nhạt quá.",
+                      "en": "Because this dish has too little salt and is too bland."
+                    }
+                  ]
+                },
+                {
+                  "kind": "tip",
+                  "label": "Mẹo · Tip",
+                  "text": "{{Hơi}} goes before the adjective (hơi cay), {{quá}} goes after it (cay quá), and {{được}} goes at the end of the verb phrase (ăn cay được)."
+                }
+              ],
+              "pdf": "pdf/bai-15.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
