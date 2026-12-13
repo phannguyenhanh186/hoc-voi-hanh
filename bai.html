@@ -2012,7 +2012,7 @@
       (ex.eyebrow || []).forEach(function (t, i) { pills.appendChild(el('span', i ? 'bai-sum-pill-muted' : 'bai-sum-pill', t)); });
       head.appendChild(pills);
       const h = el('h3', 'bai-sum-title', ex.title || '');
-      if (ex.titleEm) { h.appendChild(document.createTextNode(' ')); h.appendChild(el('em', null, ex.titleEm)); }
+      // (đã bỏ nhãn tím "tổng hợp" cạnh tiêu đề — ex.titleEm không còn được hiển thị)
       head.appendChild(h);
       if (ex.desc) head.appendChild(el('p', 'bai-sum-desc', ex.desc));
       wrap.appendChild(head);
