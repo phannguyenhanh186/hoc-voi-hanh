@@ -116,37 +116,44 @@
     {
       "id": "b15",
       "num": 15,
-      "title": "Món này hơi mặn",
+      "title": "Lát nữa bạn có bận không?",
       "status": "ready",
       "page": "bai.html"
     },
     {
       "id": "b16",
       "num": 16,
-      "title": "Cái áo khoác này bao nhiêu?",
-      "status": "todo"
+      "title": "Món này hơi mặn",
+      "status": "ready",
+      "page": "bai.html"
     },
     {
       "id": "b17",
       "num": 17,
-      "title": "Dạo này em thấy mệt.",
+      "title": "Cái áo khoác này bao nhiêu?",
       "status": "todo"
     },
     {
       "id": "b18",
       "num": 18,
-      "title": "Trời đang mưa to.",
+      "title": "Dạo này em thấy mệt.",
       "status": "todo"
     },
     {
       "id": "b19",
       "num": 19,
-      "title": "Ra đường phải đội nón bảo hiểm",
+      "title": "Trời đang mưa to.",
       "status": "todo"
     },
     {
       "id": "b20",
       "num": 20,
+      "title": "Ra đường phải đội nón bảo hiểm",
+      "status": "todo"
+    },
+    {
+      "id": "b21",
+      "num": 21,
       "title": "Ôn tập",
       "status": "todo"
     }
