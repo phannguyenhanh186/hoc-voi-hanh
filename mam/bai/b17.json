@@ -10,13 +10,13 @@
  "sections": [
   {
    "id": "thay",
-   "titleVi": "Thấy",
+   "titleVi": "Thấy + Adjective",
    "titleEn": "To feel",
    "enOnly": true,
    "subtopics": [
     {
      "id": "thay",
-     "label": "Thấy",
+     "label": "Thấy + Adjective",
      "hideLabel": true,
      "exercises": [
       {
@@ -113,6 +113,67 @@
       {
        "type": "teach",
        "noNum": true,
+       "en": "{{Earlier::lav}} I {{just::pink}} exercised, {{so::green}} now I’m {{feeling::lav}} {{a bit::lav}} {{hot::blue}} and {{tired::blue}}.",
+       "vi": "{{Hồi nãy::lav}} mình {{mới::pink}} tập thể dục, {{nên::green}} bây giờ mình đang {{thấy::lav}} {{hơi::lav}} {{nóng::blue}} và {{mệt::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "{{Earlier::lav}} I {{just::pink}} went swimming, {{so::green}} now I’m {{feeling::lav}} {{a bit::lav}} {{cold::blue}}.",
+       "vi": "{{Hồi nãy::lav}} mình {{mới::pink}} đi bơi, {{nên::green}} bây giờ mình đang {{thấy::lav}} {{hơi::lav}} {{lạnh::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "sớm",
+         "en": "Early",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "This morning I had a meeting {{early::blue}}, {{so::green}} now I’m {{feeling::lav}} {{a bit::lav}} {{tired::blue}}.",
+       "vi": "Sáng hôm nay mình có cuộc họp {{sớm::blue}} {{nên::green}} bây giờ mình {{thấy::lav}} {{hơi::lav}} {{mệt::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "buồn ngủ",
+         "en": "Sleepy, drowsy",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "This morning I woke up {{too::pink}} {{early::blue}}, {{so::green}} now I’m {{feeling::lav}} {{a bit::lav}} {{sleepy::blue}}.",
+       "vi": "Sáng hôm nay mình ngủ dậy {{sớm::blue}} {{quá::pink}} {{nên::green}} bây giờ mình {{hơi::lav}} {{buồn ngủ::blue}}."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muon",
+   "titleVi": "Muốn",
+   "titleEn": "Want to",
+   "enOnly": true,
+   "subtopics": [
+    {
+     "id": "muon",
+     "label": "Muốn",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "teach",
+       "noNum": true,
        "terms": [
         {
          "vi": "muốn",
@@ -126,6 +187,12 @@
        "noNum": true,
        "en": "Now I’m {{feeling::lav}} {{hot::blue}} and {{tired::blue}}. I {{want to::pink}} drink iced tea.",
        "vi": "Bây giờ mình đang {{thấy::lav}} {{nóng::blue}} và {{mệt::blue}}. Mình {{muốn::pink}} uống trà đá."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Yesterday I went to sleep {{late::blue}}, {{so::green}} today I {{feel::lav}} {{sleepy::blue}}. I {{want to::pink}} {{go to sleep::pink}}.",
+       "vi": "Hôm qua mình đi ngủ {{trễ::blue}} {{nên::green}} hôm nay mình {{thấy::lav}} {{buồn ngủ::blue}}. Mình {{muốn::pink}} {{đi ngủ::pink}}."
       },
       {
        "type": "teach",
@@ -196,13 +263,13 @@
   },
   {
    "id": "thay-y-kien",
-   "titleVi": "Thấy + Danh từ + Tính từ",
+   "titleVi": "Thấy + Noun + Adjective",
    "titleEn": "To find / To think",
    "enOnly": true,
    "subtopics": [
     {
      "id": "thay-y-kien",
-     "label": "Thấy + Danh từ + Tính từ",
+     "label": "Thấy + Noun + Adjective",
      "hideLabel": true,
      "exercises": [
       {
@@ -380,8 +447,20 @@
            "en": "late"
           },
           {
+           "vi": "sớm",
+           "en": "early"
+          },
+          {
+           "vi": "buồn ngủ",
+           "en": "sleepy, drowsy"
+          },
+          {
            "vi": "muốn",
            "en": "want to"
+          },
+          {
+           "vi": "đi ngủ",
+           "en": "to go to sleep"
           },
           {
            "vi": "đói",
@@ -450,6 +529,10 @@
           {
            "vi": "Tại vì tối qua mình về nhà trễ, nên hôm nay mình thấy mệt.",
            "en": "Because yesterday evening I went home late, so today I feel tired."
+          },
+          {
+           "vi": "Hồi nãy mình mới tập thể dục, nên bây giờ mình đang thấy hơi nóng và mệt.",
+           "en": "Earlier I just exercised, so now I’m feeling a bit hot and tired."
           },
           {
            "vi": "Mình đang thấy khát. Mình muốn uống cái gì đó lạnh.",
