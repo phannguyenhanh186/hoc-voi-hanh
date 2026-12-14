@@ -1,0 +1,481 @@
+{
+ "id": "b17",
+ "num": 17,
+ "title": "Dạo này mình thấy mệt.",
+ "_guide": {
+  "doc": "App bo qua key bat dau bang '_'. Bai 17 hien chi co phan ngu phap (Thay cam giac / Thay y kien); chua co Nghe, Luyen tap."
+ },
+ "flow": true,
+ "flat": true,
+ "sections": [
+  {
+   "id": "thay",
+   "titleVi": "Thấy",
+   "titleEn": "To feel",
+   "enOnly": true,
+   "subtopics": [
+    {
+     "id": "thay",
+     "label": "Thấy",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "grammarNote",
+       "noNum": true,
+       "instructionVi": "",
+       "title": "TO FEEL",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "vi": "In Vietnamese, “{{thấy::lav}}” can be used before adjectives to describe how someone feels.",
+         "en": "In Vietnamese, “{{thấy::lav}}” can be used before adjectives to describe how someone feels."
+        },
+        {
+         "type": "heading",
+         "vi": "Cấu trúc",
+         "en": "Structure",
+         "tone": "purple"
+        },
+        {
+         "type": "structure",
+         "vi": "[Subject] + {{thấy::lav}} + [Adjective]"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "nóng",
+         "en": "Hot",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{feel::lav}} {{hot::blue}}.",
+       "vi": "Mình {{thấy::lav}} {{nóng::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "lạnh",
+         "en": "Cold",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today, I {{feel::lav}} {{cold::blue}}.",
+       "vi": "Hôm nay mình {{thấy::lav}} {{lạnh::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "mệt",
+         "en": "Tired",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now, I’m {{feeling::lav}} {{hot::blue}} and {{tired::blue}}.",
+       "vi": "Bây giờ mình đang {{thấy::lav}} {{nóng::blue}} và {{mệt::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "trễ",
+         "en": "Late",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "{{Because::green}} yesterday evening I went home {{late::blue}}, {{so::green}} today I {{feel::lav}} {{tired::blue}}.",
+       "vi": "{{Tại vì::green}} tối (hôm) qua mình về nhà {{trễ::blue}}, {{nên::green}} hôm nay mình {{thấy::lav}} {{mệt::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "muốn",
+         "en": "Want to",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now I’m {{feeling::lav}} {{hot::blue}} and {{tired::blue}}. I {{want to::pink}} drink iced tea.",
+       "vi": "Bây giờ mình đang {{thấy::lav}} {{nóng::blue}} và {{mệt::blue}}. Mình {{muốn::pink}} uống trà đá."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "đói",
+         "en": "Hungry",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now I’m {{feeling::lav}} {{hungry::blue}}.",
+       "vi": "Bây giờ mình đang {{thấy::lav}} {{đói::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "cái gì đó",
+         "en": "Something",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now I’m {{feeling::lav}} {{hungry::blue}}. I {{want to::pink}} eat {{something::pink}}.",
+       "vi": "Bây giờ mình đang {{thấy::lav}} {{đói::blue}}. Mình {{muốn::pink}} ăn {{cái gì đó::pink}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "This morning I haven’t eaten breakfast, {{so::green}} now I {{feel::lav}} {{hungry::blue}}.",
+       "vi": "Sáng nay mình chưa ăn sáng, {{nên::green}} bây giờ mình {{thấy::lav}} {{đói::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now I’m {{feeling::lav}} {{hungry::blue}} and {{cold::blue}}. I {{want to::pink}} eat {{something::pink}} spicy.",
+       "vi": "Bây giờ mình đang {{thấy::lav}} {{đói::blue}} và {{lạnh::blue}}. Mình {{muốn::pink}} ăn {{cái gì đó::pink}} cay."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "khát",
+         "en": "Thirsty",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I’m {{feeling::lav}} {{thirsty::blue}}. I {{want to::pink}} drink {{something::pink}} cold.",
+       "vi": "Mình đang {{thấy::lav}} {{khát::blue}}. Mình {{muốn::pink}} uống {{cái gì đó::pink}} lạnh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thay-y-kien",
+   "titleVi": "Thấy + Danh từ + Tính từ",
+   "titleEn": "To find / To think",
+   "enOnly": true,
+   "subtopics": [
+    {
+     "id": "thay-y-kien",
+     "label": "Thấy + Danh từ + Tính từ",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "grammarNote",
+       "noNum": true,
+       "instructionVi": "",
+       "title": "TO FIND / TO THINK",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "vi": "“{{Thấy::lav}}” is also used to express your impression or opinion about something. In this case, “{{thấy::lav}}” can be translated as “{{find::lav}}” or “{{think::lav}}”.",
+         "en": "“{{Thấy::lav}}” is also used to express your impression or opinion about something. In this case, “{{thấy::lav}}” can be translated as “{{find::lav}}” or “{{think::lav}}”."
+        },
+        {
+         "type": "heading",
+         "vi": "Cấu trúc",
+         "en": "Structure",
+         "tone": "purple"
+        },
+        {
+         "type": "structure",
+         "vi": "[Subject] + {{thấy::lav}} + [Noun] + [Adjective]"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{find::lav}} this dish is a bit bland.",
+       "vi": "Mình {{thấy::lav}} món này hơi nhạt."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{find::lav}} this bowl of phở has too much salt {{because::green}} (it) is too salty.",
+       "vi": "Mình {{thấy::lav}} tô phở này nhiều muối quá {{tại vì::green}} mặn quá."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{find::lav}} this cup of coffee has too little milk and sugar. (It) is too bitter {{so::green}} I can’t drink (it).",
+       "vi": "Mình {{thấy::lav}} ly cà phê này ít sữa và đường quá. Đắng quá {{nên::green}} mình không uống được."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{find::lav}} this dish has a bit too much chilli. (It) is too spicy {{so::green}} I can’t eat (it).",
+       "vi": "Mình {{thấy::lav}} món này hơi nhiều ớt. Cay quá {{nên::green}} mình không ăn được."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "phim tình cảm",
+         "en": "Romantic film",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Do you like {{romantic films::pink}}?",
+       "vi": "Bạn có thích {{phim tình cảm::pink}} không?"
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "chán",
+         "en": "Boring",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{find::lav}} {{romantic films::pink}} quite {{boring::blue}}, {{so::green}} I don’t like (them).",
+       "vi": "Mình {{thấy::lav}} {{phim tình cảm::pink}} hơi {{chán::blue}}, {{nên::green}} mình không thích."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "hay",
+         "en": "Good (for movies or songs)",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "bài hát",
+         "en": "Song",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Do you like Vietnamese {{songs::pink}}?",
+       "vi": "Bạn có thích {{bài hát::pink}} Việt Nam không?"
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "một số",
+         "en": "Some, several",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Yes. I {{find::lav}} {{some::pink}} Vietnamese songs {{good::blue}}.",
+       "vi": "Có. Mình {{thấy::lav}} {{một số::pink}} {{bài hát::pink}} Việt Nam {{hay::blue}}."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tong-hop",
+   "titleVi": "Tổng hợp",
+   "titleEn": "Summary",
+   "subtopics": [
+    {
+     "id": "tong-hop",
+     "label": "Từ vựng & ngữ pháp",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "summary",
+       "noNum": true,
+       "title": "Dạo này mình thấy mệt.",
+       "titleEm": "tổng hợp",
+       "desc": "Say how you feel with “thấy”, say what you want with “muốn”, and give your opinion about things.",
+       "audio": "audio/b17/{voice}/sum_{slug}.mp3",
+       "blocks": [
+        {
+         "kind": "table",
+         "rows": [
+          {
+           "group": "Từ vựng · Vocabulary"
+          },
+          {
+           "vi": "thấy",
+           "en": "to feel; to find, to think"
+          },
+          {
+           "vi": "nóng",
+           "en": "hot"
+          },
+          {
+           "vi": "lạnh",
+           "en": "cold"
+          },
+          {
+           "vi": "mệt",
+           "en": "tired"
+          },
+          {
+           "vi": "trễ",
+           "en": "late"
+          },
+          {
+           "vi": "muốn",
+           "en": "want to"
+          },
+          {
+           "vi": "đói",
+           "en": "hungry"
+          },
+          {
+           "vi": "khát",
+           "en": "thirsty"
+          },
+          {
+           "vi": "cái gì đó",
+           "en": "something"
+          },
+          {
+           "vi": "phim tình cảm",
+           "en": "romantic film"
+          },
+          {
+           "vi": "chán",
+           "en": "boring"
+          },
+          {
+           "vi": "hay",
+           "en": "good (movies, songs)"
+          },
+          {
+           "vi": "bài hát",
+           "en": "song"
+          },
+          {
+           "vi": "một số",
+           "en": "some, several"
+          }
+         ]
+        },
+        {
+         "kind": "table",
+         "label": "Ngữ pháp · Grammar",
+         "tone": "yellow",
+         "rows": [
+          {
+           "vi": "[Subject] + {{thấy::lav}} + [Adjective]",
+           "en": "Feel. “Mình thấy nóng.” (I feel hot.)",
+           "play": false
+          },
+          {
+           "vi": "[Subject] + {{muốn::pink}} + [Verb] + {{cái gì đó::pink}}",
+           "en": "Want to ... something. “Mình muốn ăn cái gì đó.” (I want to eat something.)",
+           "play": false
+          },
+          {
+           "vi": "[Subject] + {{thấy::lav}} + [Noun] + [Adjective]",
+           "en": "Find / think. “Mình thấy món này hơi nhạt.” (I find this dish a bit bland.)",
+           "play": false
+          }
+         ]
+        },
+        {
+         "kind": "examples",
+         "label": "Ví dụ · Examples",
+         "items": [
+          {
+           "vi": "Hôm nay mình thấy lạnh.",
+           "en": "Today, I feel cold."
+          },
+          {
+           "vi": "Tại vì tối qua mình về nhà trễ, nên hôm nay mình thấy mệt.",
+           "en": "Because yesterday evening I went home late, so today I feel tired."
+          },
+          {
+           "vi": "Mình đang thấy khát. Mình muốn uống cái gì đó lạnh.",
+           "en": "I’m feeling thirsty. I want to drink something cold."
+          },
+          {
+           "vi": "Mình thấy phim tình cảm hơi chán, nên mình không thích.",
+           "en": "I find romantic films quite boring, so I don’t like them."
+          },
+          {
+           "vi": "Mình thấy một số bài hát Việt Nam hay.",
+           "en": "I find some Vietnamese songs good."
+          }
+         ]
+        },
+        {
+         "kind": "tip",
+         "label": "Mẹo · Tip",
+         "text": "{{Thấy}} + adjective describes a feeling (thấy mệt); {{thấy}} + noun + adjective gives an opinion (thấy món này hơi nhạt). Add {{đang}} to say you are feeling something right now."
+        }
+       ],
+       "pdf": "pdf/bai-17.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
