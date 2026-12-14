@@ -130,13 +130,14 @@
     {
       "id": "b17",
       "num": 17,
-      "title": "Cái áo khoác này bao nhiêu?",
-      "status": "todo"
+      "title": "Dạo này mình thấy mệt.",
+      "status": "ready",
+      "page": "bai.html"
     },
     {
       "id": "b18",
       "num": 18,
-      "title": "Dạo này em thấy mệt.",
+      "title": "Cái áo khoác này bao nhiêu?",
       "status": "todo"
     },
     {
