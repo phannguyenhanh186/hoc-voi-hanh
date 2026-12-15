@@ -95,7 +95,8 @@
     document.title = 'Cấp ' + LV.name + ' — hoc voi hanh';
 
     const PER_CHAPTER = 10;
-    const chapterOf = n => n <= 9 ? 0 : Math.max(1, 1 + Math.floor((n - 11) / PER_CHAPTER));   // Bài 0–9 → Chương 1; Bài 10–20 → Chương 2; Bài 21–30 → Chương 3 ...
+    const chapterOf = n => n <= 9 ? 0 : 1;   // Bài 0–9 → A0; Bài 10 trở đi → A1 (chỉ có 2 chương)
+    const chName = i => 'A' + i;   // Chương 1 = A0, Chương 2 = A1
     // màu mỗi chương (đậm / nhạt) lấy từ bảng màu của site
     const CH_COLORS = [
       ['#C6C9FF', '#F0F1FF'], ['#D1FF94', '#F1FFDD'], ['#C6E2FF', '#EDF5FF'], ['#FFC6EF', '#FFF0FA'],
@@ -117,7 +118,7 @@
       } catch (e) { app.innerHTML = '<p class="note">Could not load the lesson list.</p>'; return; }
       if (!lessons.length) { app.innerHTML = '<p class="note">Chưa có bài nào ở cấp này.</p>'; return; }
 
-      // chia chương theo số bài: Chương 1 = Bài 0–9, Chương 2 = Bài 10–20, Chương 3 = Bài 21–30, ...
+      // chia chương theo số bài: A0 = Bài 0–9, A1 = Bài 10 trở đi
       const chapters = [];
       lessons.forEach(b => {
         const i = chapterOf(b.num);
@@ -155,9 +156,9 @@
           const s = stat(list), c = colorOf(i);
           const b = el('button', 'lv-tab' + (i === current ? ' on' : '')); b.type = 'button';
           b.style.setProperty('--ch', c[0]);
-          b.appendChild(el('span', 'lv-tab-n', String(i + 1)));
+          b.appendChild(el('span', 'lv-tab-n', chName(i)));
           const t = el('span', 'lv-tab-t');
-          t.appendChild(el('b', '', 'Chương ' + (i + 1)));
+          t.appendChild(el('b', '', chName(i)));
           t.appendChild(el('small', '', s.done + '/' + s.total + ' bài đã dạy'));
           b.appendChild(t);
           b.onclick = () => go(i);
@@ -171,7 +172,7 @@
         wrap.style.setProperty('--ch', c[0]); wrap.style.setProperty('--ch-l', c[1]);
         const head = el('div', 'lv-chead');
         const left = el('div');
-        left.appendChild(el('h2', '', 'Chương ' + (current + 1)));
+        left.appendChild(el('h2', '', chName(current)));
         const first = list[0] && list[0].num, last = list.length && list[list.length - 1].num;
         left.appendChild(el('p', '', 'Bài ' + first + ' – ' + last));
         head.appendChild(left);
@@ -200,8 +201,8 @@
         wrap.appendChild(ul);
 
         const nav = el('div', 'lv-nav');
-        const prev = el('button', 'lp-btn lp-alt', '← Chương ' + current); prev.type = 'button'; prev.hidden = current === 0; prev.onclick = () => go(current - 1);
-        const nx = el('button', 'lp-btn lp-alt', 'Chương ' + (current + 2) + ' →'); nx.type = 'button'; nx.hidden = current >= chapters.length - 1; nx.onclick = () => go(current + 1);
+        const prev = el('button', 'lp-btn lp-alt', '← ' + chName(current - 1)); prev.type = 'button'; prev.hidden = current === 0; prev.onclick = () => go(current - 1);
+        const nx = el('button', 'lp-btn lp-alt', chName(current + 1) + ' →'); nx.type = 'button'; nx.hidden = current >= chapters.length - 1; nx.onclick = () => go(current + 1);
         nav.append(prev, nx); wrap.appendChild(nav);
         app.appendChild(wrap);
       }
