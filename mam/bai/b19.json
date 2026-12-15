@@ -1,0 +1,700 @@
+{
+ "id": "b19",
+ "num": 19,
+ "title": "Ôn tập",
+ "_guide": {
+  "doc": "App bo qua key bat dau bang '_'. Bai 19 on tap: moi cau 1 trang. Muc Nghe de trong, bo sung sau."
+ },
+ "flow": true,
+ "flat": true,
+ "sections": [
+  {
+   "id": "khoi-dong",
+   "titleVi": "Khởi động",
+   "titleEn": "Warm up",
+   "subtopics": [
+    {
+     "id": "khoi-dong",
+     "label": "Khởi động",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Hôm nay là thứ mấy?"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Hôm nay là ngày mấy tháng mấy?"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Bây giờ là mấy giờ?"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Hôm nay bạn thấy thế nào? (mệt, buồn ngủ, nóng, lạnh, đói, khát)"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Dạo này bạn có bận không?"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Hôm nay bạn có thấy trời nóng không?"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Hồi nãy bạn làm gì? Bạn ăn sáng chưa?"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Lát nữa bạn có phải đi làm không?"
+        }
+       ]
+      },
+      {
+       "type": "openAnswer",
+       "noItemNum": true,
+       "instructionVi": "Trả lời các câu hỏi sau.",
+       "instructionEn": "Answer the following questions.",
+       "items": [
+        {
+         "question": "Bạn thường phải mang gì khi ra ngoài? (tiền mặt, điện thoại, nón bảo hiểm, áo mưa)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cum-tu",
+   "titleVi": "Cụm từ",
+   "titleEn": "Collocation review",
+   "subtopics": [
+    {
+     "id": "cum-tu",
+     "label": "Cụm từ",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Kết hợp các từ.",
+       "instructionEn": "Match the words to make meaningful phrases.",
+       "items": [
+        {
+         "template": "Đi {0}",
+         "blanks": [
+          {
+           "options": [
+            "văn phòng",
+            "quê",
+            "nhà",
+            "công tác",
+            "hẹn"
+           ],
+           "answer": "công tác"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Kết hợp các từ.",
+       "instructionEn": "Match the words to make meaningful phrases.",
+       "items": [
+        {
+         "template": "Uống {0}",
+         "blanks": [
+          {
+           "options": [
+            "canh",
+            "đường",
+            "rau",
+            "thuốc",
+            "trái cây"
+           ],
+           "answer": "thuốc"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Kết hợp các từ.",
+       "instructionEn": "Match the words to make meaningful phrases.",
+       "items": [
+        {
+         "template": "Chơi {0}",
+         "blanks": [
+          {
+           "options": [
+            "phim",
+            "cầu lông",
+            "bơi",
+            "cà phê",
+            "du lịch",
+            "họp"
+           ],
+           "answer": "cầu lông"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Kết hợp các từ.",
+       "instructionEn": "Match the words to make meaningful phrases.",
+       "items": [
+        {
+         "template": "{0} hẹn",
+         "blanks": [
+          {
+           "options": [
+            "mang",
+            "có",
+            "đi",
+            "làm",
+            "ra",
+            "chơi"
+           ],
+           "answer": "có"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Kết hợp các từ.",
+       "instructionEn": "Match the words to make meaningful phrases.",
+       "items": [
+        {
+         "template": "Mang {0}",
+         "blanks": [
+          {
+           "options": [
+            "bạn",
+            "đồng nghiệp",
+            "buổi họp",
+            "áo mưa",
+            "quê",
+            "bận"
+           ],
+           "answer": "áo mưa"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Kết hợp các từ.",
+       "instructionEn": "Match the words to make meaningful phrases.",
+       "items": [
+        {
+         "template": "{0} quê",
+         "blanks": [
+          {
+           "options": [
+            "đi",
+            "làm",
+            "mang",
+            "có",
+            "ở",
+            "về"
+           ],
+           "answer": "về"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tu-vung",
+   "titleVi": "Từ vựng",
+   "titleEn": "Vocabulary review",
+   "subtopics": [
+    {
+     "id": "tu-vung",
+     "label": "Từ vựng",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Món này nhiều ớt nên {0} quá.",
+         "blanks": [
+          {
+           "options": [
+            "nhạt",
+            "cay",
+            "đắng"
+           ],
+           "answer": "cay"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Cho em một {0} cơm thịt bò.",
+         "blanks": [
+          {
+           "options": [
+            "tô",
+            "ly",
+            "cái"
+           ],
+           "answer": "tô"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Trời nắng và nóng quá nên mình muốn uống một ly cà phê {0}.",
+         "blanks": [
+          {
+           "options": [
+            "nóng",
+            "đá",
+            "sữa"
+           ],
+           "answer": "đá"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Dạo này mình thường đi ngủ trễ nên mình thấy {0}.",
+         "blanks": [
+          {
+           "options": [
+            "lạnh",
+            "buồn ngủ",
+            "chán"
+           ],
+           "answer": "buồn ngủ"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Ly cà phê này ngọt tại vì nhiều {0} quá.",
+         "blanks": [
+          {
+           "options": [
+            "đường",
+            "nước mắm",
+            "ớt"
+           ],
+           "answer": "đường"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Tô phở này nhiều muối nên {0} quá.",
+         "blanks": [
+          {
+           "options": [
+            "nhạt",
+            "ngọt",
+            "mặn"
+           ],
+           "answer": "mặn"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngu-phap",
+   "titleVi": "Ngữ pháp",
+   "titleEn": "Grammar review",
+   "subtopics": [
+    {
+     "id": "ngu-phap",
+     "label": "Ngữ pháp",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Mình {0} ăn sáng. Lát nữa mình sẽ ăn.",
+         "blanks": [
+          {
+           "options": [
+            "rồi",
+            "chưa",
+            "đang"
+           ],
+           "answer": "chưa"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Bây giờ chị Mai {0} làm việc ở văn phòng.",
+         "blanks": [
+          {
+           "options": [
+            "đang",
+            "sẽ",
+            "rồi"
+           ],
+           "answer": "đang"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Mình mới tắm {0}.",
+         "blanks": [
+          {
+           "options": [
+            "chưa",
+            "xong",
+            "rồi"
+           ],
+           "answer": "xong"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Mình {0} đi cà phê vào sáng Chủ Nhật.",
+         "blanks": [
+          {
+           "options": [
+            "thường",
+            "đang",
+            "phải"
+           ],
+           "answer": "thường"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Món này cay quá nên mình không ăn {0}.",
+         "blanks": [
+          {
+           "options": [
+            "xong",
+            "được",
+            "thôi"
+           ],
+           "answer": "được"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Hôm nay mình không {0} đi làm tại vì hôm nay là Chủ Nhật.",
+         "blanks": [
+          {
+           "options": [
+            "phải",
+            "được",
+            "thường"
+           ],
+           "answer": "phải"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Mình {0} biết nói tiếng Anh thôi.",
+         "blanks": [
+          {
+           "options": [
+            "hơi",
+            "mới",
+            "chỉ"
+           ],
+           "answer": "chỉ"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Dạo này mình {0} hơi mệt.",
+         "blanks": [
+          {
+           "options": [
+            "thấy",
+            "mang",
+            "coi"
+           ],
+           "answer": "thấy"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Từ nhà tới chỗ làm {0} 30 phút.",
+         "blanks": [
+          {
+           "options": [
+            "xong",
+            "mất",
+            "mang"
+           ],
+           "answer": "mất"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Bạn học tiếng Việt bao lâu {0}?",
+         "blanks": [
+          {
+           "options": [
+            "không",
+            "chưa",
+            "rồi"
+           ],
+           "answer": "rồi"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "{0} trời mưa nên mình không đi chơi được.",
+         "blanks": [
+          {
+           "options": [
+            "Tại sao",
+            "Tại vì",
+            "Khi nào"
+           ],
+           "answer": "Tại vì"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "chooseWord",
+       "noItemNum": true,
+       "instructionVi": "Chọn từ thích hợp.",
+       "instructionEn": "Choose the correct word.",
+       "items": [
+        {
+         "template": "Anh ấy là người Đức, {0} không?",
+         "blanks": [
+          {
+           "options": [
+            "có",
+            "đúng",
+            "rồi"
+           ],
+           "answer": "đúng"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nghe",
+   "titleVi": "Nghe",
+   "titleEn": "Listening",
+   "subtopics": [
+    {
+     "id": "nghe",
+     "label": "Nghe",
+     "hideLabel": true,
+     "exercises": []
+    }
+   ]
+  }
+ ]
+}
