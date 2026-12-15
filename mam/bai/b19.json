@@ -20,6 +20,7 @@
      "exercises": [
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -31,6 +32,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -42,6 +44,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -53,6 +56,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -64,6 +68,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -75,6 +80,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -86,6 +92,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -97,6 +104,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -108,6 +116,7 @@
       },
       {
        "type": "openAnswer",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Trả lời các câu hỏi sau.",
        "instructionEn": "Answer the following questions.",
@@ -133,6 +142,7 @@
      "exercises": [
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Kết hợp các từ.",
        "instructionEn": "Match the words to make meaningful phrases.",
@@ -156,6 +166,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Kết hợp các từ.",
        "instructionEn": "Match the words to make meaningful phrases.",
@@ -179,6 +190,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Kết hợp các từ.",
        "instructionEn": "Match the words to make meaningful phrases.",
@@ -203,6 +215,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Kết hợp các từ.",
        "instructionEn": "Match the words to make meaningful phrases.",
@@ -227,6 +240,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Kết hợp các từ.",
        "instructionEn": "Match the words to make meaningful phrases.",
@@ -251,6 +265,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Kết hợp các từ.",
        "instructionEn": "Match the words to make meaningful phrases.",
@@ -289,6 +304,7 @@
      "exercises": [
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -310,6 +326,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -331,6 +348,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -352,6 +370,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -373,6 +392,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -394,6 +414,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -429,6 +450,7 @@
      "exercises": [
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -450,6 +472,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -471,6 +494,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -492,6 +516,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -513,6 +538,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -534,6 +560,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -555,6 +582,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -576,6 +604,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -597,6 +626,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -618,6 +648,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -639,6 +670,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
@@ -660,6 +692,7 @@
       },
       {
        "type": "chooseWord",
+       "noNum": true,
        "noItemNum": true,
        "instructionVi": "Chọn từ thích hợp.",
        "instructionEn": "Choose the correct word.",
