@@ -98,6 +98,23 @@
        "noNum": true,
        "terms": [
         {
+         "vi": "dạo này",
+         "en": "These days",
+         "tone": "lav"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "{{These days::lav}} I’m quite busy, {{so::green}} I usually {{feel::lav}} {{tired::blue}}.",
+       "vi": "{{Dạo này::lav}} mình hơi bận, {{nên::green}} mình thường {{thấy::lav}} {{mệt::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
          "vi": "trễ",
          "en": "Late",
          "tone": "blue"
@@ -155,6 +172,12 @@
        "noNum": true,
        "en": "This morning I woke up {{too::pink}} {{early::blue}}, {{so::green}} now I’m {{feeling::lav}} {{a bit::lav}} {{sleepy::blue}}.",
        "vi": "Sáng hôm nay mình ngủ dậy {{sớm::blue}} {{quá::pink}} {{nên::green}} bây giờ mình {{hơi::lav}} {{buồn ngủ::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "{{These days::lav}} I {{feel::lav}} {{sleepy::blue}} and {{tired::blue}} {{because::green}} I usually go to sleep too {{late::blue}}.",
+       "vi": "{{Dạo này::lav}} mình {{thấy::lav}} {{buồn ngủ::blue}} và {{mệt::blue}} {{tại vì::green}} mình thường đi ngủ {{trễ::blue}} quá."
       }
      ]
     }
@@ -210,6 +233,23 @@
        "noNum": true,
        "en": "Now I’m {{feeling::lav}} {{hungry::blue}}.",
        "vi": "Bây giờ mình đang {{thấy::lav}} {{đói::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "nhưng",
+         "en": "But",
+         "tone": "green"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "{{These days::lav}} I eat quite little, {{but::green}} I don’t {{feel::lav}} {{hungry::blue}}.",
+       "vi": "{{Dạo này::lav}} mình ăn hơi ít, {{nhưng::green}} mình không {{thấy::lav}} {{đói::blue}}."
       },
       {
        "type": "teach",
@@ -367,6 +407,12 @@
       {
        "type": "teach",
        "noNum": true,
+       "en": "{{These days::lav}}, there are a lot of {{good::blue}} Vietnamese films.",
+       "vi": "{{Dạo này::lav}} có nhiều phim Việt Nam {{hay::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
        "terms": [
         {
          "vi": "bài hát",
@@ -397,6 +443,40 @@
        "noNum": true,
        "en": "Yes. I {{find::lav}} {{some::pink}} Vietnamese songs {{good::blue}}.",
        "vi": "Có. Mình {{thấy::lav}} {{một số::pink}} {{bài hát::pink}} Việt Nam {{hay::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "coi",
+         "en": "To watch",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{just::pink}} started {{watching::pink}} Vietnamese films {{because::green}} {{these days::lav}} there are {{some::pink}} {{good::blue}} films.",
+       "vi": "Mình {{mới::pink}} bắt đầu {{coi::pink}} phim Việt Nam {{vì::green}} {{dạo này::lav}} có {{một số::pink}} phim {{hay::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "nghe",
+         "en": "To listen to, to hear",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "My older brother started {{listening to::pink}} {{some::pink}} Vietnamese songs {{because::green}} {{these days::lav}} there are a lot of {{good::blue}} songs.",
+       "vi": "Anh của mình bắt đầu {{nghe::pink}} {{một số::pink}} bài hát Việt Nam {{tại vì::green}} {{dạo này::lav}} có nhiều bài hát {{hay::blue}}."
       }
      ]
     }
@@ -441,6 +521,10 @@
           {
            "vi": "mệt",
            "en": "tired"
+          },
+          {
+           "vi": "dạo này",
+           "en": "these days"
           },
           {
            "vi": "trễ",
@@ -493,6 +577,18 @@
           {
            "vi": "một số",
            "en": "some, several"
+          },
+          {
+           "vi": "nhưng",
+           "en": "but"
+          },
+          {
+           "vi": "coi",
+           "en": "to watch"
+          },
+          {
+           "vi": "nghe",
+           "en": "to listen to, to hear"
           }
          ]
         },
@@ -509,6 +605,11 @@
           {
            "vi": "[Subject] + {{muốn::pink}} + [Verb] + {{cái gì đó::pink}}",
            "en": "Want to ... something. “Mình muốn ăn cái gì đó.” (I want to eat something.)",
+           "play": false
+          },
+          {
+           "vi": "{{Dạo này::lav}} + [Clause]",
+           "en": "These days. “Dạo này mình hơi bận.” (These days I’m quite busy.)",
            "play": false
           },
           {
@@ -545,6 +646,26 @@
           {
            "vi": "Mình thấy một số bài hát Việt Nam hay.",
            "en": "I find some Vietnamese songs good."
+          },
+          {
+           "vi": "Dạo này mình hơi bận, nên mình thường thấy mệt.",
+           "en": "These days I’m quite busy, so I usually feel tired."
+          },
+          {
+           "vi": "Dạo này mình ăn hơi ít, nhưng mình không thấy đói.",
+           "en": "These days I eat quite little, but I don’t feel hungry."
+          },
+          {
+           "vi": "Dạo này có nhiều phim Việt Nam hay.",
+           "en": "These days, there are a lot of good Vietnamese films."
+          },
+          {
+           "vi": "Mình mới bắt đầu coi phim Việt Nam vì dạo này có một số phim hay.",
+           "en": "I just started watching Vietnamese films because these days there are some good films."
+          },
+          {
+           "vi": "Anh của mình bắt đầu nghe một số bài hát Việt Nam tại vì dạo này có nhiều bài hát hay.",
+           "en": "My older brother started listening to some Vietnamese songs because these days there are a lot of good songs."
           }
          ]
         },
