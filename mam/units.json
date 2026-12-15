@@ -145,7 +145,8 @@
       "id": "b19",
       "num": 19,
       "title": "Ôn tập",
-      "status": "todo"
+      "status": "ready",
+      "page": "bai.html"
     }
   ]
 }
