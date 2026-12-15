@@ -1,0 +1,587 @@
+{
+ "id": "b18",
+ "num": 18,
+ "title": "Ra ngoài phải mang áo mưa tại vì trời mưa.",
+ "_guide": {
+  "doc": "App bo qua key bat dau bang '_'. Bai 18 hien chi co phan ngu phap (Troi / Phai - Khong phai / Mang); chua co Nghe, Luyen tap."
+ },
+ "flow": true,
+ "flat": true,
+ "sections": [
+  {
+   "id": "troi",
+   "titleVi": "Trời",
+   "titleEn": "Weather",
+   "enOnly": true,
+   "subtopics": [
+    {
+     "id": "troi",
+     "label": "Trời",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "grammarNote",
+       "noNum": true,
+       "instructionVi": "",
+       "title": "WEATHER",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "vi": "In Vietnamese, “{{trời::lav}}” is commonly used with weather-related words to describe the weather. In English, this structure is usually translated as “It’s …” or “The weather is …”.",
+         "en": "In Vietnamese, “{{trời::lav}}” is commonly used with weather-related words to describe the weather. In English, this structure is usually translated as “It’s …” or “The weather is …”."
+        },
+        {
+         "type": "heading",
+         "vi": "Cấu trúc",
+         "en": "Structure",
+         "tone": "purple"
+        },
+        {
+         "type": "structure",
+         "vi": "{{Trời::lav}} + [Weather word]"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "mưa",
+         "en": "Rain",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today it {{rains::blue}}.",
+       "vi": "Hôm nay {{trời::lav}} {{mưa::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Yesterday I stayed at home {{because::green}} it {{rained::blue}}.",
+       "vi": "Hôm qua mình ở nhà {{tại vì::green}} {{trời::lav}} {{mưa::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "trời đang mưa",
+         "en": "It is (currently) raining",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now, it is {{raining::blue}}.",
+       "vi": "Bây giờ {{trời::lav}} đang {{mưa::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now, I can’t go to the market {{because::green}} it is {{raining::blue}} too much.",
+       "vi": "Bây giờ mình không đi chợ được {{tại vì::green}} {{trời::lav}} đang {{mưa::blue}} quá."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "nắng",
+         "en": "Sunny",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today it’s {{sunny::blue}}.",
+       "vi": "Hôm nay {{trời::lav}} {{nắng::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "ra ngoài",
+         "en": "Go outside, get out",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Now I can’t {{go out::pink}} {{because::green}} it’s so {{sunny::blue}}!",
+       "vi": "Bây giờ mình không {{ra ngoài::pink}} được {{tại vì::green}} {{trời::lav}} {{nắng::blue}} quá!"
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Yesterday the weather was quite {{hot::blue}}.",
+       "vi": "Hôm qua {{trời::lav}} hơi {{nóng::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "lạnh",
+         "en": "Cold",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Yesterday the weather was {{hot::blue}}, {{but::green}} today the weather is quite {{cold::blue}}.",
+       "vi": "Hôm qua {{trời::lav}} {{nóng::blue}} {{nhưng::green}} hôm nay {{trời::lav}} hơi {{lạnh::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "rất",
+         "en": "Very, really",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "These days I feel {{very::pink}} tired {{because::green}} the weather is so {{hot::blue}}.",
+       "vi": "Dạo này mình thấy {{rất::pink}} mệt {{tại vì::green}} {{trời::lav}} {{nóng::blue}} quá."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "khi",
+         "en": "When",
+         "tone": "green"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "My mom doesn’t like {{cold::blue}} weather {{because::green}} my mom often feels sleepy {{when::green}} the weather is too {{cold::blue}}.",
+       "vi": "Mẹ của mình không thích {{trời::lav}} {{lạnh::blue}} {{tại vì::green}} mẹ mình thường thấy buồn ngủ {{khi::green}} {{trời::lav}} quá {{lạnh::blue}}."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phai",
+   "titleVi": "Phải / Không phải",
+   "titleEn": "Must / Don’t have to",
+   "enOnly": true,
+   "subtopics": [
+    {
+     "id": "phai",
+     "label": "Phải / Không phải",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "grammarNote",
+       "noNum": true,
+       "instructionVi": "",
+       "title": "MUST / HAVE TO",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "vi": "In Vietnamese, “{{phải::pink}}” is used when someone is required or expected to do something. It means “{{must::pink}}” or “{{have to::pink}}” in English.",
+         "en": "In Vietnamese, “{{phải::pink}}” is used when someone is required or expected to do something. It means “{{must::pink}}” or “{{have to::pink}}” in English."
+        },
+        {
+         "type": "heading",
+         "vi": "Cấu trúc",
+         "en": "Structure",
+         "tone": "purple"
+        },
+        {
+         "type": "structure",
+         "vi": "[Subject] + {{phải::pink}} + [Verb]"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today I {{have to::pink}} go to work early.",
+       "vi": "Hôm nay mình {{phải::pink}} đi làm sớm."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "hàng ngày",
+         "en": "Every day",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "My younger sister {{has to::pink}} take medicine {{every day::blue}}.",
+       "vi": "Em gái của mình {{phải::pink}} uống thuốc {{hàng ngày::blue}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Yesterday I {{had to::pink}} stay at home {{because::green}} it was raining too much.",
+       "vi": "Hôm qua mình {{phải::pink}} ở nhà {{tại vì::green}} trời mưa quá."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today my colleague {{has to::pink}} go home late {{because::green}} (they are) too busy.",
+       "vi": "Hôm nay đồng nghiệp của mình {{phải::pink}} về nhà trễ {{tại vì::green}} bận quá."
+      },
+      {
+       "type": "grammarNote",
+       "noNum": true,
+       "instructionVi": "",
+       "title": "DON’T HAVE TO",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "vi": "When someone doesn’t have to or doesn’t need to do something, use “{{không phải::lav}}”.",
+         "en": "When someone doesn’t have to or doesn’t need to do something, use “{{không phải::lav}}”."
+        },
+        {
+         "type": "heading",
+         "vi": "Cấu trúc",
+         "en": "Structure",
+         "tone": "purple"
+        },
+        {
+         "type": "structure",
+         "vi": "[Subject] + {{không::lav}} {{phải::pink}} + [Verb]"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today is Sunday {{so::green}} I {{don’t have to::lav}} wake up early.",
+       "vi": "Hôm nay là Chủ Nhật {{nên::green}} mình {{không::lav}} {{phải::pink}} ngủ dậy sớm."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I will eat dinner at the office {{so::green}} you {{don’t have to::lav}} cook.",
+       "vi": "Mình sẽ ăn tối ở văn phòng {{nên::green}} bạn {{không::lav}} {{phải::pink}} nấu cơm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mang",
+   "titleVi": "Mang",
+   "titleEn": "To bring, carry, wear",
+   "enOnly": true,
+   "subtopics": [
+    {
+     "id": "mang",
+     "label": "Mang",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "mang",
+         "en": "To bring, carry, wear",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today I don’t {{bring::pink}} cash.",
+       "vi": "Hôm nay mình không {{mang::pink}} tiền mặt."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "quên",
+         "en": "Forget",
+         "tone": "blue"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Today I was too busy {{so::green}} I {{forgot::blue}} to {{bring::pink}} my phone.",
+       "vi": "Hôm nay mình bận quá {{nên::green}} mình {{quên::blue}} {{mang::pink}} điện thoại."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{have to::pink}} {{bring::pink}} a phone {{because::green}} I {{have to::pink}} listen to music {{when::green}} working.",
+       "vi": "Mình {{phải::pink}} {{mang::pink}} điện thoại {{tại vì::green}} mình {{phải::pink}} nghe nhạc {{khi::green}} làm việc."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "áo mưa",
+         "en": "Raincoat",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "I {{have to::pink}} {{bring::pink}} a {{raincoat::pink}} {{because::green}} these days it’s been raining a lot.",
+       "vi": "Mình {{phải::pink}} {{mang::pink}} {{áo mưa::pink}} {{tại vì::green}} dạo này trời mưa nhiều."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "nón bảo hiểm",
+         "en": "Helmet",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "Yesterday I went to work by motorbike {{but::green}} I {{forgot::blue}} to {{bring::pink}} my {{helmet::pink}}.",
+       "vi": "Hôm qua mình đi làm bằng xe máy {{nhưng::green}} mình {{quên::blue}} {{mang::pink}} {{nón bảo hiểm::pink}}."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "ra ngoài",
+         "en": "Go out, go outside, get out",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "You {{have to::pink}} {{wear::pink}} a {{helmet::pink}} {{every day::blue}} {{when::green}} you {{go out::pink}} in Vietnam.",
+       "vi": "Bạn {{phải::pink}} {{mang::pink}} {{nón bảo hiểm::pink}} {{hàng ngày::blue}} {{khi::green}} bạn {{ra ngoài::pink}} ở Việt Nam."
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "terms": [
+        {
+         "vi": "tiền mặt",
+         "en": "Cash",
+         "tone": "pink"
+        }
+       ]
+      },
+      {
+       "type": "teach",
+       "noNum": true,
+       "en": "You {{have to::pink}} {{bring::pink}} {{cash::pink}} and a phone {{when::green}} {{going out::pink}} in Vietnam.",
+       "vi": "Bạn {{phải::pink}} {{mang::pink}} {{tiền mặt::pink}} và điện thoại {{khi::green}} {{ra ngoài::pink}} ở Việt Nam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tong-hop",
+   "titleVi": "Tổng hợp",
+   "titleEn": "Summary",
+   "subtopics": [
+    {
+     "id": "tong-hop",
+     "label": "Từ vựng & ngữ pháp",
+     "hideLabel": true,
+     "exercises": [
+      {
+       "type": "summary",
+       "noNum": true,
+       "title": "Ra ngoài phải mang áo mưa tại vì trời mưa.",
+       "titleEm": "tổng hợp",
+       "desc": "Describe the weather with “trời”, say what you must or don’t have to do with “phải”, and talk about what to bring with “mang”.",
+       "audio": "audio/b18/{voice}/sum_{slug}.mp3",
+       "blocks": [
+        {
+         "kind": "table",
+         "rows": [
+          {
+           "group": "Từ vựng · Vocabulary"
+          },
+          {
+           "vi": "trời",
+           "en": "weather, sky"
+          },
+          {
+           "vi": "mưa",
+           "en": "rain"
+          },
+          {
+           "vi": "trời đang mưa",
+           "en": "it is (currently) raining"
+          },
+          {
+           "vi": "nắng",
+           "en": "sunny"
+          },
+          {
+           "vi": "ra ngoài",
+           "en": "go outside, get out"
+          },
+          {
+           "vi": "lạnh",
+           "en": "cold"
+          },
+          {
+           "vi": "rất",
+           "en": "very, really"
+          },
+          {
+           "vi": "khi",
+           "en": "when"
+          },
+          {
+           "vi": "phải",
+           "en": "must, have to"
+          },
+          {
+           "vi": "không phải",
+           "en": "don’t have to"
+          },
+          {
+           "vi": "hàng ngày",
+           "en": "every day"
+          },
+          {
+           "vi": "mang",
+           "en": "to bring, carry, wear"
+          },
+          {
+           "vi": "quên",
+           "en": "to forget"
+          },
+          {
+           "vi": "áo mưa",
+           "en": "raincoat"
+          },
+          {
+           "vi": "nón bảo hiểm",
+           "en": "helmet"
+          },
+          {
+           "vi": "tiền mặt",
+           "en": "cash"
+          }
+         ]
+        },
+        {
+         "kind": "table",
+         "label": "Ngữ pháp · Grammar",
+         "tone": "yellow",
+         "rows": [
+          {
+           "vi": "{{Trời::lav}} + [Weather word]",
+           "en": "It’s … / The weather is … “Hôm nay trời nắng.” (Today it’s sunny.)",
+           "play": false
+          },
+          {
+           "vi": "[Subject] + {{phải::pink}} + [Verb]",
+           "en": "Must / have to. “Hôm nay mình phải đi làm sớm.” (Today I have to go to work early.)",
+           "play": false
+          },
+          {
+           "vi": "[Subject] + {{không::lav}} {{phải::pink}} + [Verb]",
+           "en": "Don’t have to. “Mình không phải ngủ dậy sớm.” (I don’t have to wake up early.)",
+           "play": false
+          },
+          {
+           "vi": "[Subject] + {{mang::pink}} + [Noun]",
+           "en": "Bring / carry / wear. “Mình mang áo mưa.” (I bring a raincoat.)",
+           "play": false
+          },
+          {
+           "vi": "[Subject] + {{quên::blue}} + [Verb]",
+           "en": "Forget to … “Mình quên mang điện thoại.” (I forgot to bring my phone.)",
+           "play": false
+          },
+          {
+           "vi": "[Clause 1] + {{khi::green}} + [Clause 2]",
+           "en": "When. “Mình thấy buồn ngủ khi trời quá lạnh.” (I feel sleepy when the weather is too cold.)",
+           "play": false
+          }
+         ]
+        },
+        {
+         "kind": "examples",
+         "label": "Ví dụ · Examples",
+         "items": [
+          {
+           "vi": "Hôm qua mình ở nhà tại vì trời mưa.",
+           "en": "Yesterday I stayed at home because it rained."
+          },
+          {
+           "vi": "Bây giờ mình không ra ngoài được tại vì trời nắng quá!",
+           "en": "Now I can’t go out because it’s so sunny!"
+          },
+          {
+           "vi": "Hôm qua trời nóng nhưng hôm nay trời hơi lạnh.",
+           "en": "Yesterday the weather was hot, but today the weather is quite cold."
+          },
+          {
+           "vi": "Hôm nay là Chủ Nhật nên mình không phải ngủ dậy sớm.",
+           "en": "Today is Sunday so I don’t have to wake up early."
+          },
+          {
+           "vi": "Mình phải mang áo mưa tại vì dạo này trời mưa nhiều.",
+           "en": "I have to bring a raincoat because these days it’s been raining a lot."
+          },
+          {
+           "vi": "Bạn phải mang nón bảo hiểm hàng ngày khi bạn ra ngoài ở Việt Nam.",
+           "en": "You have to wear a helmet every day when you go out in Vietnam."
+          }
+         ]
+        },
+        {
+         "kind": "tip",
+         "label": "Mẹo · Tip",
+         "text": "{{Trời}} comes before the weather word (trời mưa). {{Phải}} means must / have to, and {{không phải}} means don’t have to — it does not mean “must not”."
+        }
+       ],
+       "pdf": "pdf/bai-18.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
