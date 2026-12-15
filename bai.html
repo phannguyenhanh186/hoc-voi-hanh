@@ -1601,7 +1601,7 @@
       }
       (ex.items || []).forEach(function (it, i) {
         const row = el('div', 'bai-write-row');
-        row.appendChild(el('div', 'bai-write-q', (i + 1) + '\u00A0\u00A0' + it.question));
+        row.appendChild(el('div', 'bai-write-q', (ex.noItemNum ? '' : (i + 1) + '\u00A0\u00A0') + it.question));
         const line = el('div', 'bai-fill-line');
         line.appendChild(document.createTextNode('→\u00A0' + (it.prefix ? it.prefix + '\u00A0' : '')));
         const input = document.createElement('input');
