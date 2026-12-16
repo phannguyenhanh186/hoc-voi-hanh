@@ -138,8 +138,19 @@
             {
               "type": "teach",
               "noNum": true,
-              "en": "I don't usually sleep at 10 o'clock.",
-              "vi": "Mình không thường ngủ lúc 10 giờ."
+              "terms": [
+                {
+                  "vi": "đi ngủ",
+                  "en": "Go to sleep",
+                  "tone": "pink"
+                }
+              ]
+            },
+            {
+              "type": "teach",
+              "noNum": true,
+              "en": "I don't usually go to sleep at 10 o'clock.",
+              "vi": "Mình không thường đi ngủ lúc 10 giờ."
             }
           ]
         }
@@ -809,6 +820,10 @@
                     {
                       "vi": "có hẹn với",
                       "en": "to have an appointment with someone"
+                    },
+                    {
+                      "vi": "đi ngủ",
+                      "en": "to go to sleep"
                     }
                   ]
                 },
